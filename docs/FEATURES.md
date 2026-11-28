@@ -48,6 +48,10 @@ State as of 2026-11-23. Each row gives the scope of validation.
 | Arena with NPC bouts, swords and shields, armour, unarmed fighting and archery | Offline PC |
 | Arena wars: 17 authored NPC battles up to 50 vs 50 (shield walls, pike blocks, archery, armour and skill matchups) | Offline PC; Vulkan renders |
 | Market Crossroads: named residents with work, meals and rounds, stall service, missions with intruders | Offline PC; Vulkan renders |
+| Market valley: mountains, a river and a modular timber bridge; queued stall service, residents shopping and sleeping on their own pallets | Offline PC; GPU renders |
+| Battle on the south road: arena fight panel in the market, up to 200 NPCs a side | Offline PC |
+| NPC formations: shield wall, testudo, spear wall, open order and wedge, chosen by leaders or set per side | Offline PC; war bench and Vulkan renders |
+| Hilt shove: push a close opponent back and off balance with the hilt (desktop R, shieldless NPC swordsmen) | Offline PC; not checked in the headset |
 | Biomes with ten named start points, wooded trails, meadow, heath, river and marsh lake | Offline PC and desktop OpenGL captures |
 | No Man's Land with NPC trench squads, capture points, deformable ground and mortar impacts | Offline PC and Vulkan captures |
 

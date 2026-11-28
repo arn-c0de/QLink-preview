@@ -2,6 +2,17 @@
 
 The project started on 2026-09-26. Newest entries are at the top. Offline, synthetic and headset results are distinguished below.
 
+## 2026-11-28 — Market valley, formations and hilt shove
+
+All items below are offline PC results. None has been checked in the headset yet.
+
+- **Market valley and river.** The Medieval Market now lies in a valley about 700 m across on a 2 by 2 km terrain, ringed by mountains with spruce forest, bare rock and snow. A river runs down the east of the valley and the east road crosses it on a timber trestle bridge built from a modular kit. There is no swimming or water physics yet.
+- **Stalls and residents.** Stallkeepers serve customers in arrival order, greet them and offer a ware. Residents on their way to work shop once a day and carry the item off in their bag. Residents gesture at meals, work and conversation, keep watch and sleep on their own pallets.
+- **Battles in the market.** Battle on the south road uses the arena fight panel at the south muster field with up to 200 NPCs a side; the player joins the southern army. A new Spawn fight window sets up groups, templates, tactics and formations in the arena and the market. A memory of recent opponents lowered the battle's simulation tick from 75.1 to 67.1 ms.
+- **Formations.** NPC groups can take the testudo, a spear wall, open order or a wedge besides the shield wall. Leaders choose from their group's weapons, or each side's drill is set for the round. Against archers the formations cost more than they save on the war bench, so leaders take none against bows.
+- **Hilt shove.** A sword fighter can drive the hilt into an opponent standing too close, pushing them back about half a metre and off balance for 0.6 s without a wound. Desktop players use R; NPC swordsmen without a shield do it on their own.
+- **Gallery.** New renders show the valley with the river and the bridge, a testudo walking in and a spear wall. [View the gallery](../README.md#gallery)
+
 ## 2026-11-28 — PC render gallery
 
 The gallery now includes Market Crossroads with its residents: the square on market day, a merchant greeting a customer, the afternoon shift at the produce stall and the east watch fighting an intruder. New arena views show six of the 17 authored wars as the lines meet, among them two shield walls, pikes against shields, push of pike and an archery battle. The Biomes trail views show the updated foliage lighting and ground textures. The aircraft views show the helicopter’s four-blade rotor, the fighter’s revised wing panels and the Cessna’s blue livery. [View the gallery](../README.md#gallery)

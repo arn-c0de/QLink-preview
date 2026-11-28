@@ -39,7 +39,7 @@ This repository is a **public preview**. It shows progress through renders, vide
 - **Aircraft damage and crew.** Aircraft and a car have an internal structure: hits, overload, fires, explosions and crashes break it apart part by part. Pilots wear flight gear with oxygen and night vision, and can black out from altitude or g-force. Offline only.
 - **NPC tactics.** Opt-in NPC sight, hearing, alert levels, morale and cover, squad commands and a squad leader trained by reinforcement learning. Offline only.
 - **Three new PC worlds.** Arena stages melee and archery bouts, Biomes connects meadows and woodland with trails, and No Man's Land runs a trench battle with NPC squads and simulated mortar impacts.
-- **Market town and arena wars.** Market Crossroads is lived in by named residents who trade, eat, rest and patrol, with missions where the town watch meets armed intruders. The arena stages 17 authored NPC wars of up to 50 against 50: shield walls, pike blocks, archery lines and armour or skill matchups. Offline PC only.
+- **Market town and arena wars.** Market Crossroads is lived in by named residents who trade, eat, rest and patrol, with missions where the town watch meets armed intruders. It lies in a mountain valley with a river and a timber bridge, and its south road hosts battles of up to 200 NPCs a side. The arena stages 17 authored NPC wars of up to 50 against 50: shield walls, pike blocks, archery lines and armour or skill matchups, with groups marching in formations. Offline PC only.
 - **Physical simulation.** Firearm mechanics, material damage (bullet holes, shoot-through walls, breaking timber, ricochets and fragments), vehicle dynamics and crash deformation, shallow-water surf, foliage contact and ragdolls.
 - **Tooling.** A desktop console and world editor, a character studio, plus Animation Lab, Sound Lab, Crash Lab and a scripted clip maker.
 
@@ -78,7 +78,13 @@ A timber-framed market town at a crossroads, lived in by named residents with th
 | **The merchant greets a customer** | **Afternoon shift at the produce stall** |
 | ![The merchant raises a hand behind bread and jugs](media/images/market-merchant-greeting.jpg) | ![The farmhand serves fruit and jugs after walking over from the barn](media/images/market-afternoon-produce.jpg) |
 
-When a visitor steps up, the merchant greets them and shows his goods, then returns to waiting once they leave. In the afternoon the farmhand walks from the barn to the produce stall and takes over the counter.
+When a visitor steps up, the merchant greets them and shows his goods, then returns to waiting once they leave. In the afternoon the farmhand walks from the barn to the produce stall and takes over the counter. Customers at a counter are now served in arrival order, and residents on their way to work stop once a day to buy something and put it in their bag.
+
+The town now lies in a valley about 700 m across, ringed by forested mountains with rock and snow on the peaks. A river comes down from a gorge in the north-east and passes the east watch, where the east road crosses it on a timber trestle bridge built from a modular kit (bay, trestle and abutment pieces). On the south road a muster field hosts battles of up to 200 NPCs a side, set up with the arena's fight panel.
+
+| Valley and river from above | Timber bridge on the east road |
+| --- | --- |
+| ![The river runs past the crossroads town and under the timber bridge, mountains behind](media/images/market-valley-river.jpg) | ![The east cart road leads onto the timber trestle bridge over the river](media/images/market-timber-bridge.jpg) |
 
 ### Arena
 
@@ -97,6 +103,12 @@ The arena also stages whole battles: 17 authored wars, most 50 against 50, in fo
 | ![A red pike block levels its shafts into a bigger blue shield wall](media/images/arena-war-pikes-against-shields.jpg) | ![Two pike walls in gambesons push into each other](media/images/arena-war-push-of-pike.jpg) |
 | **Archery battle (50 vs 50)** | **Pitched battle (50 vs 50)** |
 | ![Longbowmen in two lines loosing across the arena](media/images/arena-war-archery-battle.jpg) | ![Shields, longswords and archers of both sides mixed in the centre](media/images/arena-war-pitched-battle.jpg) |
+
+NPC groups can now march in formation: besides the shield wall there are the testudo with a roof of shields against arrows, a two-rank spear wall, open order and the wedge. Leaders pick one from their group's weapons, or each side's drill is set for the round. On the war bench the formations hold their shape, but against archers they cost more than they save, so leaders take none against bows.
+
+| Testudo walking in | Spear wall |
+| --- | --- |
+| ![A red testudo walks in with its shields roofed while blue archers wait](media/images/arena-formation-testudo.jpg) | ![Two staggered ranks in gambesons level their spears](media/images/arena-formation-spear-wall.jpg) |
 
 ### Biomes
 
