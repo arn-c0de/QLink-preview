@@ -4,7 +4,7 @@ The project started on 2026-09-26. Newest entries are at the top. Offline, synth
 
 ## 2026-11-28 — PC render gallery
 
-The gallery now includes the stalls and east watch at Market Crossroads. The Biomes trail views show the updated foliage lighting and ground textures. The aircraft views show the helicopter’s four-blade rotor, the fighter’s revised wing panels and the Cessna’s blue livery. [View the gallery](../README.md#gallery)
+The gallery now includes Market Crossroads with its residents: the square on market day, a merchant greeting a customer, the afternoon shift at the produce stall and the east watch fighting an intruder. New arena views show six of the 17 authored wars as the lines meet, among them two shield walls, pikes against shields, push of pike and an archery battle. The Biomes trail views show the updated foliage lighting and ground textures. The aircraft views show the helicopter’s four-blade rotor, the fighter’s revised wing panels and the Cessna’s blue livery. [View the gallery](../README.md#gallery)
 
 ## 2026-11-23 — Arena, Biomes and No Man's Land
 

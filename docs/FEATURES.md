@@ -46,6 +46,8 @@ State as of 2026-11-23. Each row gives the scope of validation.
 | Longer view distance from aircraft with thinner haze and far land | Offline |
 | Range and race ground materials, window sun patches and flashlight-lit rooms | Offline PC render reviews; headset review open |
 | Arena with NPC bouts, swords and shields, armour, unarmed fighting and archery | Offline PC |
+| Arena wars: 17 authored NPC battles up to 50 vs 50 (shield walls, pike blocks, archery, armour and skill matchups) | Offline PC; Vulkan renders |
+| Market Crossroads: named residents with work, meals and rounds, stall service, missions with intruders | Offline PC; Vulkan renders |
 | Biomes with ten named start points, wooded trails, meadow, heath, river and marsh lake | Offline PC and desktop OpenGL captures |
 | No Man's Land with NPC trench squads, capture points, deformable ground and mortar impacts | Offline PC and Vulkan captures |
 

@@ -39,6 +39,7 @@ This repository is a **public preview**. It shows progress through renders, vide
 - **Aircraft damage and crew.** Aircraft and a car have an internal structure: hits, overload, fires, explosions and crashes break it apart part by part. Pilots wear flight gear with oxygen and night vision, and can black out from altitude or g-force. Offline only.
 - **NPC tactics.** Opt-in NPC sight, hearing, alert levels, morale and cover, squad commands and a squad leader trained by reinforcement learning. Offline only.
 - **Three new PC worlds.** Arena stages melee and archery bouts, Biomes connects meadows and woodland with trails, and No Man's Land runs a trench battle with NPC squads and simulated mortar impacts.
+- **Market town and arena wars.** Market Crossroads is lived in by named residents who trade, eat, rest and patrol, with missions where the town watch meets armed intruders. The arena stages 17 authored NPC wars of up to 50 against 50: shield walls, pike blocks, archery lines and armour or skill matchups. Offline PC only.
 - **Physical simulation.** Firearm mechanics, material damage (bullet holes, shoot-through walls, breaking timber, ricochets and fragments), vehicle dynamics and crash deformation, shallow-water surf, foliage contact and ragdolls.
 - **Tooling.** A desktop console and world editor, a character studio, plus Animation Lab, Sound Lab, Crash Lab and a scripted clip maker.
 
@@ -63,13 +64,21 @@ The [feature inventory](docs/FEATURES.md) separates offline, live and planned st
 
 ## Gallery
 
-The November 28 gallery shows offline PC renders. The four dry Biomes landscapes come from the desktop OpenGL viewport. The rainy trail, Market Crossroads and the other game scenes use Vulkan on an RTX 3080. The Asset Lab renders below show each vehicle in isolation.
+The November 28 gallery shows offline PC renders. The four dry Biomes landscapes come from the desktop OpenGL viewport. The rainy trail, Market Crossroads, the arena battles and the other game scenes use Vulkan on an RTX 3080. The Asset Lab renders below show each vehicle in isolation.
 
 ### Market Crossroads
+
+A timber-framed market town at a crossroads, lived in by named residents with their own work, meals, rest and rounds. Missions set the day: an everyday market, a harvest delivery, an evening at the forest lodge, or an armed stranger reaching the east watch, the farm road or the timber road. All views come from the shared simulation running the mission.
 
 | Market square | East watch |
 | --- | --- |
 | ![Timber-framed stalls around the tree in the market square](media/images/market-stalls.jpg) | ![A guard and an intruder outside the eastern hall](media/images/watch-fight.jpg) |
+| **Market day from above** | **Residents** |
+| ![The square with its stalls and residents crossing it, the road north behind](media/images/market-square.jpg) | ![Town watch, merchant, woodcutter and farmhand standing on the cart road](media/images/market-residents.jpg) |
+| **The merchant greets a customer** | **Afternoon shift at the produce stall** |
+| ![The merchant raises a hand behind bread and jugs](media/images/market-merchant-greeting.jpg) | ![The farmhand serves fruit and jugs after walking over from the barn](media/images/market-afternoon-produce.jpg) |
+
+When a visitor steps up, the merchant greets them and shows his goods, then returns to waiting once they leave. In the afternoon the farmhand walks from the barn to the produce stall and takes over the counter.
 
 ### Arena
 
@@ -78,6 +87,16 @@ Two NPCs fight a longsword bout driven by the shared simulation. The side camera
 | Closing distance | High guard |
 | --- | --- |
 | ![Two NPCs facing each other with longswords in the sand arena](media/images/arena-npc-approach.jpg) | ![The fighter in blue raises a longsword above his head](media/images/arena-npc-overhead-guard.jpg) |
+
+The arena also stages whole battles: 17 authored wars, most 50 against 50, in four groups (mixed wars, one weapon a side, matchups, and armour or skill). Every fighter is a simulated NPC with its own weapon, armour and morale; the player joins South's front rank in a red tunic. The views below were taken 6 to 10 s after the start, as the lines meet.
+
+| Shield wall (30 vs 30, mail) | Great shield wall (50 vs 50) |
+| --- | --- |
+| ![Two shield walls meet, longswords in the second line and archers on the flanks](media/images/arena-war-shield-wall.jpg) | ![A hundred shield bearers in mail locked across the sand](media/images/arena-war-great-shield-wall.jpg) |
+| **Pikes against shields (38 vs 50)** | **Push of pike (40 vs 40)** |
+| ![A red pike block levels its shafts into a bigger blue shield wall](media/images/arena-war-pikes-against-shields.jpg) | ![Two pike walls in gambesons push into each other](media/images/arena-war-push-of-pike.jpg) |
+| **Archery battle (50 vs 50)** | **Pitched battle (50 vs 50)** |
+| ![Longbowmen in two lines loosing across the arena](media/images/arena-war-archery-battle.jpg) | ![Shields, longswords and archers of both sides mixed in the centre](media/images/arena-war-pitched-battle.jpg) |
 
 ### Biomes
 
