@@ -39,7 +39,8 @@ This repository is a **public preview**. It shows progress through renders, vide
 - **Aircraft damage and crew.** Aircraft and a car have an internal structure: hits, overload, fires, explosions and crashes break it apart part by part. Pilots wear flight gear with oxygen and night vision, and can black out from altitude or g-force. Offline only.
 - **NPC tactics.** Opt-in NPC sight, hearing, alert levels, morale and cover, squad commands and a squad leader trained by reinforcement learning. Offline only.
 - **Three new PC worlds.** Arena stages melee and archery bouts, Biomes connects meadows and woodland with trails, and No Man's Land runs a trench battle with NPC squads and simulated mortar impacts.
-- **Market town and arena wars.** Market Crossroads is lived in by named residents who trade, eat, rest and patrol, with missions where the town watch meets armed intruders. It lies in a mountain valley with a river and a timber bridge, and its south road hosts battles of up to 200 NPCs a side. The arena stages 17 authored NPC wars of up to 50 against 50: shield walls, pike blocks, archery lines and armour or skill matchups, with groups marching in formations. Offline PC only.
+- **Market town, fires, indoor air and arena wars.** Market Crossroads is lived in by named residents who trade, eat, rest and patrol, with a furnished two-storey tavern, walkable house interiors, joined timber-frame buildings, thatched roofs, hinged doors, window casements and shop shutters. Hearths burn individual logs in building air grids that carry smoke, O₂ and CO, stirred by people, swinging leaves and vehicles, while window and door leaves drive indoor daylight, eye adaptation and per-pixel sunbeams. It lies in a blended mountain valley with a river, timber bridge, mirrored storm puddles from roof runoff and a south road hosting battles of up to 200 NPCs a side. Arena wars (17 authored battles up to 50 against 50) add contact-holding formations and battle morale with flank fear, commander presence, rout, rally and yielding. Offline PC only.
+- **Voxel earth and astronomical sky.** A true 3D voxel earth models soil horizons (sod, topsoil, subsoil, clay, gravel, rock) under paved setts and gravel roads, with dug-over farm beds, settling, thrown clods, infiltration and drainage, traffic compaction, tunnel floors, and desktop digging tools (spade, shovel, pickaxe, hoe) with procedural sounds. A calendar sky drives the real sun, moon phases, sidereal stars, Milky Way, seasons and eclipses over Central Europe on both GPU renderers. Offline PC only.
 - **Physical simulation.** Firearm mechanics, material damage (bullet holes, shoot-through walls, breaking timber, ricochets and fragments), vehicle dynamics and crash deformation, shallow-water surf, foliage contact and ragdolls.
 - **Tooling.** A desktop console and world editor, a character studio, plus Animation Lab, Sound Lab, Crash Lab and a scripted clip maker.
 
@@ -64,7 +65,7 @@ The [feature inventory](docs/FEATURES.md) separates offline, live and planned st
 
 ## Gallery
 
-The November 28 gallery shows offline PC renders. The four dry Biomes landscapes come from the desktop OpenGL viewport. The rainy trail, Market Crossroads, the arena battles and the other game scenes use Vulkan on an RTX 3080. The Asset Lab renders below show each vehicle in isolation.
+The gallery shows offline PC renders updated through December 5. The four dry Biomes landscapes and the market storm-puddle view come from the desktop OpenGL viewport. The rainy trail, Market Crossroads, the tavern, room smoke, voxel earth, the arena battles and the other game scenes use Vulkan on an RTX 3080. The Asset Lab renders below show each vehicle in isolation.
 
 ### Market Crossroads
 
@@ -86,6 +87,16 @@ The town now lies in a valley about 700 m across, ringed by forested mountains w
 | --- | --- |
 | ![The river runs past the crossroads town and under the timber bridge, mountains behind](media/images/market-valley-river.jpg) | ![The east cart road leads onto the timber trestle bridge over the river](media/images/market-timber-bridge.jpg) |
 
+The market buildings were rebuilt with joined timber frames, photographic textures, a complete two-storey tavern, furnished walkable upper storeys, water-reed and long-straw thatched roofs (with 3D instanced stems and roof fire spread), hinged doors, parchment window casements and shop shutters on solid stays. Hearths burn individual shrinking logs inside per-building buoyant air grids that simulate smoke, oxygen, carbon monoxide and fireplace flue dampers; shutting a window or door changes both the airflow and the indoor daylight, alongside eye adaptation and per-pixel sunbeams. Roof runoff feeds mirrored storm puddles across the cobblestone square, an orchard delivery adds merchant balance scales and a fruit packing bench, and a 3D voxel earth lets the farm beds and meadow be genuinely dug with layered horizons, settling spoil, clods, drainage and digging tools.
+
+| Market tavern taproom at night | Hearth smoke with flue damper shut |
+| --- | --- |
+| ![Two-storey tavern taproom lit by its hearth fire and candle, with flagstones, casks, stew and a resident](media/images/market-tavern-night.jpg) | ![Simulated wood smoke filling a house room when the fireplace flue damper is shut](media/images/market-room-smoke.jpg) |
+| **Timber-frame houses and propped shutters** | **Storm puddles and thatched reed roof** |
+| ![Joined timber-frame street houses on cobblestones with propped shop shutters and glowing hearths inside](media/images/market-shutters-hearth.jpg) | ![Rain streaks, mirrored puddles with drop rings and a thatched reed house on the market square](media/images/market-storm-puddles.jpg) |
+| **Dug pit and spoil heap in voxel earth** | **Thatched farmstead and dug-over beds** |
+| ![A dug pit with exposed soil and heaped spoil beside tilled farm beds and meadow wildflowers](media/images/market-voxel-earth-pit.jpg) | ![Outlying thatched farmstead and barn beside dug-over voxel-earth beds, meadow and snowy mountains](media/images/market-valley-meadow.jpg) |
+
 ### Arena
 
 Two NPCs fight a longsword bout driven by the shared simulation. The side camera shows the fighters closing distance and raising their swords.
@@ -104,7 +115,7 @@ The arena also stages whole battles: 17 authored wars, most 50 against 50, in fo
 | **Archery battle (50 vs 50)** | **Pitched battle (50 vs 50)** |
 | ![Longbowmen in two lines loosing across the arena](media/images/arena-war-archery-battle.jpg) | ![Shields, longswords and archers of both sides mixed in the centre](media/images/arena-war-pitched-battle.jpg) |
 
-NPC groups can now march in formation: besides the shield wall there are the testudo with a roof of shields against arrows, a two-rank spear wall, open order and the wedge. Leaders pick one from their group's weapons, or each side's drill is set for the round. On the war bench the formations hold their shape, but against archers they cost more than they save, so leaders take none against bows.
+NPC groups can now march in formation: besides the shield wall there are the testudo with a roof of shields against arrows, a two-rank spear wall, open order and the wedge. Leaders pick one from their group's weapons, or each side's drill is set for the round. Formations now hold together in contact (the testudo keeps its flat shield roof and flank shields on contact, crescents send rear arcs in, and standing walls press out of standoffs). A new battle morale system models flank and rear fear, commander presence and falls, contagion, breathers in group fights, rout, rally, pursuit and yielding when caught, so offline war-bench battles now decide mostly by rout rather than to the last man.
 
 | Testudo walking in | Spear wall |
 | --- | --- |
@@ -224,4 +235,4 @@ Clips are rig-independent `.qlanim` files. They are edited in Animation Lab and 
 
 ---
 
-*Preview updated 2026-11-28.*
+*Preview updated 2026-12-05.*

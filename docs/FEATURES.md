@@ -1,6 +1,6 @@
 # Features
 
-State as of 2026-11-23. Each row gives the scope of validation.
+State as of 2026-12-05. Each row gives the scope of validation.
 
 - **Live (1 device):** observed working on one Quest 3 in a bounded session.
 - **Offline:** passes automated PC tests and, for visual features, inspected PC renders; current headset behavior remains unconfirmed.
@@ -48,9 +48,15 @@ State as of 2026-11-23. Each row gives the scope of validation.
 | Arena with NPC bouts, swords and shields, armour, unarmed fighting and archery | Offline PC |
 | Arena wars: 17 authored NPC battles up to 50 vs 50 (shield walls, pike blocks, archery, armour and skill matchups) | Offline PC; Vulkan renders |
 | Market Crossroads: named residents with work, meals and rounds, stall service, missions with intruders | Offline PC; Vulkan renders |
-| Market valley: mountains, a river and a modular timber bridge; queued stall service, residents shopping and sleeping on their own pallets | Offline PC; GPU renders |
+| Market valley: mountains, a river and a modular timber bridge; blended meadow terrain, hedgerows, hillside woodland, wheel-rutted roads and cobblestone square; queued stall service, orchard delivery, packing bench and residents shopping/sleeping | Offline PC; Vulkan renders |
+| Market buildings: joined timber frames, two-storey tavern, furnished walkable house interiors, hinged doors, parchment casements, shop shutters on stays and building damage | Offline PC; Vulkan renders |
+| Thatched roofs (water reed and long straw) with 3D instanced stems, rain soaking, arrow lodging and spreading roof fire | Offline PC; GPU renders |
+| Building daylight and fire light with moving door/window/shutter leaves, eye adaptation and per-pixel sunbeams | Offline PC; Vulkan, OpenGL and CPU paths |
+| Roof runoff, eave drip lines and mirrored storm puddles with rain rings; rain washes away arena blood | Offline PC; Vulkan and OpenGL renders |
+| Seasons and astronomical calendar sky (real sun, moon phases, sidereal stars, Milky Way and eclipses over Central Europe) | Offline PC; GPU renderers (CPU keeps earlier sky) |
 | Battle on the south road: arena fight panel in the market, up to 200 NPCs a side | Offline PC |
-| NPC formations: shield wall, testudo, spear wall, open order and wedge, chosen by leaders or set per side | Offline PC; war bench and Vulkan renders |
+| NPC formations: shield wall, testudo, spear wall, open order and wedge, holding blocks in contact, chosen by leaders or set per side | Offline PC; war bench and Vulkan renders |
+| Battle morale: flank/rear fear, commander presence and falls, contagion, lulls, group rout, rally, pursuit and yielding | Offline PC; war and duel benches, GPU render |
 | Hilt shove: push a close opponent back and off balance with the hilt (desktop R, shieldless NPC swordsmen) | Offline PC; not checked in the headset |
 | Biomes with ten named start points, wooded trails, meadow, heath, river and marsh lake | Offline PC and desktop OpenGL captures |
 | No Man's Land with NPC trench squads, capture points, deformable ground and mortar impacts | Offline PC and Vulkan captures |
@@ -99,7 +105,10 @@ State as of 2026-11-23. Each row gives the scope of validation.
 | Altitude hypoxia and g-force blackout with tunnel vision and grey-out | Offline |
 | Night-vision goggles with tube gain and battery | Offline desktop and GPU render path |
 | 6-DOF unguided rockets, mounted rotary guns and a ballistics simulator, each with a scenario bench | Offline |
-| PC sound: engine, tyres, wind, footsteps, shots and handling | Offline playback and Sound Lab reviews; headset audio open |
+| Wood fires and indoor air: individual rigid-body burning/crumbling logs, buoyant building air grids, room smoke, O₂/CO breathing, NPC smoke obscuration, flue dampers, air stirring and outdoor plumes | Offline PC; Vulkan renders and live-play bench |
+| Voxel earth: 3D layered soil horizons, setts/gravel covers, dug-over beds, settling, thrown clods, drainage, traffic packing, tunnel floors and desktop digging tools (spade, shovel, pickaxe, hoe) | Offline desktop path; not yet inventory items, no VR digging |
+| Experimental Vulkan compute ground-fluid flow (opt-in, off by default) | Offline PC |
+| PC sound: engine, tyres, wind, rain, drips, footsteps, shots, handling, doors, casements, shutters, dampers and digging | Offline playback and Sound Lab reviews; headset audio open |
 
 See [Simulation and health](SIMULATION.md) for details.
 
