@@ -37,6 +37,7 @@ State as of 2026-12-05. Each row gives the scope of validation.
 | Race circuit with a drivable car, opening doors and tyre marks | Offline |
 | Shooting range with distance targets, moving targets, pickup supplies and shoot-through props | Offline |
 | Two-storey, six-room training house with furnished rooms, stairs and fire escape | Offline |
+| Hospital treatment room with selectable patient cases, a stocked cabinet, instrument trolley and outcome debrief | Offline desktop |
 | Shuffled hostage and armed-suspect encounters, backup gunmen and saved score | Offline |
 | Armed figures return fire around cover, reload, react to hits and drop weapons | Offline |
 | NPC sight, hearing, alert levels, morale and reasoned cover | Offline; opt-in |
@@ -95,6 +96,8 @@ State as of 2026-12-05. Each row gives the scope of validation.
 | Melee with simulated weapon contact, guards, parries, stamina and hit reactions | Offline PC |
 | Archery with individual arrows, nocking, drawing and NPC archers | Offline PC |
 | Player health: traced organ hits, fractures, bleeding, breathing, consciousness, grip, death | Offline |
+| Medical care with wound examination, dressings, splints, IV fluids, medication and staged surgery | Offline desktop |
+| Bedside patient monitor with individually attachable sensors and live simulated readings | Offline desktop |
 | Injury rendering on CPU and GPU: entry/exit wounds, blood on skin and clothing, ragdolls | Offline |
 | Car driving, seats, opening doors, tyre marks and crash deformation | Offline PC path |
 | Crushed or punctured tyres and bent rims affect rolling | Offline |

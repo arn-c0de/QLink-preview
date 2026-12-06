@@ -18,9 +18,14 @@ Each posed player and range figure has its own health model:
 - **Reactions.** Faces flinch, show pain and look at the wound. A standing figure presses on wounds it can reach and guards one it cannot. Unconscious and dead bodies become ragdolls with limb contact.
 - **Clothing.** Each worn garment records entry and exit marks, blood and wetness (rain or water) separately.
 - **Desktop HUD.** A health page shows a front/back hit map, the organs struck and the hit counts.
-- **First aid.** A desktop player starts with two carried bandages, can pick up more and can wrap a reachable bleeding region. The wrap stops that region's bleeding; it does not heal unrelated wounds. VR use and a visible bandage mesh are still open.
 
-This is a game model. It is not a medical or wound-ballistics model.
+## Medical care and the Hospital
+
+Circulation, blood loss, breathing, oxygenation and consciousness evolve on the same simulated patient. A casualty's condition can change during an examination or a procedure. The desktop care menu offers actions for the targeted body region and available kit, including dressings, splints, IV fluids, medication and surgical steps such as removing retained fragments and suturing.
+
+The Hospital is a playable desktop treatment room with a couch, stocked cabinet, instrument trolley, IV stand and patient monitor. Players can hang an IV bag and attach ECG leads, a blood pressure cuff and a finger probe. The monitor shows readings from the patient's current condition. Cases include blood loss, chest injury, fractures and cardiac arrest. The debrief records the outcome, blood loss, fluids given, care timeline and mistakes flagged by the scenario.
+
+Offline tests cover bedside interactions, and a scripted bench compares untreated cases, care and common mistakes within the game model. Current validation covers offline PC play.
 
 ## Firearms and material damage
 

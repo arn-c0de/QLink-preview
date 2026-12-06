@@ -2,6 +2,12 @@
 
 The project started on 2026-09-26. Newest entries are at the top. Offline, synthetic and headset results are distinguished below.
 
+## 2026-12-06 — Medical simulation and bedside cases
+
+- The health simulation now connects wound care, fractures, surgery, circulation, breathing and medication effects on the same patient.
+- The desktop Hospital adds selectable cases, hands-on IV and monitor interaction, and a debrief with the outcome, care timeline and mistakes flagged by the scenario.
+- Offline scripted cases compare untreated progression with care and common mistakes. [Medical simulation and bedside cases](SIMULATION.md#medical-care-and-the-hospital)
+
 ## 2026-12-05 — Voxel earth, indoor fires and air, building light, calendar sky and battle morale
 
 All items below are offline PC results. None has been checked in the headset yet.
