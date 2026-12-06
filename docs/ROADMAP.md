@@ -35,15 +35,16 @@ gantt
     M9 Public beta           :m9, after m8, 6w
 ```
 
-## Vision: a complete simulated world
+## Vision: a sandbox engine and online open world
 
-The runtime milestones above make the headset path reliable. The long-term goal goes further: one connected, fully simulated world that people enter from VR or from a normal PC desktop, alone or together.
+The runtime milestones above make the headset path reliable. The overarching goal is broader: **qlink** is being built as a **sandbox engine** whose currently developed modules will all come together into **one unified construct** — a single simulation for everything together, set in an **online-playable open world** that people can enter from VR or from a normal PC desktop, alone or together.
 
+- **Modular build-up into one whole.** Today's separate scenes and domain modules (health and medicine, melee and firearms, NPC everyday life and battle tactics, vehicles, aircraft, voxel earth, fire and indoor air, weather, water, architecture and material damage) are building blocks of one engine, designed to operate side by side in the same simulation rather than stay isolated demos.
+- **One simulation for everything together.** Bodies with organs and injuries, medical care, materials that break, vehicles that deform, digging and soil, fires and airflow, water, weather, foliage and NPCs all share one authoritative simulation. Everything players interact with nearby is simulated, not faked.
+- **Online-playable open world.** The target is a persistent, contiguous open world that streams regions and player constructions and can be played online with others. Existing islands, markets, ranges, hospitals, arenas and race circuits are separate authored scenes today; contiguous streaming and public online play remain planned work.
 - **One world, two ways in.** The same simulation runs in VR on the headset and in 2D on the desktop. VR and desktop players share the same places, bodies, physics and health system.
 - **Your own space as the entrance.** You start in a personal home with your own avatar. From there, portals lead to worlds, activities and, once the OpenXR runtime exists, to Steam and other VR games. You return to the same home afterwards.
-- **A connected landscape and authored places.** A future contiguous map may stream persistent regions and player constructions. Existing islands, ranges and race circuits are separate authored scenes today; they are not adjacent map regions.
 - **Multiplayer.** The same server-side simulation owns shared physics, hits and injuries. Synthetic replication and local UDP loopback work; an integrated live VR/desktop session, secure access and interest management remain to be built.
-- **Simulation all the way down.** Bodies with organs and injuries, materials that break, vehicles that deform, water, weather and foliage. Everything players interact with nearby is simulated, not faked.
 - **Creators.** Later, tools let people compose approved assets into their own places and share them deliberately.
 
 ### World stages

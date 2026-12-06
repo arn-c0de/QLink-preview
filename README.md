@@ -1,4 +1,4 @@
-# QLink - Game and Simulation Engine — Linux PCVR for Quest 3 (project preview)
+# QLink — Sandbox & Simulation Engine + Linux PCVR for Quest 3 (project preview)
 <br>
 
 ## Videos
@@ -7,10 +7,11 @@
 | :---: | :---: | :---: |
 | [![Race Track](https://img.youtube.com/vi/eQ5rVYOXnUo/mqdefault.jpg)](https://www.youtube.com/watch?v=eQ5rVYOXnUo) | [![Bullet Penetration](https://img.youtube.com/vi/fvKUhI66D1c/mqdefault.jpg)](https://www.youtube.com/watch?v=fvKUhI66D1c) | [![Shoothouse](https://img.youtube.com/vi/1Sw6SI0MJxI/mqdefault.jpg)](https://www.youtube.com/watch?v=1Sw6SI0MJxI) |
 
-**qlink** is an independent research project that brings wired PC VR to Linux for the Meta Quest 3. The PC renders the whole VR world, including the home, the avatar and its body IK, the applications and the final frames. It streams the result over the USB cable to the stock Quest Link receiver. Nothing is installed on the headset, and no custom Quest app is involved.
+**qlink** is an independent project building a **sandbox engine** for desktop PC and VR, alongside a wired Linux PCVR implementation for the Meta Quest 3. Today, individual modules — characters, medical simulation, combat, NPC everyday life and tactics, vehicles, aircraft, voxel earth, weather, indoor air and fire, modular architecture and material damage — are developed and tested step by step. The long-term goal is for all of these modules to converge into **one unified construct**: a single simulation for everything together, set in an **online-playable open world** (see the [roadmap and vision](docs/ROADMAP.md#vision-a-sandbox-engine-and-online-open-world)).
 
-- **No Quest Link PC app.** qlink runs on Linux without Meta's Quest Link (Oculus) PC software. The Linux host talks to the stock Link receiver on the headset directly.
-- **The PC world is the Link home.** The headset shows a PC-rendered world in place of the usual Link home. The desktop can play the same world in 2D. A new shared simulation is being integrated; the headset path has not switched to it yet.
+- **One sandbox engine, built modularly.** Systems are developed across focused scenes today so they can later work together inside one shared simulation and one persistent, contiguous open world playable online (planned; built-in worlds are currently separate offline scenes).
+- **No Quest Link PC app.** For VR, qlink runs on Linux without Meta's Quest Link (Oculus) PC software. The PC renders the world, avatar/IK and final frames and streams them over USB directly to the stock Quest Link receiver — nothing is installed on the headset, and no custom Quest app is involved.
+- **The PC world is the Link home.** The headset shows a PC-rendered world in place of the usual Link home, and the desktop can play the same world in 2D. A shared simulation is being integrated; the headset path has not switched to it yet.
 - **Goal: replace the Link app completely.** A future OpenXR runtime is meant to let Steam and other VR games start through qlink, and return to the home afterwards (see the [roadmap](docs/ROADMAP.md)). This is planned, not available yet.
 
 This repository is a **public preview**. It shows progress through renders, videos and short write-ups. The source code, internal research notes and protocol documentation are not published here.
