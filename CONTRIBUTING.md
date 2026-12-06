@@ -13,7 +13,7 @@ qlink is a **very early development version**. It is under active development, a
 | Help with development, UI, testing or documentation | [Offer to help issue](../../issues/new?template=offer-help.yml) |
 | Ask a question or start a discussion | [Discussions](../../discussions) |
 
-Asset contributors work in private repositories of the [QLink Engine](https://github.com/QLink-Engine) organisation, one per area; access is by invitation after a [request by mail](https://arn-c0de.de/qlink/#contribute). Test versions and other collaboration are offered **by invitation** later on. Registering interest does not guarantee an invitation.
+Asset contributors work in private repositories of the [QLink Engine](https://github.com/QLink-Engine) organisation, one per area; access is by invitation after a [request by mail](https://arn-c0de.de/qlink/#contribute). Test versions and other collaboration are offered **by invitation** later on. Merged asset work is credited in the [Hall of Fame](HALL_OF_FAME.md). Registering interest does not guarantee an invitation.
 
 ## Labels
 

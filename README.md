@@ -23,7 +23,7 @@ This repository is a **public preview**. It shows progress through renders, vide
 >
 > **Renders are updated regularly**, so this repository shows how the project progresses over time. See the [progress log](docs/PROGRESS.md).
 >
-> **Test versions and contributors:** there are no public builds yet. Later, test versions and collaboration will be offered **by invitation**. If you are interested, open a [tester interest](../../issues/new?template=tester-interest.yml) or [offer to help](../../issues/new?template=offer-help.yml) issue. **3D artists and sound designers** can already join: pick your asset areas and [request access](https://arn-c0de.de/qlink/#contribute).
+> **Test versions and contributors:** there are no public builds yet. Later, test versions and collaboration will be offered **by invitation**. If you are interested, open a [tester interest](../../issues/new?template=tester-interest.yml) or [offer to help](../../issues/new?template=offer-help.yml) issue. **3D artists and sound designers** can already join: pick your asset areas and [request access](https://arn-c0de.de/qlink/#contribute). Contributors are credited in the [Hall of Fame](HALL_OF_FAME.md).
 >
 > **Ideas and feedback are welcome** through [issues](../../issues/new/choose) and [Discussions](../../discussions). See [CONTRIBUTING.md](CONTRIBUTING.md).
 
