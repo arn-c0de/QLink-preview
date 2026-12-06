@@ -167,6 +167,18 @@ One simulated mortar impact seen from 35 m away. The flash gives way to thrown e
 
 The bottom row shows the vehicle models in the Asset Lab. All vehicles are original, unbranded models.
 
+### Ambulance
+
+The drivable ambulance in the Hospital scene has a walk-in patient compartment. Its shelves hold the same usable supplies as the treatment room, and the portable monitor connects to a patient on the docked stretcher.
+
+| Front | Rear |
+| --- | --- |
+| ![Ambulance front and cab roof](media/images/ambulance-front.jpg) | ![Ambulance rear doors and step](media/images/ambulance-rear.jpg) |
+
+| Patient compartment | Medical supplies |
+| --- | --- |
+| ![Stretcher and attendant bench inside the ambulance](media/images/ambulance-compartment.jpg) | ![Medical stock and portable monitor on the ambulance worktop](media/images/ambulance-supplies.jpg) |
+
 ### Outfits
 
 | Operator | Civilian | Jet pilot | Helicopter pilot |
