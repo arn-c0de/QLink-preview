@@ -9,10 +9,11 @@ qlink is a **very early development version**. It is under active development, a
 | Suggest a feature, world or tool | [Idea issue](../../issues/new?template=idea.yml) |
 | Comment on a render, video or document | [Feedback issue](../../issues/new?template=feedback.yml) |
 | Test future builds | [Tester interest issue](../../issues/new?template=tester-interest.yml) |
-| Help with development, art or sound | [Offer to help issue](../../issues/new?template=offer-help.yml) |
+| Contribute 3D models, textures, clothing, characters, animation or sound | [Request access by area](https://arn-c0de.de/qlink/#contribute) |
+| Help with development, UI, testing or documentation | [Offer to help issue](../../issues/new?template=offer-help.yml) |
 | Ask a question or start a discussion | [Discussions](../../discussions) |
 
-Test versions and collaboration are offered **by invitation** later on. Registering interest does not guarantee an invitation.
+Asset contributors work in private repositories of the [QLink Engine](https://github.com/QLink-Engine) organisation, one per area; access is by invitation after a [request by mail](https://arn-c0de.de/qlink/#contribute). Test versions and other collaboration are offered **by invitation** later on. Registering interest does not guarantee an invitation.
 
 ## Labels
 

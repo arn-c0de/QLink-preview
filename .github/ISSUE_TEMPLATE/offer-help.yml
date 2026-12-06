@@ -1,11 +1,13 @@
 name: Offer to help
-description: Offer skills or time for future collaboration (by invitation).
+description: Offer development, UI, testing or documentation help (by invitation).
 title: "[Help]: "
 labels: ["collaboration", "status: needs triage"]
 body:
   - type: markdown
     attributes:
       value: |
+        **Artists and sound designers:** 3D models, textures, clothing, characters, animation and sound go through the asset areas instead. Pick your areas and request access on the [QLink page](https://arn-c0de.de/qlink/#contribute); you get an invitation to the private QLink Engine repositories.
+
         The source code is not public yet. Collaboration will be offered **by invitation** once the project is ready for it. This issue registers your interest; it is not a guarantee of an invitation.
 
         Do not post private contact details, credentials or account information here. If an invitation follows, contact details are exchanged privately.
@@ -18,8 +20,7 @@ body:
         - label: Vulkan, rendering or shaders
         - label: Video encoding or USB / transport
         - label: OpenXR or VR runtimes
-        - label: 3D art, characters, textures or animation
-        - label: Sound design
+        - label: UI design
         - label: Testing on different hardware
         - label: Documentation
   - type: textarea
