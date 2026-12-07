@@ -29,6 +29,12 @@ This repository is a **public preview**. It shows progress through renders, vide
 
 ![Birches shading a trail in the Biomes world](media/images/biomes-birch-grove.jpg)
 
+## Expanded world vision
+
+The planned destination is a persistent living world for desktop and VR: existing scenes joined into one large landscape, complete ship/fluid simulation, fully customizable humans, freely sculptable mesh figures, military combined-arms modes and buildings that break into components and collapse through structural integrity. Society with NPC memory, finite supply-chain economies, functional construction/repair, ecosystems, social spaces and creator publishing connect these systems into lasting consequences.
+
+These are planned milestones, not completed features or dated release promises. Acceptance includes durable state, measured scale and reliable operation, plus separately validated embodied VR and public multiplayer. See the [complete milestone scope and acceptance](docs/MILESTONES.md) and the [roadmap](docs/ROADMAP.md#expanded-engine-and-living-world-milestones-2026-12-07).
+
 ## Highlights
 
 - **Native USB streaming to the stock Link receiver.** On one Quest 3, the Linux host completed the session handshake and started the stock Link runtime. It streamed a PC-rendered world as 4128 × 2208 side-by-side HEVC at 72 Hz while receiving head, controller and optical-hand tracking. One bounded run displayed frames for 120 s.

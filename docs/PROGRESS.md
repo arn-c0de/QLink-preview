@@ -2,6 +2,16 @@
 
 The project started on 2026-09-26. Newest entries are at the top. Offline, synthetic and headset results are distinguished below.
 
+## 2026-12-07 — Expanded engine and living-world planning
+
+Documentation update; this entry does not announce completed implementation, new test passes, live multiplayer or headset validation.
+
+- Added complete ship/shared-fluid simulation, human customization, freely sculptable mesh figures, military combined-arms modes and every-building destruction with integrity-driven collapse to the planned system gates.
+- Added OW1: combine existing worlds and their systems into one large contiguous landscape, including continuous travel, streaming, persistence and shared authority.
+- Added persistent living-world progression, society/NPC agency, connected economy, universal interaction/making, ecosystems/life cycles, social online spaces, creator publishing, emergent stories, reliable measured operation and embodied VR.
+- Distinguished existing damage and character-authoring foundations from full acceptance. Building-integrity/cascade code and tests in the development checkout do not establish every-world coverage, inspected rendered collapse or public multiplayer.
+- Defined a causal integration proof: storm → bridge failure → supply disruption → changed prices/NPC plans → player transport/repair → durable recovery after restart. [Full milestones and acceptance](MILESTONES.md)
+
 ## 2026-12-06 — Medical simulation and bedside cases
 
 - The health simulation now connects wound care, fractures, surgery, circulation, breathing and medication effects on the same patient.
