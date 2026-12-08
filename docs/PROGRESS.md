@@ -2,6 +2,15 @@
 
 The project started on 2026-09-26. Newest entries are at the top. Offline, synthetic and headset results are distinguished below.
 
+## 2026-12-08 — Preview navigation and community documentation
+
+Documentation only; no new engine, headset or multiplayer validation is claimed.
+
+- Shortened the overview with a status table and direct participation links.
+- Moved the complete [gallery](GALLERY.md) to its own page, preserving its media and captions.
+- Added the [FAQ](FAQ.md), [security policy](../SECURITY.md) and [Code of Conduct](../CODE_OF_CONDUCT.md).
+- Added a GitHub Actions workflow for local file, heading anchor and external link checks on pushes and pull requests, with manual runs also available.
+
 ## 2026-12-07 — Expanded engine and living-world planning
 
 Documentation update; this entry does not announce completed implementation, new test passes, live multiplayer or headset validation.
@@ -29,7 +38,7 @@ All items below are offline PC results. None has been checked in the headset yet
 - **Roof runoff, mirrored storm puddles, seasons and calendar sky.** Rain collects on roofs and awnings, runs off tiled eaves in drip lines and feeds ground fluid puddles; both the desktop OpenGL viewport and the Vulkan renderer now draw mirrored storm puddles with capillary rain rings, while arena ground blood washes away in rain. Added seasons and an astronomical calendar sky (`SkyClock`) driving real sun and moon paths over Central Europe (50° N, 10° E), moon phases, sidereal stars, Milky Way and real-date solar/lunar eclipses on both GPU renderers (the CPU reference renderer keeps the earlier sky). Added an opt-in Vulkan compute fluid flow path (off by default).
 - **Battle morale, contact formations and NPC polish.** Implemented battle morale: flank and rear fear, commander presence and falls, fear contagion, breathers in group fights, group wavering, rout, rally, pursuit and yielding when caught. On the offline war bench (51 fights), battles now decide mostly by rout (39 of 51 decided, winner keeping 65 % and loser 18 %, versus fights to the last man before), and 62 % of duels end by yielding. Contact formations were reworked so the testudo holds its flat-roofed block and flank shields in contact, crescents send rear arcs in and standing formations press out of standoffs. Fixed NPC armour, clothing and helmet-hair layering and completed an NPC gait audit (upright walk, whole-foot locking, terrain-following residents).
 - **Performance and benches.** Added static building shadow caching, cached building light for unchanged puddle runs, 32-byte fluid cells, spatial collider indexing for batched leaf probes (all market shutters swinging at once dropped from 187.8 to 8.5 ms per sim tick), Vulkan foliage vertex reuse and frustum culling, and `market-rain` / `market-smoke` live-play bench scenarios.
-- **Gallery.** Added six offline PC renders showing the market tavern at night, room smoke with a shut flue damper, timber-frame street houses with propped shutters, storm puddles with a thatched reed roof, a dug pit in the voxel earth and the thatched farmstead in the blended meadow valley. [View the gallery](../README.md#gallery)
+- **Gallery.** Added six offline PC renders showing the market tavern at night, room smoke with a shut flue damper, timber-frame street houses with propped shutters, storm puddles with a thatched reed roof, a dug pit in the voxel earth and the thatched farmstead in the blended meadow valley. [View the gallery](GALLERY.md)
 
 ## 2026-11-28 — Market valley, formations and hilt shove
 
@@ -40,18 +49,18 @@ All items below are offline PC results. None has been checked in the headset yet
 - **Battles in the market.** Battle on the south road uses the arena fight panel at the south muster field with up to 200 NPCs a side; the player joins the southern army. A new Spawn fight window sets up groups, templates, tactics and formations in the arena and the market. A memory of recent opponents lowered the battle's simulation tick from 75.1 to 67.1 ms.
 - **Formations.** NPC groups can take the testudo, a spear wall, open order or a wedge besides the shield wall. Leaders choose from their group's weapons, or each side's drill is set for the round. Against archers the formations cost more than they save on the war bench, so leaders take none against bows.
 - **Hilt shove.** A sword fighter can drive the hilt into an opponent standing too close, pushing them back about half a metre and off balance for 0.6 s without a wound. Desktop players use R; NPC swordsmen without a shield do it on their own.
-- **Gallery.** New renders show the valley with the river and the bridge, a testudo walking in and a spear wall. [View the gallery](../README.md#gallery)
+- **Gallery.** New renders show the valley with the river and the bridge, a testudo walking in and a spear wall. [View the gallery](GALLERY.md)
 
 ## 2026-11-28 — PC render gallery
 
-The gallery now includes Market Crossroads with its residents: the square on market day, a merchant greeting a customer, the afternoon shift at the produce stall and the east watch fighting an intruder. New arena views show six of the 17 authored wars as the lines meet, among them two shield walls, pikes against shields, push of pike and an archery battle. The Biomes trail views show the updated foliage lighting and ground textures. The aircraft views show the helicopter’s four-blade rotor, the fighter’s revised wing panels and the Cessna’s blue livery. [View the gallery](../README.md#gallery)
+The gallery now includes Market Crossroads with its residents: the square on market day, a merchant greeting a customer, the afternoon shift at the produce stall and the east watch fighting an intruder. New arena views show six of the 17 authored wars as the lines meet, among them two shield walls, pikes against shields, push of pike and an archery battle. The Biomes trail views show the updated foliage lighting and ground textures. The aircraft views show the helicopter’s four-blade rotor, the fighter’s revised wing panels and the Cessna’s blue livery. [View the gallery](GALLERY.md)
 
 ## 2026-11-23 — Arena, Biomes and No Man's Land
 
 - **Arena.** NPCs can duel and fight in teams. The PC simulation handles sword and shield contact, armour, unarmed strikes and archery, including individual arrows in the quiver.
 - **Biomes.** Ten starting points cover the meadow, woods, heath, river and lake. The world adds a worn trail, forest-floor materials, distance haze, and rain with puddles and drop rings.
 - **No Man's Land.** Two NPC infantry teams fight across trench networks and capture points. Mortar impacts throw dirt and leave craters in the simulated terrain. Optional harassing fire produces impacts during exploration.
-- **PC gallery.** New renders show a longsword duel between NPCs, four views of Biomes, and three stages of the same mortar impact. [View the gallery](../README.md#gallery)
+- **PC gallery.** New renders show a longsword duel between NPCs, four views of Biomes, and three stages of the same mortar impact. [View the gallery](GALLERY.md)
 
 ## 2026-11-15: Aircraft damage, crew gear, NPC tactics and benches
 

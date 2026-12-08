@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Report a security vulnerability privately
+    url: https://arn-c0de.de/?tab=contact
+    about: Use subject [QLink Security]. Do not post exploit details or sensitive information in public issues.
   - name: Contribute 3D models, textures, animation or sound
     url: https://arn-c0de.de/qlink/#contribute
     about: Pick your asset areas and request access to the private QLink Engine repositories by mail.

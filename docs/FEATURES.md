@@ -1,6 +1,7 @@
 # Features
 
-State as of 2026-12-05. Each row gives the scope of validation.
+Each row gives the scope of validation. See the [progress log](PROGRESS.md) for
+dated development results; documentation updates do not imply new test passes.
 
 - **Live (1 device):** observed working on one Quest 3 in a bounded session.
 - **Offline:** passes automated PC tests and, for visual features, inspected PC renders; current headset behavior remains unconfirmed.
