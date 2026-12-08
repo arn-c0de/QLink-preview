@@ -1,0 +1,24 @@
+// Render with neato -n2 -Tpng media/images/qlink-usb.dot -o media/images/qlink-usb.png
+digraph QLink {
+  graph [layout=neato, bgcolor="#101b2b", pad=0.32, dpi=144, splines=line, outputorder=edgesfirst]
+  node [shape=plain, fontname="DejaVu Sans", fontcolor="#eff6fa"]
+  edge [penwidth=3.5, arrowsize=1.15]
+
+  heading [pos="380,328!", label=<<FONT POINT-SIZE="30"><B>QLink over USB</B></FONT>>]
+  subhead [pos="380,293!", label="How Linux streams VR to a Quest 3", fontsize=17]
+  node [shape=box, style="rounded,filled", fillcolor="#1e3349", color="#557289", penwidth=1.5, width=3.0, height=1.50]
+  pc [pos="108,185!", label=<<FONT POINT-SIZE="23"><B>Linux PC</B></FONT><BR/><FONT POINT-SIZE="14">QLink renders and<BR/>encodes stereo frames</FONT>>]
+  quest [pos="652,185!", label=<<FONT POINT-SIZE="23"><B>Quest 3</B></FONT><BR/><FONT POINT-SIZE="14">Built-in Quest<BR/>Link receiver</FONT>>]
+  node [shape=plain, style="", width=0, height=0]
+  video [pos="380,230!", label="HEVC stereo video", fontcolor="#67e1ce", fontsize=17]
+  tracking [pos="380,144!", label="Head & hand tracking", fontcolor="#ffc87a", fontsize=17]
+  node [shape=point, width=0, height=0, label="", style=invis]
+  v1 [pos="216,211!"] v2 [pos="544,211!"]
+  t1 [pos="216,163!"] t2 [pos="544,163!"]
+  v1 -> v2 [color="#67e1ce"]
+  t2 -> t1 [color="#ffc87a"]
+  node [shape=plain, style="", width=0, height=0]
+  setup [pos="380,102!", label="No Meta PC app  •  Nothing installed on the headset", fontsize=15]
+  result [pos="380,49!", label=<<FONT POINT-SIZE="20"><B>4128 × 2208   ·   72 Hz</B></FONT>>]
+  scope [pos="380,22!", label="Early research  ·  Tested on one Quest 3", fontsize=14, fontcolor="#b9cbd8"]
+}
