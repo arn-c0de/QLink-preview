@@ -27,6 +27,18 @@ uses the shared simulation by default; the native headset session still uses the
 older home path. Offline results do not establish current headset behavior.
 See the [feature inventory](docs/FEATURES.md) for precise validation limits.
 
+## Latest development · 2026-12-10
+
+Recent offline work adds bag-mask ventilation and finite oxygen supplies,
+patient-bound monitor trends, richer inventory information and equipment
+condition, counted ammunition, and more varied shoothouse encounters. The
+Housewright building kit now generates the hospital and market buildings, with
+material-specific damage and plastic fires. [Read the dated progress log](docs/PROGRESS.md).
+
+These results cover targeted simulation tests and PC reviews. Broader suites
+still have open failures, and loaded desktop scenes still need frame-cadence
+work. They do not establish new headset or online multiplayer support.
+
 ## Gallery
 
 These are offline PC renders, not headset captures. The Biomes view uses desktop
@@ -70,4 +82,4 @@ the [security policy](SECURITY.md). Preview media are subject to the [license](L
 
 ---
 
-*Overview updated 2026-12-08. Gallery captures through 2026-12-05; see the progress log for dated results.*
+*Overview updated 2026-12-10. Gallery captures through 2026-12-05; see the progress log for dated results.*

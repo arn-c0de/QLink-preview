@@ -41,7 +41,9 @@ dated development results; documentation updates do not imply new test passes.
 | Hospital treatment room with selectable patient cases, a stocked cabinet, instrument trolley and outcome debrief | Offline desktop |
 | Shuffled hostage and armed-suspect encounters, backup gunmen and saved score | Offline |
 | Armed figures return fire around cover, reload, react to hits and drop weapons | Offline |
-| NPC sight, hearing, alert levels, morale and reasoned cover | Offline; opt-in |
+| NPC sight, hearing, alert levels, morale and reasoned cover | Offline; enabled by default in shared-sim shoothouse play, scenario-dependent elsewhere |
+| Shoothouse captive release/engagement/panic/surrender, rare rifle opponents and 18-threat ASSAULT course | Targeted offline tests and PC GPU stills; broader range acceptance open |
+| NPC attention and drawn-barrel shot alignment; shared player/NPC firearm stance and run carry | Targeted offline replay, pose tests and GPU stills |
 | Squad commands, scripted civilians and a learned squad leader (reinforcement learning) | Offline; judged on a tactics bench |
 | Sun shadows from the player, props and vehicles | Offline |
 | Moonlit night, airfield ground lights and time of day in the weather panel | Offline |
@@ -71,6 +73,8 @@ dated development results; documentation updates do not imply new test passes.
 | Full-body IK from head and hand tracking | Live input; appearance still under review |
 | Faces: blinks, gaze, expressions, hit reactions | Offline |
 | Clothing layers with wet and damage appearance | Offline (early proxies) |
+| Inventory information cards and Intact/Damaged/Broken equipment condition with retained damage | Offline tests and rendered UI fixtures |
+| Hearing protection evaluated at sound arrival; broken ear defenders provide no protection | Synthetic audio/equipment tests |
 | Taking worn garments off and putting them on from the inventory | Offline desktop path |
 | Pilot flight gear: suit, helmet with hinged visor, oxygen mask and hose; modular helicopter helmet with night-vision goggles and face shield | Offline; headset hand use tested offline only |
 | Garment protection that reduces projectile energy and weakens after hits | Offline |
@@ -99,6 +103,12 @@ dated development results; documentation updates do not imply new test passes.
 | Player health: traced organ hits, fractures, bleeding, breathing, consciousness, grip, death | Offline |
 | Medical care with wound examination, dressings, splints, IV fluids, medication and staged surgery | Offline desktop |
 | Bedside patient monitor with individually attachable sensors and live simulated readings | Offline desktop |
+| Operator-held bag-mask ventilation, finite oxygen supplies and class-specific sedation reversal | Offline deterministic adult game model; no clinical validation |
+| CO2 retention and patient-bound clinical displays with acquired readings, two-minute trends and distinct signal warnings | Offline simulation tests and PC GPU reviews |
+| Searchable hospital stock counter with inventory issue and return | Offline desktop tests and UI review |
+| Counted ammunition packs/stacks, hand loading and retained or dropped magazine ejection | Offline inventory and firearm replays |
+| Housewright modular hospital/market plans, timber/masonry styles and material-specific wall damage | Offline geometry checks, blast tests and GPU reviews; interactive construction planned |
+| Plastic fires with burning drops and airborne irritant exposure | Offline model/replay tests and bounded PC GPU reviews |
 | Injury rendering on CPU and GPU: entry/exit wounds, blood on skin and clothing, ragdolls | Offline |
 | Car driving, seats, opening doors, tyre marks and crash deformation | Offline PC path |
 | Crushed or punctured tyres and bent rims affect rolling | Offline |

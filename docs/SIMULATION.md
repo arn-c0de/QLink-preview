@@ -25,12 +25,31 @@ Circulation, blood loss, breathing, oxygenation and consciousness evolve on the 
 
 The Hospital is a playable desktop treatment room with a couch, stocked cabinet, instrument trolley, IV stand and patient monitor. Players can hang an IV bag and attach ECG leads, a blood pressure cuff and a finger probe. The monitor shows readings from the patient's current condition. Cases include blood loss, chest injury, fractures and cardiac arrest. The debrief records the outcome, blood loss, fluids given, care timeline and mistakes flagged by the scenario.
 
-Offline tests cover bedside interactions, and a scripted bench compares untreated cases, care and common mistakes within the game model. Current validation covers offline PC play.
+Bag-mask ventilation and oxygen delivery use owned devices and finite cylinder
+gas. Support remains an operator-held action and stops if the required reach,
+hands or device ownership is lost. Ventilation, oxygen and medication act on the
+same body; oxygen alone does not provide breaths. Naloxone and flumazenil have
+class-specific effects, with possible recurrent depression after reversal wears
+off. A separate CO2 compartment models retention during inadequate ventilation.
+
+Each clinical wall display selects the patient at its assigned couch and uses
+acquired observations. Two-minute monitor trends keep missing signals as gaps;
+urgent patient findings, technical signal problems and assessment tasks are
+shown separately. No capnograph or blood-gas assay is implemented by this work.
+A searchable free stock counter issues medical supplies into real inventory and
+accepts owned returns. Inventory cards describe item effects, use and supplies.
+
+Offline tests cover bedside interactions, and a scripted bench compares untreated
+cases, care and common mistakes within the game model. These are simplified
+adult game models, without clinical validation. Current evidence covers targeted
+offline tests and PC reviews; smooth ambulance driving under load remains open.
 
 ## Firearms and material damage
 
 - **Data-driven firearms.** The P9 pistol has a slide, a magazine and loose cartridges that can be loaded one by one. Accessories (flashlight, red dot sight) mount to it. An M4-style carbine has 30-round magazines and a safe/semi/auto selector. PC handling is tested offline; current VR handling needs a live repeat.
-- **Training house.** Six furnished rooms across two storeys deal hostage holds and armed-suspect scenarios in varied order. Backup gunmen can return fire around cover, reload, flinch when hit and drop their pistols. The run tracks room clears, errors and a saved result.
+- **Counted ammunition.** Packs, loose stacks and magazines exchange finite rounds through the shared inventory. Offline replays cover hand loading, insertion and retained or dropped magazine ejection.
+- **Training house.** Six furnished rooms across two storeys deal hostage holds and armed-suspect scenarios in varied order. Captive holders distinguish release, engagement, panic execution and surrender. Free gunmen can carry rifles, and ASSAULT fills the backup posts for 18 threats. The run tracks room clears, errors and a saved result. Targeted tests and GPU stills cover these paths; broader range-suite failures remain open.
+- **Shared firearm posture.** Players and NPCs use the same shoulder, cheek-weld and staggered idle stance helpers, plus authored run carry. Course gunmen raise and swing their weapons over time, and ordinary shots follow the drawn barrel.
 - **Materials decide the outcome.** Every shootable object declares a material. Bullets leave holes, lead splashes, craters or paint scrapes depending on what they hit.
 - **Shoot-through panels.** Thin walls, booth dividers and roofs erode from both faces into ragged holes that later bullets pass through. Penetration stops at a finite depth (for example, a 9 mm round through about 0.3 m of pine).
 - **Fracture.** Timber members break after a group of hits and drop whatever they were holding.
@@ -39,7 +58,34 @@ Offline tests cover bedside interactions, and a scripted bench compares untreate
 
 ## NPC behaviour
 
-NPCs can be given awareness: a sight cone that depends on light and smoke obscuration, hearing of shots and steps, alert levels, a last-known position for each threat, stress and morale. Armed NPCs choose cover by reasoning about it, fire in bursts and give suppressive fire at the last place they saw an operator. Squads take commands, and civilians follow scripts. A squad leader policy trained by reinforcement learning is judged on a fixed tactics bench before it is accepted. In melee battles, formations hold together in contact (flat-roofed testudo, spear wall, shield wall, wedge, crescent) and a battle morale model tracks flank and rear fear, commander presence and falls, contagion, lulls, group rout, rally, pursuit and yielding when caught. All of this is offline and opt-in; it is a game model, not a claim about real tactics.
+NPCs can be given awareness: a sight cone that depends on light and smoke obscuration, hearing of shots and steps, alert levels, a last-known position for each threat, stress and morale. Armed NPCs choose cover by reasoning about it, fire in bursts and give suppressive fire at the last place they saw an operator. Squads take commands, and civilians follow scripts. A squad leader policy trained by reinforcement learning is judged on a fixed tactics bench before it is accepted. In melee battles, formations hold together in contact (flat-roofed testudo, spear wall, shield wall, wedge, crescent) and a battle morale model tracks flank and rear fear, commander presence and falls, contagion, lulls, group rout, rally, pursuit and yielding when caught. These are offline game models, not claims about real tactics. Normal desktop
+shoothouse play through the shared simulation now enables perception, cover and
+fire control by default. Other scenarios and the learned squad policy retain
+their own opt-in settings. Course NPCs track visible operators and retain a short
+last-seen cover belief. Broader range acceptance is still open.
+
+## Equipment condition
+
+The inventory reports garment, helmet and hearing-protection condition as Intact,
+Damaged or Broken with a percentage. Damage survives taking an item off and
+putting it back on. Broken ear defenders remain equipped without providing
+protection, and sound exposure uses the protection present at sound arrival.
+Current checks are synthetic tests and offline inventory UI captures.
+
+## Buildings and materials
+
+Housewright builds rooms, wall bays, slabs, doors and windows from modular plans.
+It generates the hospital shell, tavern and seven market buildings with geometry
+comparison checks. Timber and masonry styles share the existing damage and
+structural owners; a timber store and stone storehouse are placed in the market.
+Targeted blast tests and GPU reviews show wall breaches and standing remnants.
+
+Gypsum, glass, ceramic and plastics have material-specific damage responses.
+Plasterboard tears between studs. PVC, glass-fibre composite and bitumen have
+separate fire behaviour, including burning drops and airborne hydrogen chloride
+that affects simulated breathing. These are bounded game models. Player-driven
+construction with a placement grid and sockets remains planned, and this work
+does not establish every-building collapse, saved construction or replication.
 
 ## Rockets, guns and ballistics
 

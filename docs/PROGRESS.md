@@ -2,6 +2,72 @@
 
 The project started on 2026-09-26. Newest entries are at the top. Offline, synthetic and headset results are distinguished below.
 
+## 2026-12-10 — Shooter behaviour, equipment condition and rendering checks
+
+Offline simulation, desktop tests and PC GPU reviews; no new headset or live
+multiplayer validation. These are development results from the current checkout,
+not a public build release.
+
+- **Shoothouse encounters.** Captive holders can release, engage the operator,
+  panic or surrender according to the simulated encounter. Free gunmen can
+  receive rifles; the ASSAULT setting fills all six rooms' backup posts for
+  18 threats. Normal shared-simulation play now enables perception, cover and
+  fire-control policies without a separate awareness opt-in.
+- **Aiming and posture.** NPCs track visible operators, retain a short last-seen
+  cover belief and fire along the drawn weapon's barrel. Players and NPCs share
+  firearm posture, including shoulder contact, cheek weld, staggered idle feet
+  and run carry. Course gunmen raise and turn weapons over time. Targeted replay
+  tests and RTX 3080 stills cover these paths; broader home/range tests still
+  have failures, so complete range acceptance remains open.
+- **Equipment and inventory.** Clothing, helmets and hearing protection show
+  Intact, Damaged or Broken condition with a percentage. Taking equipment off
+  and putting it back on preserves damage. Destroyed ear defenders remain worn
+  but provide no protection; exposure is evaluated when sound arrives.
+  Synthetic tests and rendered inventory fixtures cover these behaviours.
+- **Clothing and light computation.** Compact garment posing, reused rigid-gear
+  normals and batched open-air lighting have exact-result comparison tests.
+  These checks establish preserved output for the tested inputs. Loaded frame
+  timings remain uneven; neither smooth ambulance driving nor a general
+  rendering speedup is established.
+
+[Simulation and health](SIMULATION.md) · [Feature inventory](FEATURES.md)
+
+## 2026-12-09 — Hospital care, inventory and modular buildings
+
+Offline deterministic tests and PC render reviews, with validation scoped to
+the listed systems. These game models have no clinical validation.
+
+- **Breathing and medication.** Operator-held bag-mask ventilation and oxygen
+  delivery use owned devices and finite cylinder gas. Naloxone and flumazenil
+  use normal inventory and timed treatment, with class-specific reversal and
+  possible recurrent depression as antagonists wear off. A separate CO2
+  compartment retains the effects of inadequate ventilation even when oxygen
+  saturation improves.
+- **Clinical displays.** Displays select the patient at their assigned couch,
+  distinguish acquired readings from missing signals and plot two simulation
+  minutes of monitor trends. Urgent patient findings, technical signal issues
+  and assessment tasks have distinct presentation; a pulse oximeter does not
+  invent a CO2 measurement.
+- **Hospital and inventory.** A searchable free stock counter issues supported
+  medical supplies and accepts owned returns. Item information cards show
+  categories and item details, including medication effects and combinations.
+  Clinical outfits, medication packaging, photographic hospital tiles and room
+  lighting received offline model/UI or GPU reviews.
+- **Counted ammunition.** Packs, loose stacks and magazines transfer rounds
+  through the existing inventory and firearm simulation. Offline replays cover
+  hand loading, magazine insertion and retained or dropped ejection.
+- **Housewright.** One modular plan system builds the hospital shell, tavern and
+  seven market buildings while preserving their geometry. Timber and masonry
+  pieces, doors, windows and slabs use existing damage and structural systems.
+  A timber store and stone storehouse stand in the market; targeted blast tests
+  and GPU renders show breaches. Plasterboard tears between studs; gypsum,
+  glass, ceramic and plastics have distinct damage responses. Plastic fires
+  include burning drops and airborne hydrogen chloride affecting simulated
+  breathing. Interactive construction with a grid and sockets remains a plan;
+  every-building collapse, persistence and replication are not established.
+
+[Medical care](SIMULATION.md#medical-care-and-the-hospital) · [Building kit](SIMULATION.md#buildings-and-materials)
+
 ## 2026-12-08 — Preview navigation and community documentation
 
 Documentation only; no new engine, headset or multiplayer validation is claimed.
