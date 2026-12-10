@@ -2,6 +2,20 @@
 
 The project started on 2026-09-26. Newest entries are at the top. Offline, synthetic and headset results are distinguished below.
 
+## 2026-12-10 — Dated gallery refresh
+
+Published 68 refreshed gallery stills and six additional views after review:
+hospital treatment and clinical displays, physician and scrubs outfits, the
+flowing river and a shoothouse rifle opponent. The README now presents six
+selected scenes. Every refreshed still carries its original UTC render time.
+
+The captures use the current production Vulkan/OpenGL GPU paths on an RTX 3080
+with installed material and avatar textures. The new testudo sample did not
+show a formed shield roof and is withheld; its earlier image file is preserved.
+These are offline PC renders, with isolated Asset Lab models and a synthetic
+crowd labelled in the gallery. No new headset, performance, multiplayer or
+clinical acceptance is claimed.
+
 ## 2026-12-10 — Shooter behaviour, equipment condition and rendering checks
 
 Offline simulation, desktop tests and PC GPU reviews; no new headset or live

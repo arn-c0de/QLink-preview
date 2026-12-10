@@ -41,13 +41,15 @@ work. They do not establish new headset or online multiplayer support.
 
 ## Gallery
 
-These are offline PC renders, not headset captures. The Biomes view uses desktop
-OpenGL; the market and fighter views use Vulkan. More scenes, videos and capture
-context are in the [full gallery](docs/GALLERY.md).
+These are offline PC renders with current GPU shaders and installed textures. The river view uses desktop OpenGL; the other views below use Vulkan. More scenes, videos and capture context are in the [full gallery](docs/GALLERY.md). Each image gives its original render time in UTC.
 
 | Biomes | Market Crossroads | Aircraft |
 | --- | --- | --- |
-| ![Birch grove beside a woodland trail](media/images/biomes-birch-grove.jpg) | ![Timber-framed market stalls around the square](media/images/market-stalls.jpg) | ![Fighter cockpit with a seated pilot](media/images/vehicle-fighter-cockpit.jpg) |
+| ![Path beside a grove of white-barked birches](media/images/biomes-birch-grove.jpg)<br>Path beside a grove of white-barked birches<br><sub>Rendered: 2026-12-10 18:01:55 UTC</sub> | ![The square with its stalls and residents crossing it, the road north behind](media/images/market-square.jpg)<br>The square with its stalls and residents crossing it, the road north behind<br><sub>Rendered: 2026-12-10 18:03:45 UTC</sub> | ![Fighter cockpit](media/images/vehicle-fighter-cockpit.jpg)<br>Fighter cockpit<br><sub>Rendered: 2026-12-10 17:59:39 UTC</sub> |
+
+| Hospital | Flowing river | Shield-wall battle |
+| --- | --- | --- |
+| ![Hospital treatment room with the current materials, patient and usable supplies](media/images/hospital-treatment-room.jpg)<br>Hospital treatment room with the current materials, patient and usable supplies<br><sub>Rendered: 2026-12-10 18:01:32 UTC</sub> | ![Flowing market river from the bridge through the desktop OpenGL renderer](media/images/market-flowing-river.jpg)<br>Flowing market river from the bridge through the desktop OpenGL renderer<br><sub>Rendered: 2026-12-10 19:15:40 UTC</sub> | ![Two shield walls meet, longswords in the second line and archers on the flanks](media/images/arena-war-shield-wall.jpg)<br>Two shield walls meet, longswords in the second line and archers on the flanks<br><sub>Rendered: 2026-12-10 18:28:47 UTC</sub> |
 
 ## Videos
 
@@ -82,4 +84,4 @@ the [security policy](SECURITY.md). Preview media are subject to the [license](L
 
 ---
 
-*Overview updated 2026-12-10. Gallery captures through 2026-12-05; see the progress log for dated results.*
+*Overview updated 2026-12-10. Gallery captures refreshed 2026-12-10; see the progress log for dated results.*
