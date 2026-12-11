@@ -1,0 +1,1279 @@
+{
+  "version": 1,
+  "catalog": [
+    {
+      "category": "Sandbox",
+      "id": 0,
+      "name": "VOID",
+      "slug": "void",
+      "summary": "Empty dark space for building from scratch.",
+      "tags": [
+        "empty"
+      ]
+    },
+    {
+      "category": "Sandbox",
+      "id": 1,
+      "name": "STUDIO",
+      "slug": "studio",
+      "summary": "Neutral indoor studio for props and characters.",
+      "tags": [
+        "indoor"
+      ]
+    },
+    {
+      "category": "Nature & environment",
+      "id": 2,
+      "name": "OBSERVATORY",
+      "slug": "observatory",
+      "summary": "Observatory under a night star field.",
+      "tags": [
+        "night",
+        "stars"
+      ]
+    },
+    {
+      "category": "Nature & environment",
+      "id": 3,
+      "name": "ISLAND",
+      "slug": "island",
+      "summary": "Tropical island with ocean, flora and daylight weather.",
+      "tags": [
+        "ocean",
+        "weather",
+        "flora"
+      ]
+    },
+    {
+      "category": "Vehicles",
+      "id": 4,
+      "name": "RACE CIRCUIT",
+      "slug": "race",
+      "summary": "Oval driving circuit with pit lane and start gantry.",
+      "tags": [
+        "driving",
+        "weather"
+      ]
+    },
+    {
+      "category": "Training",
+      "id": 5,
+      "name": "PISTOL RANGE",
+      "slug": "range",
+      "summary": "Outdoor pistol range with lanes, targets and a shoot house.",
+      "tags": [
+        "shooting",
+        "npc",
+        "weather"
+      ]
+    },
+    {
+      "category": "Vehicles",
+      "id": 6,
+      "name": "AIRFIELD",
+      "slug": "airfield",
+      "summary": "Flight-test airfield on a 90 km plain of fields, rivers, lakes and villages.",
+      "tags": [
+        "flying",
+        "weather"
+      ]
+    },
+    {
+      "category": "Nature & environment",
+      "id": 7,
+      "name": "BIOMES",
+      "slug": "biomes",
+      "summary": "Meadow, broadleaf wood, conifer hill, heath, river, lake and marsh with instanced vegetation.",
+      "tags": [
+        "nature",
+        "vegetation",
+        "river",
+        "lake",
+        "forest",
+        "weather"
+      ]
+    },
+    {
+      "category": "Training",
+      "id": 8,
+      "name": "NO MANS LAND",
+      "slug": "no-mans-land",
+      "summary": "Opposing infantry squads fight for connected trench lines across a cratered field under mortar fire.",
+      "tags": [
+        "trench",
+        "battlefield",
+        "mortar",
+        "crater",
+        "combat",
+        "teams",
+        "capture"
+      ]
+    },
+    {
+      "category": "Training",
+      "id": 9,
+      "name": "ARENA",
+      "slug": "arena",
+      "summary": "Round sand arena, 48 m across, in a stone amphitheatre (podium wall, gates, stands, tribunes): spawn points per team slot for melee duels and team fights.",
+      "tags": [
+        "melee",
+        "duel",
+        "sand",
+        "teams",
+        "combat"
+      ]
+    },
+    {
+      "category": "Sandbox",
+      "id": 10,
+      "name": "MEDIEVAL MARKET",
+      "slug": "market",
+      "summary": "A medieval market town with farmsteads, woodland trails and a watch outpost in a rolling valley.",
+      "tags": [
+        "town",
+        "market",
+        "rpg",
+        "npc",
+        "forest",
+        "combat"
+      ]
+    },
+    {
+      "category": "Training",
+      "id": 11,
+      "name": "DOJO",
+      "slug": "dojo",
+      "summary": "A Japanese-style training hall (20 m \u00d7 14 m) with matted and board floors, a veranda, a weapon wall and lanterns, for sparring and comparing fighting styles.",
+      "tags": [
+        "melee",
+        "unarmed",
+        "duel",
+        "training",
+        "styles",
+        "indoor"
+      ]
+    },
+    {
+      "category": "Training",
+      "id": 12,
+      "name": "HOSPITAL",
+      "slug": "hospital",
+      "summary": "A single-storey hospital (34 m \u00d7 15 m) with a resus patient, operating theatre, ward, and an ambulance apron connected to a village road network.",
+      "tags": [
+        "medical",
+        "indoor",
+        "treatment",
+        "hospital",
+        "npc",
+        "training"
+      ]
+    }
+  ],
+  "worlds": {
+    "void": {
+      "renderer": "NVIDIA GeForce RTX 3080/PCIe/SSE2",
+      "overview": {
+        "file": "void.png",
+        "rendered_utc": "2026-12-11T12:33:07Z",
+        "sha256": "91fbae41ec45fa3fcb28373fef5bf616d5ca0f058d2605756d0114e11ee4235c",
+        "width": 1080,
+        "height": 1000,
+        "view": {
+          "center": [
+            0.0,
+            0.0
+          ],
+          "content_fit": false,
+          "filter": {
+            "max_y": 1.5,
+            "min_y": -50.0,
+            "query": "",
+            "slice": false,
+            "visible": {
+              "Buildings": true,
+              "Floors": true,
+              "Furniture": true,
+              "GroundCover": true,
+              "Items": true,
+              "People": true,
+              "Roofs": true,
+              "Routes": true,
+              "Shrubs": true,
+              "Technical": true,
+              "Terrain": true,
+              "Trees": true,
+              "Unclassified": true,
+              "Vehicles": true,
+              "Water": true
+            }
+          },
+          "fitted": true,
+          "pixels_per_m": 71.4000015258789
+        },
+        "webp_file": "void.webp",
+        "webp_sha256": "29fd36974cf73769156344dd72aed265d5da9865b11ee005891657197886d5cf"
+      },
+      "detail": {
+        "file": "void-detail.png",
+        "rendered_utc": "2026-12-11T12:33:07Z",
+        "sha256": "f01a45c69dbac35926b9b1881f6b3769916e5fd5f9c5227549a3e503f6f54bb5",
+        "width": 1080,
+        "height": 1000,
+        "view": {
+          "center": [
+            0.0,
+            0.0
+          ],
+          "content_fit": true,
+          "filter": {
+            "max_y": 1.5,
+            "min_y": -50.0,
+            "query": "",
+            "slice": false,
+            "visible": {
+              "Buildings": true,
+              "Floors": true,
+              "Furniture": true,
+              "GroundCover": true,
+              "Items": true,
+              "People": true,
+              "Roofs": true,
+              "Routes": true,
+              "Shrubs": true,
+              "Technical": true,
+              "Terrain": true,
+              "Trees": true,
+              "Unclassified": true,
+              "Vehicles": true,
+              "Water": true
+            }
+          },
+          "fitted": true,
+          "pixels_per_m": 71.4000015258789
+        },
+        "webp_file": "void-detail.webp",
+        "webp_sha256": "4a5440ba3dae41503cb8ab8c0cf88f9544bab29e9568c6e6bb79efbf4894c9b8"
+      }
+    },
+    "studio": {
+      "renderer": "NVIDIA GeForce RTX 3080/PCIe/SSE2",
+      "overview": {
+        "file": "studio.png",
+        "rendered_utc": "2026-12-11T12:33:07Z",
+        "sha256": "be8e8c094a5d19ae4b2b4b9ecea0a821ed2c09e23ecda6284cd2956e5f41d57e",
+        "width": 1080,
+        "height": 1000,
+        "view": {
+          "center": [
+            0.0,
+            -0.02500009536743164
+          ],
+          "content_fit": false,
+          "filter": {
+            "max_y": 1.5,
+            "min_y": -50.0,
+            "query": "",
+            "slice": false,
+            "visible": {
+              "Buildings": true,
+              "Floors": true,
+              "Furniture": true,
+              "GroundCover": true,
+              "Items": true,
+              "People": true,
+              "Roofs": true,
+              "Routes": true,
+              "Shrubs": true,
+              "Technical": true,
+              "Terrain": true,
+              "Trees": true,
+              "Unclassified": true,
+              "Vehicles": true,
+              "Water": true
+            }
+          },
+          "fitted": true,
+          "pixels_per_m": 70.69306945800781
+        },
+        "webp_file": "studio.webp",
+        "webp_sha256": "6e77e82c56b68056bdc59799c77b0134f436dfcd5fa2a6ae6ef3cb0d5e5c04be"
+      },
+      "detail": {
+        "file": "studio-detail.png",
+        "rendered_utc": "2026-12-11T12:33:07Z",
+        "sha256": "71516779771b96ea14f20713a4a4acf010a0c169cf02c6b22e5b9097b5d57cdc",
+        "width": 1080,
+        "height": 1000,
+        "view": {
+          "center": [
+            0.0,
+            -0.02500009536743164
+          ],
+          "content_fit": true,
+          "filter": {
+            "max_y": 1.5,
+            "min_y": -50.0,
+            "query": "",
+            "slice": false,
+            "visible": {
+              "Buildings": true,
+              "Floors": true,
+              "Furniture": true,
+              "GroundCover": true,
+              "Items": true,
+              "People": true,
+              "Roofs": true,
+              "Routes": true,
+              "Shrubs": true,
+              "Technical": true,
+              "Terrain": true,
+              "Trees": true,
+              "Unclassified": true,
+              "Vehicles": true,
+              "Water": true
+            }
+          },
+          "fitted": true,
+          "pixels_per_m": 59.008262634277344
+        },
+        "webp_file": "studio-detail.webp",
+        "webp_sha256": "863a18a4e17276b50db469b9f0563d05742c7e1cb0c3e761d2ed5316690208d3"
+      }
+    },
+    "observatory": {
+      "renderer": "NVIDIA GeForce RTX 3080/PCIe/SSE2",
+      "overview": {
+        "file": "observatory.png",
+        "rendered_utc": "2026-12-11T12:33:08Z",
+        "sha256": "5fd68ad5e9cde269297fe9c7f0bbda0d18ef1a3de65adfcf8be7ba24533382b4",
+        "width": 1080,
+        "height": 1000,
+        "view": {
+          "center": [
+            -0.005930900573730469,
+            -3.9875001907348633
+          ],
+          "content_fit": false,
+          "filter": {
+            "max_y": 1.5,
+            "min_y": -50.0,
+            "query": "",
+            "slice": false,
+            "visible": {
+              "Buildings": true,
+              "Floors": true,
+              "Furniture": true,
+              "GroundCover": true,
+              "Items": true,
+              "People": true,
+              "Roofs": true,
+              "Routes": true,
+              "Shrubs": true,
+              "Technical": true,
+              "Terrain": true,
+              "Trees": true,
+              "Unclassified": true,
+              "Vehicles": true,
+              "Water": true
+            }
+          },
+          "fitted": true,
+          "pixels_per_m": 18.770837783813477
+        },
+        "webp_file": "observatory.webp",
+        "webp_sha256": "a451d20e9092c29d9295a79b21cc444d93fae2b249371b9adb003f0b47367857"
+      },
+      "detail": {
+        "file": "observatory-detail.png",
+        "rendered_utc": "2026-12-11T12:33:08Z",
+        "sha256": "84828fc20ad3ee239bff5e15ebb1684b18f528c9467a2e89b3b83b55d3f0ceab",
+        "width": 1080,
+        "height": 1000,
+        "view": {
+          "center": [
+            -0.005930900573730469,
+            -3.9875001907348633
+          ],
+          "content_fit": true,
+          "filter": {
+            "max_y": 1.5,
+            "min_y": -50.0,
+            "query": "",
+            "slice": false,
+            "visible": {
+              "Buildings": true,
+              "Floors": true,
+              "Furniture": true,
+              "GroundCover": true,
+              "Items": true,
+              "People": true,
+              "Roofs": true,
+              "Routes": true,
+              "Shrubs": true,
+              "Technical": true,
+              "Terrain": true,
+              "Trees": true,
+              "Unclassified": true,
+              "Vehicles": true,
+              "Water": true
+            }
+          },
+          "fitted": true,
+          "pixels_per_m": 17.833179473876953
+        },
+        "webp_file": "observatory-detail.webp",
+        "webp_sha256": "537a7ca82781422484e7348230dc90e16af79f47563a4dd383a3b5a737d34c23"
+      }
+    },
+    "island": {
+      "renderer": "NVIDIA GeForce RTX 3080/PCIe/SSE2",
+      "overview": {
+        "file": "island.png",
+        "rendered_utc": "2026-12-11T12:33:08Z",
+        "sha256": "010506b0a3fccc63d06fb9412a9b164fbdd5db2897cd8539ecb76613fc22546b",
+        "width": 1080,
+        "height": 1000,
+        "view": {
+          "center": [
+            -3.012157440185547,
+            3.523578643798828
+          ],
+          "content_fit": false,
+          "filter": {
+            "max_y": 1.5,
+            "min_y": -50.0,
+            "query": "",
+            "slice": false,
+            "visible": {
+              "Buildings": true,
+              "Floors": true,
+              "Furniture": true,
+              "GroundCover": true,
+              "Items": true,
+              "People": true,
+              "Roofs": true,
+              "Routes": true,
+              "Shrubs": true,
+              "Technical": true,
+              "Terrain": true,
+              "Trees": true,
+              "Unclassified": true,
+              "Vehicles": true,
+              "Water": true
+            }
+          },
+          "fitted": true,
+          "pixels_per_m": 5.049756050109863
+        },
+        "webp_file": "island.webp",
+        "webp_sha256": "e7c7e07887914ed27a97878a28671d99bc4ff62c7f8666c8dd11f25280caa3c6"
+      },
+      "detail": {
+        "file": "island-detail.png",
+        "rendered_utc": "2026-12-11T12:33:08Z",
+        "sha256": "172f27884cfc8f005bf6ffe80198fde0835023bd9d6f75886f2d8ffb288d0743",
+        "width": 1080,
+        "height": 1000,
+        "view": {
+          "center": [
+            -0.28417396545410156,
+            3.132922887802124
+          ],
+          "content_fit": true,
+          "filter": {
+            "max_y": 1.5,
+            "min_y": -50.0,
+            "query": "",
+            "slice": false,
+            "visible": {
+              "Buildings": true,
+              "Floors": true,
+              "Furniture": true,
+              "GroundCover": true,
+              "Items": true,
+              "People": true,
+              "Roofs": true,
+              "Routes": true,
+              "Shrubs": true,
+              "Technical": true,
+              "Terrain": true,
+              "Trees": true,
+              "Unclassified": true,
+              "Vehicles": true,
+              "Water": true
+            }
+          },
+          "fitted": true,
+          "pixels_per_m": 33.10406494140625
+        },
+        "webp_file": "island-detail.webp",
+        "webp_sha256": "7611e6ae8ee6c31d6d777f846593075f33c9a98bf58175def0aa7010d495efc3"
+      }
+    },
+    "race": {
+      "renderer": "NVIDIA GeForce RTX 3080/PCIe/SSE2",
+      "overview": {
+        "file": "race.png",
+        "rendered_utc": "2026-12-11T12:33:08Z",
+        "sha256": "2b4f02c5db72a8643b2b344d6fab761d529d7bd89fdb2f4590e273c99baee20e",
+        "width": 1080,
+        "height": 1000,
+        "view": {
+          "center": [
+            -32.0,
+            0.0
+          ],
+          "content_fit": false,
+          "filter": {
+            "max_y": 1.5,
+            "min_y": -50.0,
+            "query": "",
+            "slice": false,
+            "visible": {
+              "Buildings": true,
+              "Floors": true,
+              "Furniture": true,
+              "GroundCover": true,
+              "Items": true,
+              "People": true,
+              "Roofs": true,
+              "Routes": true,
+              "Shrubs": true,
+              "Technical": true,
+              "Terrain": true,
+              "Trees": true,
+              "Unclassified": true,
+              "Vehicles": true,
+              "Water": true
+            }
+          },
+          "fitted": true,
+          "pixels_per_m": 0.5845253467559814
+        },
+        "webp_file": "race.webp",
+        "webp_sha256": "e574cb5727a56228c68d6bb0da09dad8f8616dca1ad95e236a3ec13f82baf4b6"
+      },
+      "detail": {
+        "file": "race-detail.png",
+        "rendered_utc": "2026-12-11T12:33:08Z",
+        "sha256": "c6a21b2c510674f296c8c6ed5f923d0c832fd0df5b14ae65f9a2c3400e21c24e",
+        "width": 1080,
+        "height": 1000,
+        "view": {
+          "center": [
+            -31.459999084472656,
+            0.0
+          ],
+          "content_fit": true,
+          "filter": {
+            "max_y": 1.5,
+            "min_y": -50.0,
+            "query": "",
+            "slice": false,
+            "visible": {
+              "Buildings": true,
+              "Floors": true,
+              "Furniture": true,
+              "GroundCover": true,
+              "Items": true,
+              "People": true,
+              "Roofs": true,
+              "Routes": true,
+              "Shrubs": true,
+              "Technical": true,
+              "Terrain": true,
+              "Trees": true,
+              "Unclassified": true,
+              "Vehicles": true,
+              "Water": true
+            }
+          },
+          "fitted": true,
+          "pixels_per_m": 1.6797857284545898
+        },
+        "webp_file": "race-detail.webp",
+        "webp_sha256": "2545d2a5b02e979b22337559fb9c3fa30c6e5719c33155085eb38f438e8a9c75"
+      }
+    },
+    "range": {
+      "renderer": "NVIDIA GeForce RTX 3080/PCIe/SSE2",
+      "overview": {
+        "file": "range.png",
+        "rendered_utc": "2026-12-11T12:33:10Z",
+        "sha256": "3030cb213e30ab2dec13563551b3aa08abec74931f8f172ee02063c86d0e680d",
+        "width": 1080,
+        "height": 1000,
+        "view": {
+          "center": [
+            0.0,
+            0.0
+          ],
+          "content_fit": false,
+          "filter": {
+            "max_y": 1.5,
+            "min_y": -50.0,
+            "query": "",
+            "slice": false,
+            "visible": {
+              "Buildings": true,
+              "Floors": true,
+              "Furniture": true,
+              "GroundCover": true,
+              "Items": true,
+              "People": true,
+              "Roofs": true,
+              "Routes": true,
+              "Shrubs": true,
+              "Technical": true,
+              "Terrain": true,
+              "Trees": true,
+              "Unclassified": true,
+              "Vehicles": true,
+              "Water": true
+            }
+          },
+          "fitted": true,
+          "pixels_per_m": 1.1860464811325073
+        },
+        "webp_file": "range.webp",
+        "webp_sha256": "ae3ce64a0e0730dcc01eb48281926786863bf264844951b310cb9ec5a38cb2ed"
+      },
+      "detail": {
+        "file": "range-detail.png",
+        "rendered_utc": "2026-12-11T12:33:10Z",
+        "sha256": "6eaa34f75fbd98021afa98cbdd63574f7b2cfba8a07c4baeb8516d7424e400aa",
+        "width": 1080,
+        "height": 1000,
+        "view": {
+          "center": [
+            -4.097606658935547,
+            -55.26579666137695
+          ],
+          "content_fit": true,
+          "filter": {
+            "max_y": 1.5,
+            "min_y": -50.0,
+            "query": "",
+            "slice": false,
+            "visible": {
+              "Buildings": true,
+              "Floors": true,
+              "Furniture": true,
+              "GroundCover": true,
+              "Items": true,
+              "People": true,
+              "Roofs": true,
+              "Routes": true,
+              "Shrubs": true,
+              "Technical": true,
+              "Terrain": true,
+              "Trees": true,
+              "Unclassified": true,
+              "Vehicles": true,
+              "Water": true
+            }
+          },
+          "fitted": true,
+          "pixels_per_m": 5.704981327056885
+        },
+        "webp_file": "range-detail.webp",
+        "webp_sha256": "d5227635475cd36a64d6fe3b9f956c8f01c3c3827bff9ae57c97ae94dc1c2a3b"
+      }
+    },
+    "airfield": {
+      "renderer": "NVIDIA GeForce RTX 3080/PCIe/SSE2",
+      "overview": {
+        "file": "airfield.png",
+        "rendered_utc": "2026-12-11T12:33:15Z",
+        "sha256": "8a7e7a851678a0b00918bbd2ecdb9aaf1380c9e2aee2e7e20e848a338e780a02",
+        "width": 1080,
+        "height": 1000,
+        "view": {
+          "center": [
+            -232.1953125,
+            -72.1875
+          ],
+          "content_fit": false,
+          "filter": {
+            "max_y": 1.5,
+            "min_y": -50.0,
+            "query": "",
+            "slice": false,
+            "visible": {
+              "Buildings": true,
+              "Floors": true,
+              "Furniture": true,
+              "GroundCover": true,
+              "Items": true,
+              "People": true,
+              "Roofs": true,
+              "Routes": true,
+              "Shrubs": true,
+              "Technical": true,
+              "Terrain": true,
+              "Trees": true,
+              "Unclassified": true,
+              "Vehicles": true,
+              "Water": true
+            }
+          },
+          "fitted": true,
+          "pixels_per_m": 0.004999999888241291
+        },
+        "webp_file": "airfield.webp",
+        "webp_sha256": "1bc85838aab36b6854324d27501528dc667c8fcaddb7c126e75fbb7dd4478e5e"
+      },
+      "detail": {
+        "file": "airfield-detail.png",
+        "rendered_utc": "2026-12-11T12:33:15Z",
+        "sha256": "e46223d937a89e164db4d3404098a13aa416027bc6e39a601c34f0abab02a2fd",
+        "width": 1080,
+        "height": 1000,
+        "view": {
+          "center": [
+            158.0,
+            0.0
+          ],
+          "content_fit": false,
+          "filter": {
+            "max_y": 1.5,
+            "min_y": -50.0,
+            "query": "",
+            "slice": false,
+            "visible": {
+              "Buildings": true,
+              "Floors": true,
+              "Furniture": true,
+              "GroundCover": true,
+              "Items": true,
+              "People": true,
+              "Roofs": true,
+              "Routes": true,
+              "Shrubs": true,
+              "Technical": true,
+              "Terrain": true,
+              "Trees": true,
+              "Unclassified": true,
+              "Vehicles": true,
+              "Water": true
+            }
+          },
+          "fitted": true,
+          "pixels_per_m": 0.699999988079071
+        },
+        "webp_file": "airfield-detail.webp",
+        "webp_sha256": "e67067eb2a5e30f64b9b9d2f57563e56ba167a095b0b86750591537aaf6bcad1"
+      }
+    },
+    "biomes": {
+      "renderer": "NVIDIA GeForce RTX 3080/PCIe/SSE2",
+      "overview": {
+        "file": "biomes.png",
+        "rendered_utc": "2026-12-11T12:33:19Z",
+        "sha256": "84a58b4ac50cea149bd250e515fdfcd55c43dcaae75bea6a71a7fa4f10efea07",
+        "width": 1080,
+        "height": 1000,
+        "view": {
+          "center": [
+            0.0,
+            0.0
+          ],
+          "content_fit": false,
+          "filter": {
+            "max_y": 1.5,
+            "min_y": -50.0,
+            "query": "",
+            "slice": false,
+            "visible": {
+              "Buildings": true,
+              "Floors": true,
+              "Furniture": true,
+              "GroundCover": true,
+              "Items": true,
+              "People": true,
+              "Roofs": true,
+              "Routes": true,
+              "Shrubs": true,
+              "Technical": true,
+              "Terrain": true,
+              "Trees": true,
+              "Unclassified": true,
+              "Vehicles": true,
+              "Water": true
+            }
+          },
+          "fitted": true,
+          "pixels_per_m": 0.3181818127632141
+        },
+        "webp_file": "biomes.webp",
+        "webp_sha256": "0232ea4216d1c17839806045b1c798deea6c9cdf1bc388cfdcd464aaf61b31c7"
+      },
+      "detail": {
+        "file": "biomes-detail.png",
+        "rendered_utc": "2026-12-11T12:33:20Z",
+        "sha256": "c6b0f97690a5cc6d004b7ecd1d02dc5db49f201cbcc61474810ad8b3a98568fb",
+        "width": 1080,
+        "height": 1000,
+        "view": {
+          "center": [
+            0.0,
+            0.0
+          ],
+          "content_fit": true,
+          "filter": {
+            "max_y": 1.5,
+            "min_y": -50.0,
+            "query": "",
+            "slice": false,
+            "visible": {
+              "Buildings": true,
+              "Floors": true,
+              "Furniture": true,
+              "GroundCover": true,
+              "Items": true,
+              "People": true,
+              "Roofs": true,
+              "Routes": true,
+              "Shrubs": true,
+              "Technical": true,
+              "Terrain": true,
+              "Trees": true,
+              "Unclassified": true,
+              "Vehicles": true,
+              "Water": true
+            }
+          },
+          "fitted": true,
+          "pixels_per_m": 0.3181818127632141
+        },
+        "webp_file": "biomes-detail.webp",
+        "webp_sha256": "8c9d9b7cd626c1d27f7755cff9312459b2313ea5bfd3bb8d1ec9c309ee55695b"
+      }
+    },
+    "no-mans-land": {
+      "renderer": "NVIDIA GeForce RTX 3080/PCIe/SSE2",
+      "overview": {
+        "file": "no-mans-land.png",
+        "rendered_utc": "2026-12-11T12:33:21Z",
+        "sha256": "c9ebb0993b474cfc4c1b675ab26d58bf81b7bfdc4ab16515c4b09f0c50291f06",
+        "width": 1080,
+        "height": 1000,
+        "view": {
+          "center": [
+            0.0,
+            0.0
+          ],
+          "content_fit": false,
+          "filter": {
+            "max_y": 1.5,
+            "min_y": -50.0,
+            "query": "",
+            "slice": false,
+            "visible": {
+              "Buildings": true,
+              "Floors": true,
+              "Furniture": true,
+              "GroundCover": true,
+              "Items": true,
+              "People": true,
+              "Roofs": true,
+              "Routes": true,
+              "Shrubs": true,
+              "Technical": true,
+              "Terrain": true,
+              "Trees": true,
+              "Unclassified": true,
+              "Vehicles": true,
+              "Water": true
+            }
+          },
+          "fitted": true,
+          "pixels_per_m": 0.11896034330129623
+        },
+        "webp_file": "no-mans-land.webp",
+        "webp_sha256": "c3b3eacdda0986d93d1fc85e4282107a30c6692f2a58d49229c81e59edb1d84d"
+      },
+      "detail": {
+        "file": "no-mans-land-detail.png",
+        "rendered_utc": "2026-12-11T12:33:21Z",
+        "sha256": "5cd4b44830b280eb0b853e50068942fd948bed720a3b01c1e9c1d611d7646bc8",
+        "width": 1080,
+        "height": 1000,
+        "view": {
+          "center": [
+            6.0,
+            56.79999923706055
+          ],
+          "content_fit": false,
+          "filter": {
+            "max_y": 1.5,
+            "min_y": -50.0,
+            "query": "",
+            "slice": false,
+            "visible": {
+              "Buildings": true,
+              "Floors": true,
+              "Furniture": true,
+              "GroundCover": true,
+              "Items": true,
+              "People": true,
+              "Roofs": true,
+              "Routes": true,
+              "Shrubs": true,
+              "Technical": true,
+              "Terrain": true,
+              "Trees": true,
+              "Unclassified": true,
+              "Vehicles": true,
+              "Water": true
+            }
+          },
+          "fitted": true,
+          "pixels_per_m": 2.0
+        },
+        "webp_file": "no-mans-land-detail.webp",
+        "webp_sha256": "b4395dd24888a17d6116466328be5a25397e3ea52a4457c3df1f2e08de19b389"
+      }
+    },
+    "arena": {
+      "renderer": "NVIDIA GeForce RTX 3080/PCIe/SSE2",
+      "overview": {
+        "file": "arena.png",
+        "rendered_utc": "2026-12-11T12:33:21Z",
+        "sha256": "3942cd12da0fe98b691fd69d0cfbf12688b047321ddb16e0fb40a68a7eb23f89",
+        "width": 1080,
+        "height": 1000,
+        "view": {
+          "center": [
+            0.0,
+            0.0
+          ],
+          "content_fit": false,
+          "filter": {
+            "max_y": 1.5,
+            "min_y": -50.0,
+            "query": "",
+            "slice": false,
+            "visible": {
+              "Buildings": true,
+              "Floors": true,
+              "Furniture": true,
+              "GroundCover": true,
+              "Items": true,
+              "People": true,
+              "Roofs": true,
+              "Routes": true,
+              "Shrubs": true,
+              "Technical": true,
+              "Terrain": true,
+              "Trees": true,
+              "Unclassified": true,
+              "Vehicles": true,
+              "Water": true
+            }
+          },
+          "fitted": true,
+          "pixels_per_m": 0.7579618096351624
+        },
+        "webp_file": "arena.webp",
+        "webp_sha256": "a41d40a26dc8712a67559c3f00ea9ee8d93fdecfbede5ce79320fdcd73300b12"
+      },
+      "detail": {
+        "file": "arena-detail.png",
+        "rendered_utc": "2026-12-11T12:33:21Z",
+        "sha256": "1107acbd84989bfaacd06af026c3fad221c152335282388020696b4affd441ad",
+        "width": 1080,
+        "height": 1000,
+        "view": {
+          "center": [
+            0.0,
+            0.0
+          ],
+          "content_fit": true,
+          "filter": {
+            "max_y": 1.5,
+            "min_y": -50.0,
+            "query": "",
+            "slice": false,
+            "visible": {
+              "Buildings": true,
+              "Floors": true,
+              "Furniture": true,
+              "GroundCover": true,
+              "Items": true,
+              "People": true,
+              "Roofs": true,
+              "Routes": true,
+              "Shrubs": true,
+              "Technical": true,
+              "Terrain": true,
+              "Trees": true,
+              "Unclassified": true,
+              "Vehicles": true,
+              "Water": true
+            }
+          },
+          "fitted": true,
+          "pixels_per_m": 7.595744609832764
+        },
+        "webp_file": "arena-detail.webp",
+        "webp_sha256": "db905565483d836cfe5d067b43b5dedfaa046aad19d1560dea30064bd15b285d"
+      }
+    },
+    "market": {
+      "renderer": "NVIDIA GeForce RTX 3080/PCIe/SSE2",
+      "overview": {
+        "file": "market.png",
+        "rendered_utc": "2026-12-11T12:33:55Z",
+        "sha256": "66ee3cced29fb23b521f7e32d02b4945b61a6a80f8afd64d9a2871975504d10b",
+        "width": 1080,
+        "height": 1000,
+        "view": {
+          "center": [
+            0.87542724609375,
+            2.288177490234375
+          ],
+          "content_fit": false,
+          "filter": {
+            "max_y": 1.5,
+            "min_y": -50.0,
+            "query": "",
+            "slice": false,
+            "visible": {
+              "Buildings": true,
+              "Floors": true,
+              "Furniture": true,
+              "GroundCover": true,
+              "Items": true,
+              "People": true,
+              "Roofs": true,
+              "Routes": true,
+              "Shrubs": true,
+              "Technical": true,
+              "Terrain": true,
+              "Trees": true,
+              "Unclassified": true,
+              "Vehicles": true,
+              "Water": true
+            }
+          },
+          "fitted": true,
+          "pixels_per_m": 0.3557121753692627
+        },
+        "webp_file": "market.webp",
+        "webp_sha256": "74750add43b95de6eea42b843a0f987a8017ac809bb76a989e9bdd15102fd748"
+      },
+      "detail": {
+        "file": "market-detail.png",
+        "rendered_utc": "2026-12-11T12:33:58Z",
+        "sha256": "42457817c05e35f1d59f8444fa82022c5347f3f90dea0cab97f68bfaa194afcc",
+        "width": 1080,
+        "height": 1000,
+        "view": {
+          "center": [
+            0.0,
+            13.0
+          ],
+          "content_fit": false,
+          "filter": {
+            "max_y": 1.5,
+            "min_y": -50.0,
+            "query": "",
+            "slice": false,
+            "visible": {
+              "Buildings": true,
+              "Floors": true,
+              "Furniture": true,
+              "GroundCover": true,
+              "Items": true,
+              "People": true,
+              "Roofs": true,
+              "Routes": true,
+              "Shrubs": true,
+              "Technical": true,
+              "Terrain": true,
+              "Trees": true,
+              "Unclassified": true,
+              "Vehicles": true,
+              "Water": true
+            }
+          },
+          "fitted": true,
+          "pixels_per_m": 4.0
+        },
+        "webp_file": "market-detail.webp",
+        "webp_sha256": "3736ffc4c2be4341316290e1e693be1902fe4fa921f3f0efd1230082499086c2"
+      }
+    },
+    "dojo": {
+      "renderer": "NVIDIA GeForce RTX 3080/PCIe/SSE2",
+      "overview": {
+        "file": "dojo.png",
+        "rendered_utc": "2026-12-11T12:33:58Z",
+        "sha256": "144bc55aeee75830f3193a35f5f01f455d4f32fd062554522efe9d2aabe82c4a",
+        "width": 1080,
+        "height": 1000,
+        "view": {
+          "center": [
+            0.0,
+            0.0
+          ],
+          "content_fit": false,
+          "filter": {
+            "max_y": 1.5,
+            "min_y": -50.0,
+            "query": "",
+            "slice": false,
+            "visible": {
+              "Buildings": true,
+              "Floors": true,
+              "Furniture": true,
+              "GroundCover": true,
+              "Items": true,
+              "People": true,
+              "Roofs": true,
+              "Routes": true,
+              "Shrubs": true,
+              "Technical": true,
+              "Terrain": true,
+              "Trees": true,
+              "Unclassified": true,
+              "Vehicles": true,
+              "Water": true
+            }
+          },
+          "fitted": true,
+          "pixels_per_m": 2.950413227081299
+        },
+        "webp_file": "dojo.webp",
+        "webp_sha256": "7cb0587da98da2f19e04cb1cf4b7a1cb11fbc8b0eeab47e4dc715b3cdeb58bb4"
+      },
+      "detail": {
+        "file": "dojo-detail.png",
+        "rendered_utc": "2026-12-11T12:33:58Z",
+        "sha256": "a9162db08e86bb2f035484d718a5dda10e1c550777c2c0330e6e075718e8f3e1",
+        "width": 1080,
+        "height": 1000,
+        "view": {
+          "center": [
+            0.0,
+            0.0
+          ],
+          "content_fit": true,
+          "filter": {
+            "max_y": 1.5,
+            "min_y": -50.0,
+            "query": "",
+            "slice": false,
+            "visible": {
+              "Buildings": true,
+              "Floors": true,
+              "Furniture": true,
+              "GroundCover": true,
+              "Items": true,
+              "People": true,
+              "Roofs": true,
+              "Routes": true,
+              "Shrubs": true,
+              "Technical": true,
+              "Terrain": true,
+              "Trees": true,
+              "Unclassified": true,
+              "Vehicles": true,
+              "Water": true
+            }
+          },
+          "fitted": true,
+          "pixels_per_m": 12.439023971557617
+        },
+        "webp_file": "dojo-detail.webp",
+        "webp_sha256": "995da8f7a39a3faf4563a735861dd4c911da4470351ec9b2d2eb42f4359b36cf"
+      }
+    },
+    "hospital": {
+      "renderer": "NVIDIA GeForce RTX 3080/PCIe/SSE2",
+      "overview": {
+        "file": "hospital.png",
+        "rendered_utc": "2026-12-11T12:34:00Z",
+        "sha256": "50f65ae08649f26476d4dd81b67d180f46d6ec35aabc337351d79d72e0a7e878",
+        "width": 1080,
+        "height": 1000,
+        "view": {
+          "center": [
+            0.0,
+            0.0
+          ],
+          "content_fit": false,
+          "filter": {
+            "max_y": 1.5,
+            "min_y": -50.0,
+            "query": "",
+            "slice": false,
+            "visible": {
+              "Buildings": true,
+              "Floors": true,
+              "Furniture": true,
+              "GroundCover": true,
+              "Items": true,
+              "People": true,
+              "Roofs": true,
+              "Routes": true,
+              "Shrubs": true,
+              "Technical": true,
+              "Terrain": true,
+              "Trees": true,
+              "Unclassified": true,
+              "Vehicles": true,
+              "Water": true
+            }
+          },
+          "fitted": true,
+          "pixels_per_m": 3.923076868057251
+        },
+        "webp_file": "hospital.webp",
+        "webp_sha256": "9db90e4eace661caacd70af79c972983f29a4102429926e8cd223b52b77ae406"
+      },
+      "detail": {
+        "file": "hospital-detail.png",
+        "rendered_utc": "2026-12-11T12:34:02Z",
+        "sha256": "313b4e7470e42214127e53387aba5443283c754825e72334a15698b7caf8bd54",
+        "width": 1080,
+        "height": 1000,
+        "view": {
+          "center": [
+            1.600000023841858,
+            2.4000000953674316
+          ],
+          "content_fit": false,
+          "filter": {
+            "max_y": 1.600000023841858,
+            "min_y": -0.5,
+            "query": "",
+            "slice": true,
+            "visible": {
+              "Buildings": true,
+              "Floors": true,
+              "Furniture": true,
+              "GroundCover": true,
+              "Items": true,
+              "People": true,
+              "Roofs": false,
+              "Routes": true,
+              "Shrubs": true,
+              "Technical": true,
+              "Terrain": true,
+              "Trees": true,
+              "Unclassified": true,
+              "Vehicles": true,
+              "Water": true
+            }
+          },
+          "fitted": true,
+          "pixels_per_m": 12.0
+        },
+        "webp_file": "hospital-detail.webp",
+        "webp_sha256": "b33c54e0e3efeca5166dea551e4af9b218296e6540a49ee02c45885a9b4a1c0b"
+      }
+    }
+  }
+}

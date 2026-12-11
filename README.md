@@ -39,6 +39,16 @@ These results cover targeted simulation tests and PC reviews. Broader suites
 still have open failures, and loaded desktop scenes still need frame-cadence
 work. They do not establish new headset or online multiplayer support.
 
+<!-- qlink-world-maps:start -->
+## 2D world maps
+
+[13 worlds with overview and detail images](docs/WORLD_MAPS.md) · Latest original render: **2026-12-11T12:34:02Z**. [Live website gallery](https://arn-c0de.de/qlink/#world-maps). Category-filterable schematic editor maps; source coverage and limits are explained in the atlas.
+
+| HOSPITAL overview | Detailed view |
+| --- | --- |
+| ![Map overview](media/world-maps/hospital.png)<br>Rendered 2026-12-11T12:34:00Z | ![Map detail](media/world-maps/hospital-detail.png)<br>Rendered 2026-12-11T12:34:02Z |
+<!-- qlink-world-maps:end -->
+
 ## Gallery
 
 These are offline PC renders with current GPU shaders and installed textures. The river view uses desktop OpenGL; the other views below use Vulkan. More scenes, videos and capture context are in the [full gallery](docs/GALLERY.md). Each image gives its original render time in UTC.
