@@ -1,6 +1,6 @@
 # QLife
 
-[Project overview](../README.md) · [Station NADIR](NADIR.md) · [Website page](https://arn-c0de.de/qlink/qlife/)
+[Project overview](../README.md) · [Station NADIR](NADIR.md) · [Website page](https://arn-c0de.de/projects/qlink/qlife/)
 
 QLife is QLink's life simulation: daily routines, knowledge of danger and survival for the people of any map, instead of a separate script per scene.
 

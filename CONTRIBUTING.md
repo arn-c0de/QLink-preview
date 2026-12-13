@@ -12,11 +12,11 @@ See the [FAQ](docs/FAQ.md) for availability, compatibility, and test access.
 | Suggest a feature, world or tool | [Idea issue](https://github.com/arn-c0de/QLink-preview/issues/new?template=idea.yml) |
 | Comment on a render, video or document | [Feedback issue](https://github.com/arn-c0de/QLink-preview/issues/new?template=feedback.yml) |
 | Test future builds | [Tester interest issue](https://github.com/arn-c0de/QLink-preview/issues/new?template=tester-interest.yml) |
-| Contribute 3D models, textures, clothing, characters, animation or sound | [Request access by area](https://arn-c0de.de/qlink/#contribute) |
+| Contribute 3D models, textures, clothing, characters, animation or sound | [Request access by area](https://arn-c0de.de/projects/qlink/#contribute) |
 | Help with development, UI, testing or documentation | [Offer to help issue](https://github.com/arn-c0de/QLink-preview/issues/new?template=offer-help.yml) |
 | Ask a question or start a discussion | [Discussions](https://github.com/arn-c0de/QLink-preview/discussions) |
 
-Asset contributors work in private repositories of the [QLink Engine](https://github.com/QLink-Engine) organisation, one per area; access is by invitation after a [request by mail](https://arn-c0de.de/qlink/#contribute). Test versions and other collaboration are offered **by invitation** later on. Merged asset work is credited in the [Hall of Fame](HALL_OF_FAME.md). Registering interest does not guarantee an invitation.
+Asset contributors work in private repositories of the [QLink Engine](https://github.com/QLink-Engine) organisation, one per area; access is by invitation after a [request by mail](https://arn-c0de.de/projects/qlink/#contribute). Test versions and other collaboration are offered **by invitation** later on. Merged asset work is credited in the [Hall of Fame](HALL_OF_FAME.md). Registering interest does not guarantee an invitation.
 
 ## Labels
 

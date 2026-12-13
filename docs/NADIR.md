@@ -1,6 +1,6 @@
 # Station NADIR
 
-[Project overview](../README.md) · [QLife](QLIFE.md) · [Website page](https://arn-c0de.de/qlink/nadir/)
+[Project overview](../README.md) · [QLife](QLIFE.md) · [Website page](https://arn-c0de.de/projects/qlink/nadir/)
 
 A windowless underground research facility as a new QLink map: five levels and 295 rooms planned as data, down to 20 m, with a first walkable section.
 

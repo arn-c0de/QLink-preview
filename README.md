@@ -54,7 +54,7 @@ work. They do not establish new headset or online multiplayer support.
 <!-- qlink-world-maps:start -->
 ## 2D world maps
 
-[13 worlds with overview and detail images](docs/WORLD_MAPS.md) · Latest original render: **2026-12-11T12:34:02Z**. [Live website gallery](https://arn-c0de.de/qlink/#world-maps). Category-filterable schematic editor maps; source coverage and limits are explained in the atlas.
+[13 worlds with overview and detail images](docs/WORLD_MAPS.md) · Latest original render: **2026-12-11T12:34:02Z**. [Live website gallery](https://arn-c0de.de/projects/qlink/#world-maps). Category-filterable schematic editor maps; source coverage and limits are explained in the atlas.
 
 | HOSPITAL overview | Detailed view |
 | --- | --- |
@@ -93,7 +93,7 @@ These are offline PC renders with current GPU shaders and installed textures. Th
 ## Take part
 
 - **Future testers:** [register interest](https://github.com/arn-c0de/QLink-preview/issues/new?template=tester-interest.yml). Builds will be offered by invitation; registration does not guarantee access.
-- **Asset creators:** [request access by area](https://arn-c0de.de/qlink/#contribute) for 3D models, textures, animation or sound. Merged work is credited in the [Hall of Fame](HALL_OF_FAME.md).
+- **Asset creators:** [request access by area](https://arn-c0de.de/projects/qlink/#contribute) for 3D models, textures, animation or sound. Merged work is credited in the [Hall of Fame](HALL_OF_FAME.md).
 - **Other collaborators:** [offer help](https://github.com/arn-c0de/QLink-preview/issues/new?template=offer-help.yml) with development, UI, testing or documentation.
 - **Ideas and questions:** use [issues](https://github.com/arn-c0de/QLink-preview/issues/new/choose) or [Discussions](https://github.com/arn-c0de/QLink-preview/discussions).
 

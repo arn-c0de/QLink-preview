@@ -6,7 +6,7 @@ Automatically generated map atlas for 13 registered engine worlds, with overview
 
 These are schematic views of the actual editor map renderer, captured with hardware OpenGL/egui. Material/name categories and vegetation bounding footprints are approximate. Totals combine triangles and footprint markers, not unique object counts. Some procedural mesh detail depends on camera reach; authored aviation courses and trench routes extend that coverage. These images do not validate exhaustive semantic coverage, VR or laboratory gameplay.
 
-[Browse the automatically refreshed website gallery](https://arn-c0de.de/qlink/#world-maps).
+[Browse the automatically refreshed website gallery](https://arn-c0de.de/projects/qlink/#world-maps).
 
 ## Update
 

@@ -1,6 +1,6 @@
 # SCP pack
 
-[Project overview](../README.md) · [All content packs](PACKS.md) · [Station NADIR](NADIR.md) · [QLife](QLIFE.md) · [Website page](https://arn-c0de.de/qlink/packs/scp/)
+[Project overview](../README.md) · [All content packs](PACKS.md) · [Station NADIR](NADIR.md) · [QLife](QLIFE.md) · [Website page](https://arn-c0de.de/projects/qlink/packs/scp/)
 
 **Status, 2026-12-13: early stage.** Right now the pack is mainly used for [QLife](QLIFE.md): its figures are dangers for the people there to see, warn each other about and flee from. Looks, movement, sounds and behaviour will be polished later. The missions have not been played live.
 

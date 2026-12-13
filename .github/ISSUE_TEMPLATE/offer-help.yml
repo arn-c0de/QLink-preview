@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        **Artists and sound designers:** 3D models, textures, clothing, characters, animation and sound go through the asset areas instead. Pick your areas and request access on the [QLink page](https://arn-c0de.de/qlink/#contribute); you get an invitation to the private QLink Engine repositories.
+        **Artists and sound designers:** 3D models, textures, clothing, characters, animation and sound go through the asset areas instead. Pick your areas and request access on the [QLink page](https://arn-c0de.de/projects/qlink/#contribute); you get an invitation to the private QLink Engine repositories.
 
         The source code is not public yet. Collaboration will be offered **by invitation** once the project is ready for it. This issue registers your interest; it is not a guarantee of an invitation.
 

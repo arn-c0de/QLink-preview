@@ -4,7 +4,7 @@ contact_links:
     url: https://arn-c0de.de/?tab=contact
     about: Use subject [QLink Security]. Do not post exploit details or sensitive information in public issues.
   - name: Contribute 3D models, textures, animation or sound
-    url: https://arn-c0de.de/qlink/#contribute
+    url: https://arn-c0de.de/projects/qlink/#contribute
     about: Pick your asset areas and request access to the private QLink Engine repositories by mail.
   - name: Questions and general discussion
     url: https://github.com/arn-c0de/QLink-preview/discussions
