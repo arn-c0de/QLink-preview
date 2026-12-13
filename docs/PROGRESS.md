@@ -12,6 +12,8 @@ Offline renders and headless simulation runs; no live play or headset validation
 - **[QLife](QLIFE.md).** One life simulation for every map: routines, knowledge
   of danger and survival. A headless Fast Run records behaviour and checks rules;
   first runs ran 2.38 to 3.25 times faster than real time.
+- **[Content packs](PACKS.md).** An early SCP pack with two figures, outfits and
+  missions, so far mainly used for QLife.
 
 ## 2026-12-10 — Dated gallery refresh
 

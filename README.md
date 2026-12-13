@@ -9,7 +9,7 @@ This is a **public project preview** with documentation, images and videos.
 **No public builds or engine source code are available here.** QLink is in very
  early development and is not affiliated with or endorsed by Meta.
 
-[FAQ](docs/FAQ.md) · [Gallery](docs/GALLERY.md) · [Station NADIR](docs/NADIR.md) · [QLife](docs/QLIFE.md) · [Progress](docs/PROGRESS.md) · [Roadmap](docs/ROADMAP.md) · [Contribute](CONTRIBUTING.md)
+[FAQ](docs/FAQ.md) · [Gallery](docs/GALLERY.md) · [Station NADIR](docs/NADIR.md) · [QLife](docs/QLIFE.md) · [Content packs](docs/PACKS.md) · [Progress](docs/PROGRESS.md) · [Roadmap](docs/ROADMAP.md) · [Contribute](CONTRIBUTING.md)
 
 ## Current status
 
@@ -82,6 +82,7 @@ These are offline PC renders with current GPU shaders and installed textures. Th
 ## Explore the project
 
 - [Station NADIR](docs/NADIR.md): the underground lab map, with renders and floor plans
+- [Content packs](docs/PACKS.md): the early SCP pack with its list and renders
 - [QLife](docs/QLIFE.md): the life simulation and its fast behaviour checks
 - [Features](docs/FEATURES.md): implemented, observed and planned capabilities
 - [Simulation and health](docs/SIMULATION.md): shared rules, patient care, physics and networking limits
