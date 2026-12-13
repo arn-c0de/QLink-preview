@@ -1,0 +1,279 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-200 -500 13700 10300" width="2740" height="2060" font-family="sans-serif">
+<rect x="-200" y="-500" width="13700" height="10300" fill="#ffffff"/>
+<text x="0" y="-200" font-size="180">Station NADIR · Ground: entrance, security and logistics (+0.0 m)</text>
+<rect id="g-ring-n" x="2000" y="2600" width="7300" height="300" fill="#d9d9d9" stroke="#222222" stroke-width="20"/>
+<rect id="g-ring-w" x="2000" y="2900" width="300" height="2900" fill="#d9d9d9" stroke="#222222" stroke-width="20"/>
+<rect id="g-ring-e" x="9000" y="2900" width="300" height="2900" fill="#d9d9d9" stroke="#222222" stroke-width="20"/>
+<rect id="g-ring-s" x="2000" y="5800" width="7300" height="300" fill="#d9d9d9" stroke="#222222" stroke-width="20"/>
+<rect id="g-svc-w" x="2300" y="4200" width="2700" height="300" fill="#d9d9d9" stroke="#222222" stroke-width="20"/>
+<rect id="g-svc-e" x="4400" y="4500" width="4600" height="300" fill="#d9d9d9" stroke="#222222" stroke-width="20"/>
+<rect id="g-riser-w" x="2300" y="2900" width="300" height="400" fill="#d5c6e0" stroke="#222222" stroke-width="20"/>
+<rect id="g-riser-e" x="8700" y="2900" width="300" height="400" fill="#d5c6e0" stroke="#222222" stroke-width="20"/>
+<rect id="g-lift-a1" x="1700" y="3000" width="300" height="300" fill="#d9d9d9" stroke="#222222" stroke-width="20"/>
+<rect id="g-lift-a2" x="1700" y="3300" width="300" height="300" fill="#d9d9d9" stroke="#222222" stroke-width="20"/>
+<rect id="g-stair-a" x="1400" y="3600" width="600" height="800" fill="#d9d9d9" stroke="#222222" stroke-width="20"/>
+<rect id="g-lift-b" x="5200" y="5200" width="500" height="600" fill="#d9d9d9" stroke="#222222" stroke-width="20"/>
+<rect id="g-stair-b" x="5700" y="5200" width="400" height="600" fill="#d9d9d9" stroke="#222222" stroke-width="20"/>
+<rect id="g-lift-d" x="8500" y="4900" width="500" height="500" fill="#b8c4e0" stroke="#222222" stroke-width="20"/>
+<rect id="g-stair-e" x="9300" y="5300" width="400" height="800" fill="#d9d9d9" stroke="#222222" stroke-width="20"/>
+<rect id="g-entry-hall" x="3000" y="1400" width="1600" height="1200" fill="#f4f1de" stroke="#222222" stroke-width="20"/>
+<rect id="g-porch" x="3500" y="900" width="600" height="500" fill="#f4f1de" stroke="#222222" stroke-width="20"/>
+<rect id="g-reception" x="4600" y="1800" width="800" height="800" fill="#f4f1de" stroke="#222222" stroke-width="20"/>
+<rect id="g-visitor" x="4600" y="900" width="800" height="900" fill="#f4f1de" stroke="#222222" stroke-width="20"/>
+<rect id="g-security" x="2000" y="1600" width="1000" height="1000" fill="#b8c4e0" stroke="#222222" stroke-width="20"/>
+<rect id="g-cameras" x="2000" y="800" width="1000" height="800" fill="#b8c4e0" stroke="#222222" stroke-width="20"/>
+<rect id="g-armoury" x="1200" y="1600" width="800" height="1000" fill="#b8c4e0" stroke="#222222" stroke-width="20"/>
+<rect id="g-badge" x="5400" y="2000" width="800" height="600" fill="#b8c4e0" stroke="#222222" stroke-width="20"/>
+<rect id="g-admin-1" x="6200" y="1600" width="800" height="1000" fill="#cfe8c5" stroke="#222222" stroke-width="20"/>
+<rect id="g-admin-2" x="7000" y="1900" width="700" height="700" fill="#cfe8c5" stroke="#222222" stroke-width="20"/>
+<rect id="g-meeting" x="7700" y="1400" width="1300" height="1200" fill="#cfe8c5" stroke="#222222" stroke-width="20"/>
+<rect id="g-spur-w" x="400" y="4600" width="1600" height="300" fill="#b8c4e0" stroke="#222222" stroke-width="20"/>
+<rect id="g-lockers" x="400" y="3600" width="800" height="1000" fill="#b8c4e0" stroke="#222222" stroke-width="20"/>
+<rect id="g-duty" x="0" y="4900" width="800" height="900" fill="#b8c4e0" stroke="#222222" stroke-width="20"/>
+<rect id="g-briefing" x="800" y="4900" width="1000" height="1100" fill="#b8c4e0" stroke="#222222" stroke-width="20"/>
+<rect id="g-first-aid" x="2600" y="2900" width="800" height="1300" fill="#b8c4e0" stroke="#222222" stroke-width="20"/>
+<rect id="g-mail" x="3400" y="2900" width="900" height="1300" fill="#b8c4e0" stroke="#222222" stroke-width="20"/>
+<rect id="g-ops" x="5000" y="2900" width="1800" height="1600" fill="#b8c4e0" stroke="#222222" stroke-width="20"/>
+<rect id="g-comms" x="6800" y="2900" width="800" height="1600" fill="#b8c4e0" stroke="#222222" stroke-width="20"/>
+<rect id="g-decon" x="2300" y="4500" width="1000" height="1300" fill="#b8c4e0" stroke="#222222" stroke-width="20"/>
+<rect id="g-quarantine" x="6100" y="4800" width="1100" height="1000" fill="#d5c6e0" stroke="#222222" stroke-width="20"/>
+<rect id="g-inspect" x="2800" y="6100" width="1200" height="1100" fill="#b8c4e0" stroke="#222222" stroke-width="20"/>
+<rect id="g-dock" x="4000" y="6100" width="2400" height="1400" fill="#d5c6e0" stroke="#222222" stroke-width="20"/>
+<rect id="g-goods" x="6400" y="6100" width="1400" height="1200" fill="#d5c6e0" stroke="#222222" stroke-width="20"/>
+<rect id="g-waste" x="7800" y="6100" width="1200" height="900" fill="#d5c6e0" stroke="#222222" stroke-width="20"/>
+<rect id="g-sally" x="9300" y="3300" width="400" height="2000" fill="#f6d6a8" stroke="#222222" stroke-width="20"/>
+<rect id="g-lift-c" x="9300" y="2900" width="400" height="400" fill="#f6d6a8" stroke="#222222" stroke-width="20"/>
+<rect id="g-garage" x="9700" y="2900" width="1500" height="1200" fill="#f6d6a8" stroke="#222222" stroke-width="20"/>
+<rect id="g-intake" x="9700" y="4100" width="900" height="800" fill="#f6d6a8" stroke="#222222" stroke-width="20"/>
+<rect id="g-property" x="10600" y="4100" width="600" height="800" fill="#f6d6a8" stroke="#222222" stroke-width="20"/>
+<rect id="g-screening" x="9700" y="4900" width="900" height="800" fill="#f6d6a8" stroke="#222222" stroke-width="20"/>
+<rect id="g-holding-1" x="10600" y="4900" width="300" height="800" fill="#f6d6a8" stroke="#222222" stroke-width="20"/>
+<rect id="g-exit-hut" x="0" y="8000" width="800" height="800" fill="#d9d9d9" stroke="#222222" stroke-width="20"/>
+<line x1="2020" y1="2900" x2="2280" y2="2900" stroke="#d9d9d9" stroke-width="40"/>
+<line x1="9020" y1="2900" x2="9280" y2="2900" stroke="#d9d9d9" stroke-width="40"/>
+<line x1="2020" y1="5800" x2="2280" y2="5800" stroke="#d9d9d9" stroke-width="40"/>
+<line x1="9020" y1="5800" x2="9280" y2="5800" stroke="#d9d9d9" stroke-width="40"/>
+<line x1="2300" y1="4290" x2="2300" y2="4410" stroke="#ffffff" stroke-width="40"/>
+<line x1="9000" y1="4590" x2="9000" y2="4710" stroke="#ffffff" stroke-width="40"/>
+<line x1="4420" y1="4500" x2="4980" y2="4500" stroke="#d9d9d9" stroke-width="40"/>
+<line x1="2300" y1="3040" x2="2300" y2="3160" stroke="#ffffff" stroke-width="40"/>
+<line x1="9000" y1="3040" x2="9000" y2="3160" stroke="#ffffff" stroke-width="40"/>
+<line x1="2000" y1="3090" x2="2000" y2="3210" stroke="#ffffff" stroke-width="40"/>
+<line x1="2000" y1="3390" x2="2000" y2="3510" stroke="#ffffff" stroke-width="40"/>
+<line x1="2000" y1="3940" x2="2000" y2="4060" stroke="#ffffff" stroke-width="40"/>
+<line x1="5300" y1="5800" x2="5600" y2="5800" stroke="#ffffff" stroke-width="40"/>
+<line x1="5840" y1="5800" x2="5960" y2="5800" stroke="#ffffff" stroke-width="40"/>
+<line x1="9000" y1="5040" x2="9000" y2="5260" stroke="#ffffff" stroke-width="40"/>
+<line x1="9300" y1="5490" x2="9300" y2="5610" stroke="#ffffff" stroke-width="40"/>
+<line x1="3700" y1="2600" x2="3900" y2="2600" stroke="#ffffff" stroke-width="40"/>
+<line x1="3680" y1="1400" x2="3920" y2="1400" stroke="#ffffff" stroke-width="40"/>
+<line x1="3680" y1="900" x2="3920" y2="900" stroke="#ffffff" stroke-width="40"/>
+<line x1="4600" y1="2140" x2="4600" y2="2260" stroke="#ffffff" stroke-width="40"/>
+<line x1="4940" y1="1800" x2="5060" y2="1800" stroke="#ffffff" stroke-width="40"/>
+<line x1="3000" y1="2040" x2="3000" y2="2160" stroke="#ffffff" stroke-width="40"/>
+<line x1="2440" y1="2600" x2="2560" y2="2600" stroke="#ffffff" stroke-width="40"/>
+<line x1="3000" y1="1650" x2="3000" y2="1950" stroke="#2a7fff" stroke-width="40"/>
+<line x1="2440" y1="1600" x2="2560" y2="1600" stroke="#ffffff" stroke-width="40"/>
+<line x1="2000" y1="2040" x2="2000" y2="2160" stroke="#ffffff" stroke-width="40"/>
+<line x1="5740" y1="2600" x2="5860" y2="2600" stroke="#ffffff" stroke-width="40"/>
+<line x1="5400" y1="2240" x2="5400" y2="2360" stroke="#ffffff" stroke-width="40"/>
+<line x1="6540" y1="2600" x2="6660" y2="2600" stroke="#ffffff" stroke-width="40"/>
+<line x1="7290" y1="2600" x2="7410" y2="2600" stroke="#ffffff" stroke-width="40"/>
+<line x1="8290" y1="2600" x2="8410" y2="2600" stroke="#ffffff" stroke-width="40"/>
+<line x1="2000" y1="4690" x2="2000" y2="4810" stroke="#ffffff" stroke-width="40"/>
+<line x1="740" y1="4600" x2="860" y2="4600" stroke="#ffffff" stroke-width="40"/>
+<line x1="540" y1="4900" x2="660" y2="4900" stroke="#ffffff" stroke-width="40"/>
+<line x1="1240" y1="4900" x2="1360" y2="4900" stroke="#ffffff" stroke-width="40"/>
+<line x1="2940" y1="2900" x2="3060" y2="2900" stroke="#ffffff" stroke-width="40"/>
+<line x1="2940" y1="4200" x2="3060" y2="4200" stroke="#ffffff" stroke-width="40"/>
+<line x1="3790" y1="2900" x2="3910" y2="2900" stroke="#ffffff" stroke-width="40"/>
+<line x1="3790" y1="4200" x2="3910" y2="4200" stroke="#ffffff" stroke-width="40"/>
+<line x1="5840" y1="2900" x2="5960" y2="2900" stroke="#ffffff" stroke-width="40"/>
+<line x1="5840" y1="4500" x2="5960" y2="4500" stroke="#ffffff" stroke-width="40"/>
+<line x1="7140" y1="2900" x2="7260" y2="2900" stroke="#ffffff" stroke-width="40"/>
+<line x1="7140" y1="4500" x2="7260" y2="4500" stroke="#ffffff" stroke-width="40"/>
+<line x1="2740" y1="5800" x2="2860" y2="5800" stroke="#ffffff" stroke-width="40"/>
+<line x1="2740" y1="4500" x2="2860" y2="4500" stroke="#ffffff" stroke-width="40"/>
+<line x1="6590" y1="5800" x2="6710" y2="5800" stroke="#ffffff" stroke-width="40"/>
+<line x1="6590" y1="4800" x2="6710" y2="4800" stroke="#ffffff" stroke-width="40"/>
+<line x1="3340" y1="6100" x2="3460" y2="6100" stroke="#ffffff" stroke-width="40"/>
+<line x1="5050" y1="6100" x2="5350" y2="6100" stroke="#ffffff" stroke-width="40"/>
+<line x1="4000" y1="6550" x2="4000" y2="6750" stroke="#ffffff" stroke-width="40"/>
+<line x1="4950" y1="7500" x2="5450" y2="7500" stroke="#ffffff" stroke-width="40"/>
+<line x1="7040" y1="6100" x2="7160" y2="6100" stroke="#ffffff" stroke-width="40"/>
+<line x1="6400" y1="6640" x2="6400" y2="6760" stroke="#ffffff" stroke-width="40"/>
+<line x1="8340" y1="6100" x2="8460" y2="6100" stroke="#ffffff" stroke-width="40"/>
+<line x1="8280" y1="7000" x2="8520" y2="7000" stroke="#ffffff" stroke-width="40"/>
+<line x1="9300" y1="4240" x2="9300" y2="4360" stroke="#ffffff" stroke-width="40"/>
+<line x1="9440" y1="3300" x2="9560" y2="3300" stroke="#ffffff" stroke-width="40"/>
+<line x1="9700" y1="3640" x2="9700" y2="3760" stroke="#ffffff" stroke-width="40"/>
+<line x1="11200" y1="3300" x2="11200" y2="3700" stroke="#ffffff" stroke-width="40"/>
+<line x1="9700" y1="4440" x2="9700" y2="4560" stroke="#ffffff" stroke-width="40"/>
+<line x1="10600" y1="4440" x2="10600" y2="4560" stroke="#ffffff" stroke-width="40"/>
+<line x1="9700" y1="5040" x2="9700" y2="5160" stroke="#ffffff" stroke-width="40"/>
+<line x1="10090" y1="4900" x2="10210" y2="4900" stroke="#ffffff" stroke-width="40"/>
+<line x1="10600" y1="5240" x2="10600" y2="5360" stroke="#ffffff" stroke-width="40"/>
+<line x1="0" y1="8320" x2="0" y2="8480" stroke="#ffffff" stroke-width="40"/>
+<line x1="1700" y1="3000" x2="2000" y2="3300" stroke="#555555" stroke-width="8"/>
+<line x1="2000" y1="3000" x2="1700" y2="3300" stroke="#555555" stroke-width="8"/>
+<line x1="1700" y1="3300" x2="2000" y2="3600" stroke="#555555" stroke-width="8"/>
+<line x1="2000" y1="3300" x2="1700" y2="3600" stroke="#555555" stroke-width="8"/>
+<line x1="1450" y1="3660" x2="1950" y2="3660" stroke="#555555" stroke-width="8"/>
+<line x1="1450" y1="3720" x2="1950" y2="3720" stroke="#555555" stroke-width="8"/>
+<line x1="1450" y1="3780" x2="1950" y2="3780" stroke="#555555" stroke-width="8"/>
+<line x1="1450" y1="3840" x2="1950" y2="3840" stroke="#555555" stroke-width="8"/>
+<line x1="1450" y1="3900" x2="1950" y2="3900" stroke="#555555" stroke-width="8"/>
+<line x1="1450" y1="3960" x2="1950" y2="3960" stroke="#555555" stroke-width="8"/>
+<line x1="1450" y1="4020" x2="1950" y2="4020" stroke="#555555" stroke-width="8"/>
+<line x1="1450" y1="4080" x2="1950" y2="4080" stroke="#555555" stroke-width="8"/>
+<line x1="1450" y1="4140" x2="1950" y2="4140" stroke="#555555" stroke-width="8"/>
+<line x1="1450" y1="4200" x2="1950" y2="4200" stroke="#555555" stroke-width="8"/>
+<line x1="1450" y1="4260" x2="1950" y2="4260" stroke="#555555" stroke-width="8"/>
+<line x1="1450" y1="4320" x2="1950" y2="4320" stroke="#555555" stroke-width="8"/>
+<line x1="5200" y1="5200" x2="5700" y2="5800" stroke="#555555" stroke-width="8"/>
+<line x1="5700" y1="5200" x2="5200" y2="5800" stroke="#555555" stroke-width="8"/>
+<line x1="5750" y1="5260" x2="6050" y2="5260" stroke="#555555" stroke-width="8"/>
+<line x1="5750" y1="5320" x2="6050" y2="5320" stroke="#555555" stroke-width="8"/>
+<line x1="5750" y1="5380" x2="6050" y2="5380" stroke="#555555" stroke-width="8"/>
+<line x1="5750" y1="5440" x2="6050" y2="5440" stroke="#555555" stroke-width="8"/>
+<line x1="5750" y1="5500" x2="6050" y2="5500" stroke="#555555" stroke-width="8"/>
+<line x1="5750" y1="5560" x2="6050" y2="5560" stroke="#555555" stroke-width="8"/>
+<line x1="5750" y1="5620" x2="6050" y2="5620" stroke="#555555" stroke-width="8"/>
+<line x1="5750" y1="5680" x2="6050" y2="5680" stroke="#555555" stroke-width="8"/>
+<line x1="5750" y1="5740" x2="6050" y2="5740" stroke="#555555" stroke-width="8"/>
+<line x1="8500" y1="4900" x2="9000" y2="5400" stroke="#555555" stroke-width="8"/>
+<line x1="9000" y1="4900" x2="8500" y2="5400" stroke="#555555" stroke-width="8"/>
+<line x1="9350" y1="5360" x2="9650" y2="5360" stroke="#555555" stroke-width="8"/>
+<line x1="9350" y1="5420" x2="9650" y2="5420" stroke="#555555" stroke-width="8"/>
+<line x1="9350" y1="5480" x2="9650" y2="5480" stroke="#555555" stroke-width="8"/>
+<line x1="9350" y1="5540" x2="9650" y2="5540" stroke="#555555" stroke-width="8"/>
+<line x1="9350" y1="5600" x2="9650" y2="5600" stroke="#555555" stroke-width="8"/>
+<line x1="9350" y1="5660" x2="9650" y2="5660" stroke="#555555" stroke-width="8"/>
+<line x1="9350" y1="5720" x2="9650" y2="5720" stroke="#555555" stroke-width="8"/>
+<line x1="9350" y1="5780" x2="9650" y2="5780" stroke="#555555" stroke-width="8"/>
+<line x1="9350" y1="5840" x2="9650" y2="5840" stroke="#555555" stroke-width="8"/>
+<line x1="9350" y1="5900" x2="9650" y2="5900" stroke="#555555" stroke-width="8"/>
+<line x1="9350" y1="5960" x2="9650" y2="5960" stroke="#555555" stroke-width="8"/>
+<line x1="9350" y1="6020" x2="9650" y2="6020" stroke="#555555" stroke-width="8"/>
+<line x1="9300" y1="2900" x2="9700" y2="3300" stroke="#555555" stroke-width="8"/>
+<line x1="9700" y1="2900" x2="9300" y2="3300" stroke="#555555" stroke-width="8"/>
+<line x1="50" y1="8060" x2="750" y2="8060" stroke="#555555" stroke-width="8"/>
+<line x1="50" y1="8120" x2="750" y2="8120" stroke="#555555" stroke-width="8"/>
+<line x1="50" y1="8180" x2="750" y2="8180" stroke="#555555" stroke-width="8"/>
+<line x1="50" y1="8240" x2="750" y2="8240" stroke="#555555" stroke-width="8"/>
+<line x1="50" y1="8300" x2="750" y2="8300" stroke="#555555" stroke-width="8"/>
+<line x1="50" y1="8360" x2="750" y2="8360" stroke="#555555" stroke-width="8"/>
+<line x1="50" y1="8420" x2="750" y2="8420" stroke="#555555" stroke-width="8"/>
+<line x1="50" y1="8480" x2="750" y2="8480" stroke="#555555" stroke-width="8"/>
+<line x1="50" y1="8540" x2="750" y2="8540" stroke="#555555" stroke-width="8"/>
+<line x1="50" y1="8600" x2="750" y2="8600" stroke="#555555" stroke-width="8"/>
+<line x1="50" y1="8660" x2="750" y2="8660" stroke="#555555" stroke-width="8"/>
+<line x1="50" y1="8720" x2="750" y2="8720" stroke="#555555" stroke-width="8"/>
+<text x="5650" y="2750" font-size="90" text-anchor="middle">North corridor</text>
+<text x="2150" y="4350" font-size="90" text-anchor="middle" transform="rotate(-90 2150 4350)">West corridor</text>
+<text x="9150" y="4350" font-size="90" text-anchor="middle" transform="rotate(-90 9150 4350)">East corridor</text>
+<text x="5650" y="5950" font-size="90" text-anchor="middle">South corridor</text>
+<text x="3650" y="4350" font-size="90" text-anchor="middle">Service corridor west</text>
+<text x="6700" y="4650" font-size="90" text-anchor="middle">Service corridor east</text>
+<text x="2450" y="3100" font-size="51" text-anchor="middle">Riser west</text>
+<text x="2450" y="3190" font-size="60" text-anchor="middle" fill="#444444">L3</text>
+<text x="8850" y="3100" font-size="51" text-anchor="middle">Riser east</text>
+<text x="8850" y="3190" font-size="60" text-anchor="middle" fill="#444444">L3</text>
+<text x="1850" y="3150" font-size="45" text-anchor="middle">Passenger lift A1</text>
+<text x="1850" y="3450" font-size="45" text-anchor="middle">Passenger lift A2</text>
+<text x="1700" y="4000" font-size="90" text-anchor="middle">Stair A</text>
+<text x="5450" y="5500" font-size="69" text-anchor="middle">Goods lift B</text>
+<text x="5900" y="5500" font-size="45" text-anchor="middle">Service stair B</text>
+<text x="8750" y="5150" font-size="45" text-anchor="middle">Containment lift D</text>
+<text x="8750" y="5240" font-size="60" text-anchor="middle" fill="#444444">L4</text>
+<text x="9500" y="5700" font-size="47" text-anchor="middle">Escape stair E</text>
+<text x="3800" y="2000" font-size="90" text-anchor="middle">Entrance hall</text>
+<text x="3800" y="2090" font-size="60" text-anchor="middle" fill="#444444">L0</text>
+<text x="3800" y="1150" font-size="71" text-anchor="middle">Entrance porch</text>
+<text x="3800" y="1240" font-size="60" text-anchor="middle" fill="#444444">L0</text>
+<text x="5000" y="2200" font-size="90" text-anchor="middle">Reception</text>
+<text x="5000" y="2290" font-size="60" text-anchor="middle" fill="#444444">L0</text>
+<text x="5000" y="1350" font-size="90" text-anchor="middle">Visitor room</text>
+<text x="5000" y="1440" font-size="60" text-anchor="middle" fill="#444444">L0</text>
+<text x="2500" y="2100" font-size="90" text-anchor="middle">Security office</text>
+<text x="2500" y="2190" font-size="60" text-anchor="middle" fill="#444444">L3</text>
+<text x="2500" y="1200" font-size="90" text-anchor="middle">Camera room</text>
+<text x="2500" y="1290" font-size="60" text-anchor="middle" fill="#444444">L4</text>
+<text x="1600" y="2100" font-size="90" text-anchor="middle">Armoury</text>
+<text x="1600" y="2190" font-size="60" text-anchor="middle" fill="#444444">L4</text>
+<text x="5800" y="2300" font-size="90" text-anchor="middle">Badge office</text>
+<text x="5800" y="2390" font-size="60" text-anchor="middle" fill="#444444">L2</text>
+<text x="6600" y="2100" font-size="90" text-anchor="middle">Admin office</text>
+<text x="6600" y="2190" font-size="60" text-anchor="middle" fill="#444444">L2</text>
+<text x="7350" y="2250" font-size="85" text-anchor="middle">Admin office 2</text>
+<text x="7350" y="2340" font-size="60" text-anchor="middle" fill="#444444">L2</text>
+<text x="8350" y="2000" font-size="90" text-anchor="middle">Meeting room</text>
+<text x="8350" y="2090" font-size="60" text-anchor="middle" fill="#444444">L2</text>
+<text x="1200" y="4750" font-size="90" text-anchor="middle">West wing corridor</text>
+<text x="1200" y="4840" font-size="60" text-anchor="middle" fill="#444444">L2</text>
+<text x="800" y="4100" font-size="90" text-anchor="middle">Guard lockers</text>
+<text x="800" y="4190" font-size="60" text-anchor="middle" fill="#444444">L2</text>
+<text x="400" y="5350" font-size="90" text-anchor="middle">Duty room</text>
+<text x="400" y="5440" font-size="60" text-anchor="middle" fill="#444444">L3</text>
+<text x="1300" y="5450" font-size="90" text-anchor="middle">Guard briefing</text>
+<text x="1300" y="5540" font-size="60" text-anchor="middle" fill="#444444">L2</text>
+<text x="3000" y="3550" font-size="90" text-anchor="middle">First aid</text>
+<text x="3000" y="3640" font-size="60" text-anchor="middle" fill="#444444">L2</text>
+<text x="3850" y="3550" font-size="76" text-anchor="middle">Mail and parcel scan</text>
+<text x="3850" y="3640" font-size="60" text-anchor="middle" fill="#444444">L2</text>
+<text x="5900" y="3700" font-size="90" text-anchor="middle">Operations centre</text>
+<text x="5900" y="3790" font-size="60" text-anchor="middle" fill="#444444">L4</text>
+<text x="7200" y="3700" font-size="71" text-anchor="middle">Communications room</text>
+<text x="7200" y="3790" font-size="60" text-anchor="middle" fill="#444444">L4</text>
+<text x="2800" y="5150" font-size="79" text-anchor="middle">Entry decontamination</text>
+<text x="2800" y="5240" font-size="60" text-anchor="middle" fill="#444444">L1</text>
+<text x="6650" y="5300" font-size="90" text-anchor="middle">Quarantine store</text>
+<text x="6650" y="5390" font-size="60" text-anchor="middle" fill="#444444">L3</text>
+<text x="3400" y="6650" font-size="90" text-anchor="middle">Goods inspection</text>
+<text x="3400" y="6740" font-size="60" text-anchor="middle" fill="#444444">L2</text>
+<text x="5200" y="6800" font-size="90" text-anchor="middle">Loading dock</text>
+<text x="5200" y="6890" font-size="60" text-anchor="middle" fill="#444444">L2</text>
+<text x="7100" y="6700" font-size="90" text-anchor="middle">Goods store</text>
+<text x="7100" y="6790" font-size="60" text-anchor="middle" fill="#444444">L2</text>
+<text x="8400" y="6550" font-size="90" text-anchor="middle">Waste transfer</text>
+<text x="8400" y="6640" font-size="60" text-anchor="middle" fill="#444444">L2</text>
+<text x="9500" y="4300" font-size="90" text-anchor="middle" transform="rotate(-90 9500 4300)">Detention sally port</text>
+<text x="9500" y="3100" font-size="45" text-anchor="middle">Detainee lift C</text>
+<text x="9500" y="3190" font-size="60" text-anchor="middle" fill="#444444">L3</text>
+<text x="10450" y="3500" font-size="90" text-anchor="middle">Vehicle sally port</text>
+<text x="10450" y="3590" font-size="60" text-anchor="middle" fill="#444444">L3</text>
+<text x="10150" y="4500" font-size="90" text-anchor="middle">Detainee intake</text>
+<text x="10150" y="4590" font-size="60" text-anchor="middle" fill="#444444">L3</text>
+<text x="10900" y="4500" font-size="71" text-anchor="middle">Property store</text>
+<text x="10900" y="4590" font-size="60" text-anchor="middle" fill="#444444">L3</text>
+<text x="10150" y="5300" font-size="90" text-anchor="middle">Intake medical</text>
+<text x="10150" y="5390" font-size="60" text-anchor="middle" fill="#444444">L3</text>
+<text x="10750" y="5300" font-size="90" text-anchor="middle" transform="rotate(-90 10750 5300)">Holding cell 1</text>
+<text x="400" y="8400" font-size="79" text-anchor="middle">Escape shaft head</text>
+<circle cx="2300" cy="3700" r="70" fill="#d00000" stroke="#ffffff" stroke-width="20"/>
+<text x="2400" y="3730" font-size="80" fill="#d00000">MAP</text>
+<rect x="0" y="9500" width="100" height="100" fill="#d9d9d9"/>
+<text x="130" y="9580" font-size="80">circulation</text>
+<rect x="1400" y="9500" width="100" height="100" fill="#f4f1de"/>
+<text x="1530" y="9580" font-size="80">public</text>
+<rect x="2800" y="9500" width="100" height="100" fill="#b8c4e0"/>
+<text x="2930" y="9580" font-size="80">security</text>
+<rect x="4200" y="9500" width="100" height="100" fill="#cfe8c5"/>
+<text x="4330" y="9580" font-size="80">staff</text>
+<rect x="5600" y="9500" width="100" height="100" fill="#c5e4ee"/>
+<text x="5730" y="9580" font-size="80">research</text>
+<rect x="7000" y="9500" width="100" height="100" fill="#f3cfe0"/>
+<text x="7130" y="9580" font-size="80">medical</text>
+<rect x="0" y="9640" width="100" height="100" fill="#f6d6a8"/>
+<text x="130" y="9720" font-size="80">detention</text>
+<rect x="1400" y="9640" width="100" height="100" fill="#fff0a6"/>
+<text x="1530" y="9720" font-size="80">containment-low</text>
+<rect x="2800" y="9640" width="100" height="100" fill="#ffc56e"/>
+<text x="2930" y="9720" font-size="80">containment-medium</text>
+<rect x="4200" y="9640" width="100" height="100" fill="#f79a8c"/>
+<text x="4330" y="9720" font-size="80">containment-high</text>
+<rect x="5600" y="9640" width="100" height="100" fill="#d5c6e0"/>
+<text x="5730" y="9720" font-size="80">utility</text>
+<rect x="7000" y="9640" width="100" height="100" fill="#8d8d8d"/>
+<text x="7130" y="9720" font-size="80">sealed</text>
+</svg>

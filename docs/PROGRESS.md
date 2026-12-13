@@ -2,6 +2,17 @@
 
 The project started on 2026-09-26. Newest entries are at the top. Offline, synthetic and headset results are distinguished below.
 
+## 2026-12-13 — Station NADIR and QLife
+
+Offline renders and headless simulation runs; no live play or headset validation.
+
+- **[Station NADIR](NADIR.md).** A new underground lab map: five levels and 295
+  rooms planned as data, with a walkable section on B2 and part of B1, its own
+  power supply, switchable and failing lights, card doors and breach alarm.
+- **[QLife](QLIFE.md).** One life simulation for every map: routines, knowledge
+  of danger and survival. A headless Fast Run records behaviour and checks rules;
+  first runs ran 2.38 to 3.25 times faster than real time.
+
 ## 2026-12-10 — Dated gallery refresh
 
 Published 68 refreshed gallery stills and six additional views after review:

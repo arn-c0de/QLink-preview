@@ -9,7 +9,7 @@ This is a **public project preview** with documentation, images and videos.
 **No public builds or engine source code are available here.** QLink is in very
  early development and is not affiliated with or endorsed by Meta.
 
-[FAQ](docs/FAQ.md) · [Gallery](docs/GALLERY.md) · [Progress](docs/PROGRESS.md) · [Roadmap](docs/ROADMAP.md) · [Contribute](CONTRIBUTING.md)
+[FAQ](docs/FAQ.md) · [Gallery](docs/GALLERY.md) · [Station NADIR](docs/NADIR.md) · [QLife](docs/QLIFE.md) · [Progress](docs/PROGRESS.md) · [Roadmap](docs/ROADMAP.md) · [Contribute](CONTRIBUTING.md)
 
 ## Current status
 
@@ -27,7 +27,19 @@ uses the shared simulation by default; the native headset session still uses the
 older home path. Offline results do not establish current headset behavior.
 See the [feature inventory](docs/FEATURES.md) for precise validation limits.
 
-## Latest development · 2026-12-10
+## New map: Station NADIR · 2026-12-13
+
+A windowless underground research facility: five levels and 295 rooms planned,
+a first section walkable, with its own power, failing lights and card doors.
+[QLife](docs/QLIFE.md), a life simulation for every map, gives it scientists,
+test subjects and soldiers. Early work, seen only in offscreen renders and
+simulation tests so far.
+
+| [Station NADIR](docs/NADIR.md) | [Station NADIR](docs/NADIR.md) |
+| --- | --- |
+| ![Underground laboratory](media/images/nadir-lab.jpg)<br><sub>Rendered: 2026-12-12 UTC</sub> | ![Corridor lit red by alarm strobes](media/images/nadir-alarm.jpg)<br><sub>Rendered: 2026-12-13 UTC</sub> |
+
+## Earlier development · 2026-12-10
 
 Recent offline work adds bag-mask ventilation and finite oxygen supplies,
 patient-bound monitor trends, richer inventory information and equipment
@@ -69,6 +81,8 @@ These are offline PC renders with current GPU shaders and installed textures. Th
 
 ## Explore the project
 
+- [Station NADIR](docs/NADIR.md): the underground lab map, with renders and floor plans
+- [QLife](docs/QLIFE.md): the life simulation and its fast behaviour checks
 - [Features](docs/FEATURES.md): implemented, observed and planned capabilities
 - [Simulation and health](docs/SIMULATION.md): shared rules, patient care, physics and networking limits
 - [Architecture](docs/ARCHITECTURE.md): how the engine and transport fit together
@@ -94,4 +108,4 @@ the [security policy](SECURITY.md). Preview media are subject to the [license](L
 
 ---
 
-*Overview updated 2026-12-10. Gallery captures refreshed 2026-12-10; see the progress log for dated results.*
+*Overview updated 2026-12-13. Gallery captures refreshed 2026-12-10; see the progress log for dated results.*

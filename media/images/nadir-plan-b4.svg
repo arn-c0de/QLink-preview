@@ -1,0 +1,237 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-200 -500 13700 10300" width="2740" height="2060" font-family="sans-serif">
+<rect x="-200" y="-500" width="13700" height="10300" fill="#ffffff"/>
+<text x="0" y="-200" font-size="180">Station NADIR · B4: plant and sealed sector (-20.0 m)</text>
+<rect id="b4-ring-n" x="2000" y="2600" width="7300" height="300" fill="#d9d9d9" stroke="#222222" stroke-width="20"/>
+<rect id="b4-ring-w" x="2000" y="2900" width="300" height="2900" fill="#d9d9d9" stroke="#222222" stroke-width="20"/>
+<rect id="b4-ring-e" x="9000" y="2900" width="300" height="2900" fill="#d9d9d9" stroke="#222222" stroke-width="20"/>
+<rect id="b4-ring-s" x="2000" y="5800" width="7300" height="300" fill="#d9d9d9" stroke="#222222" stroke-width="20"/>
+<rect id="b4-svc-w" x="2300" y="4200" width="2700" height="300" fill="#d9d9d9" stroke="#222222" stroke-width="20"/>
+<rect id="b4-svc-e" x="4400" y="4500" width="4600" height="300" fill="#d9d9d9" stroke="#222222" stroke-width="20"/>
+<rect id="b4-riser-w" x="2300" y="2900" width="300" height="400" fill="#d5c6e0" stroke="#222222" stroke-width="20"/>
+<rect id="b4-riser-e" x="8700" y="2900" width="300" height="400" fill="#d5c6e0" stroke="#222222" stroke-width="20"/>
+<rect id="b4-lift-a1" x="1700" y="3000" width="300" height="300" fill="#d9d9d9" stroke="#222222" stroke-width="20"/>
+<rect id="b4-lift-a2" x="1700" y="3300" width="300" height="300" fill="#d9d9d9" stroke="#222222" stroke-width="20"/>
+<rect id="b4-stair-a" x="1400" y="3600" width="600" height="800" fill="#d9d9d9" stroke="#222222" stroke-width="20"/>
+<rect id="b4-lift-b" x="5200" y="5200" width="500" height="600" fill="#d9d9d9" stroke="#222222" stroke-width="20"/>
+<rect id="b4-stair-b" x="5700" y="5200" width="400" height="600" fill="#d9d9d9" stroke="#222222" stroke-width="20"/>
+<rect id="b4-lift-d" x="8500" y="4900" width="500" height="500" fill="#b8c4e0" stroke="#222222" stroke-width="20"/>
+<rect id="b4-power" x="2600" y="2900" width="2400" height="1300" fill="#d5c6e0" stroke="#222222" stroke-width="20"/>
+<rect id="b4-switchgear" x="5000" y="2900" width="1200" height="1600" fill="#d5c6e0" stroke="#222222" stroke-width="20"/>
+<rect id="b4-backup" x="6200" y="2900" width="1400" height="1600" fill="#d5c6e0" stroke="#222222" stroke-width="20"/>
+<rect id="b4-batteries" x="7600" y="2900" width="1100" height="1600" fill="#d5c6e0" stroke="#222222" stroke-width="20"/>
+<rect id="b4-water" x="2300" y="4500" width="1100" height="1300" fill="#d5c6e0" stroke="#222222" stroke-width="20"/>
+<rect id="b4-pumps" x="3400" y="4500" width="1000" height="1300" fill="#d5c6e0" stroke="#222222" stroke-width="20"/>
+<rect id="b4-suppression" x="6100" y="4800" width="1300" height="1000" fill="#d5c6e0" stroke="#222222" stroke-width="20"/>
+<rect id="b4-workshop" x="7400" y="4800" width="1100" height="1000" fill="#d5c6e0" stroke="#222222" stroke-width="20"/>
+<rect id="b4-vent" x="2600" y="800" width="2600" height="1800" fill="#d5c6e0" stroke="#222222" stroke-width="20"/>
+<rect id="b4-effluent" x="9300" y="2900" width="1700" height="1700" fill="#d5c6e0" stroke="#222222" stroke-width="20"/>
+<rect id="b4-tunnel-1" x="3000" y="6100" width="300" height="1500" fill="#d5c6e0" stroke="#222222" stroke-width="20"/>
+<rect id="b4-tunnel-2" x="1600" y="7300" width="1400" height="300" fill="#d5c6e0" stroke="#222222" stroke-width="20"/>
+<rect id="b4-tunnel-3" x="1600" y="7600" width="300" height="1000" fill="#d5c6e0" stroke="#222222" stroke-width="20"/>
+<rect id="b4-tunnel-4" x="800" y="8300" width="800" height="300" fill="#d5c6e0" stroke="#222222" stroke-width="20"/>
+<rect id="b4-exit-hut" x="0" y="8000" width="800" height="800" fill="#d9d9d9" stroke="#222222" stroke-width="20"/>
+<rect id="b4-seal-1" x="7000" y="1000" width="300" height="1600" fill="#8d8d8d" stroke="#222222" stroke-width="20"/>
+<rect id="b4-seal-2" x="7000" y="700" width="3400" height="300" fill="#8d8d8d" stroke="#222222" stroke-width="20"/>
+<rect id="b4-seal-3" x="10100" y="1000" width="300" height="1600" fill="#8d8d8d" stroke="#222222" stroke-width="20"/>
+<rect id="b4-old-lab-1" x="5800" y="800" width="1200" height="1000" fill="#8d8d8d" stroke="#222222" stroke-width="20"/>
+<rect id="b4-old-lab-2" x="7300" y="1000" width="1300" height="1100" fill="#8d8d8d" stroke="#222222" stroke-width="20"/>
+<rect id="b4-old-office" x="8600" y="1000" width="800" height="700" fill="#8d8d8d" stroke="#222222" stroke-width="20"/>
+<rect id="b4-old-store" x="9400" y="1000" width="700" height="1000" fill="#8d8d8d" stroke="#222222" stroke-width="20"/>
+<rect id="b4-old-cell-1" x="7600" y="100" width="500" height="600" fill="#8d8d8d" stroke="#222222" stroke-width="20"/>
+<rect id="b4-old-cell-2" x="8100" y="100" width="500" height="600" fill="#8d8d8d" stroke="#222222" stroke-width="20"/>
+<rect id="b4-old-cell-3" x="8600" y="100" width="500" height="600" fill="#8d8d8d" stroke="#222222" stroke-width="20"/>
+<rect id="b4-old-cell-4" x="9100" y="100" width="500" height="600" fill="#8d8d8d" stroke="#222222" stroke-width="20"/>
+<rect id="b4-old-cell-5" x="9600" y="100" width="500" height="600" fill="#8d8d8d" stroke="#222222" stroke-width="20"/>
+<rect id="b4-antechamber" x="10400" y="1400" width="700" height="1000" fill="#8d8d8d" stroke="#222222" stroke-width="20"/>
+<rect id="b4-deep-vault" x="11100" y="600" width="1900" height="2200" fill="#8d8d8d" stroke="#222222" stroke-width="20"/>
+<line x1="2020" y1="2900" x2="2280" y2="2900" stroke="#d9d9d9" stroke-width="40"/>
+<line x1="9020" y1="2900" x2="9280" y2="2900" stroke="#d9d9d9" stroke-width="40"/>
+<line x1="2020" y1="5800" x2="2280" y2="5800" stroke="#d9d9d9" stroke-width="40"/>
+<line x1="9020" y1="5800" x2="9280" y2="5800" stroke="#d9d9d9" stroke-width="40"/>
+<line x1="2300" y1="4290" x2="2300" y2="4410" stroke="#ffffff" stroke-width="40"/>
+<line x1="9000" y1="4590" x2="9000" y2="4710" stroke="#ffffff" stroke-width="40"/>
+<line x1="4420" y1="4500" x2="4980" y2="4500" stroke="#d9d9d9" stroke-width="40"/>
+<line x1="2300" y1="3040" x2="2300" y2="3160" stroke="#ffffff" stroke-width="40"/>
+<line x1="9000" y1="3040" x2="9000" y2="3160" stroke="#ffffff" stroke-width="40"/>
+<line x1="2000" y1="3090" x2="2000" y2="3210" stroke="#ffffff" stroke-width="40"/>
+<line x1="2000" y1="3390" x2="2000" y2="3510" stroke="#ffffff" stroke-width="40"/>
+<line x1="2000" y1="3940" x2="2000" y2="4060" stroke="#ffffff" stroke-width="40"/>
+<line x1="5300" y1="5800" x2="5600" y2="5800" stroke="#ffffff" stroke-width="40"/>
+<line x1="5840" y1="5800" x2="5960" y2="5800" stroke="#ffffff" stroke-width="40"/>
+<line x1="9000" y1="5040" x2="9000" y2="5260" stroke="#ffffff" stroke-width="40"/>
+<line x1="3740" y1="2900" x2="3860" y2="2900" stroke="#ffffff" stroke-width="40"/>
+<line x1="3740" y1="4200" x2="3860" y2="4200" stroke="#ffffff" stroke-width="40"/>
+<line x1="5540" y1="2900" x2="5660" y2="2900" stroke="#ffffff" stroke-width="40"/>
+<line x1="5540" y1="4500" x2="5660" y2="4500" stroke="#ffffff" stroke-width="40"/>
+<line x1="6840" y1="2900" x2="6960" y2="2900" stroke="#ffffff" stroke-width="40"/>
+<line x1="6840" y1="4500" x2="6960" y2="4500" stroke="#ffffff" stroke-width="40"/>
+<line x1="8090" y1="2900" x2="8210" y2="2900" stroke="#ffffff" stroke-width="40"/>
+<line x1="8090" y1="4500" x2="8210" y2="4500" stroke="#ffffff" stroke-width="40"/>
+<line x1="2790" y1="5800" x2="2910" y2="5800" stroke="#ffffff" stroke-width="40"/>
+<line x1="2790" y1="4500" x2="2910" y2="4500" stroke="#ffffff" stroke-width="40"/>
+<line x1="3840" y1="5800" x2="3960" y2="5800" stroke="#ffffff" stroke-width="40"/>
+<line x1="3840" y1="4500" x2="3960" y2="4500" stroke="#ffffff" stroke-width="40"/>
+<line x1="6690" y1="5800" x2="6810" y2="5800" stroke="#ffffff" stroke-width="40"/>
+<line x1="6690" y1="4800" x2="6810" y2="4800" stroke="#ffffff" stroke-width="40"/>
+<line x1="7890" y1="5800" x2="8010" y2="5800" stroke="#ffffff" stroke-width="40"/>
+<line x1="7890" y1="4800" x2="8010" y2="4800" stroke="#ffffff" stroke-width="40"/>
+<line x1="8500" y1="5090" x2="8500" y2="5210" stroke="#ffffff" stroke-width="40"/>
+<line x1="3840" y1="2600" x2="3960" y2="2600" stroke="#ffffff" stroke-width="40"/>
+<line x1="9300" y1="3690" x2="9300" y2="3810" stroke="#ffffff" stroke-width="40"/>
+<line x1="3090" y1="6100" x2="3210" y2="6100" stroke="#ffffff" stroke-width="40"/>
+<line x1="3000" y1="7320" x2="3000" y2="7580" stroke="#d5c6e0" stroke-width="40"/>
+<line x1="1620" y1="7600" x2="1880" y2="7600" stroke="#d5c6e0" stroke-width="40"/>
+<line x1="1600" y1="8320" x2="1600" y2="8580" stroke="#d5c6e0" stroke-width="40"/>
+<line x1="800" y1="8390" x2="800" y2="8510" stroke="#ffffff" stroke-width="40"/>
+<line x1="7025" y1="2600" x2="7275" y2="2600" stroke="#d00000" stroke-width="40"/>
+<line x1="7020" y1="1000" x2="7280" y2="1000" stroke="#8d8d8d" stroke-width="40"/>
+<line x1="10120" y1="1000" x2="10380" y2="1000" stroke="#8d8d8d" stroke-width="40"/>
+<line x1="7000" y1="1340" x2="7000" y2="1460" stroke="#ffffff" stroke-width="40"/>
+<line x1="7300" y1="1490" x2="7300" y2="1610" stroke="#ffffff" stroke-width="40"/>
+<line x1="8940" y1="1000" x2="9060" y2="1000" stroke="#ffffff" stroke-width="40"/>
+<line x1="10100" y1="1440" x2="10100" y2="1560" stroke="#ffffff" stroke-width="40"/>
+<line x1="7790" y1="700" x2="7910" y2="700" stroke="#ffffff" stroke-width="40"/>
+<line x1="8290" y1="700" x2="8410" y2="700" stroke="#ffffff" stroke-width="40"/>
+<line x1="8790" y1="700" x2="8910" y2="700" stroke="#ffffff" stroke-width="40"/>
+<line x1="9290" y1="700" x2="9410" y2="700" stroke="#ffffff" stroke-width="40"/>
+<line x1="9790" y1="700" x2="9910" y2="700" stroke="#ffffff" stroke-width="40"/>
+<line x1="10400" y1="1840" x2="10400" y2="1960" stroke="#ffffff" stroke-width="40"/>
+<line x1="11100" y1="1750" x2="11100" y2="2050" stroke="#d00000" stroke-width="40"/>
+<line x1="1700" y1="3000" x2="2000" y2="3300" stroke="#555555" stroke-width="8"/>
+<line x1="2000" y1="3000" x2="1700" y2="3300" stroke="#555555" stroke-width="8"/>
+<line x1="1700" y1="3300" x2="2000" y2="3600" stroke="#555555" stroke-width="8"/>
+<line x1="2000" y1="3300" x2="1700" y2="3600" stroke="#555555" stroke-width="8"/>
+<line x1="1450" y1="3660" x2="1950" y2="3660" stroke="#555555" stroke-width="8"/>
+<line x1="1450" y1="3720" x2="1950" y2="3720" stroke="#555555" stroke-width="8"/>
+<line x1="1450" y1="3780" x2="1950" y2="3780" stroke="#555555" stroke-width="8"/>
+<line x1="1450" y1="3840" x2="1950" y2="3840" stroke="#555555" stroke-width="8"/>
+<line x1="1450" y1="3900" x2="1950" y2="3900" stroke="#555555" stroke-width="8"/>
+<line x1="1450" y1="3960" x2="1950" y2="3960" stroke="#555555" stroke-width="8"/>
+<line x1="1450" y1="4020" x2="1950" y2="4020" stroke="#555555" stroke-width="8"/>
+<line x1="1450" y1="4080" x2="1950" y2="4080" stroke="#555555" stroke-width="8"/>
+<line x1="1450" y1="4140" x2="1950" y2="4140" stroke="#555555" stroke-width="8"/>
+<line x1="1450" y1="4200" x2="1950" y2="4200" stroke="#555555" stroke-width="8"/>
+<line x1="1450" y1="4260" x2="1950" y2="4260" stroke="#555555" stroke-width="8"/>
+<line x1="1450" y1="4320" x2="1950" y2="4320" stroke="#555555" stroke-width="8"/>
+<line x1="5200" y1="5200" x2="5700" y2="5800" stroke="#555555" stroke-width="8"/>
+<line x1="5700" y1="5200" x2="5200" y2="5800" stroke="#555555" stroke-width="8"/>
+<line x1="5750" y1="5260" x2="6050" y2="5260" stroke="#555555" stroke-width="8"/>
+<line x1="5750" y1="5320" x2="6050" y2="5320" stroke="#555555" stroke-width="8"/>
+<line x1="5750" y1="5380" x2="6050" y2="5380" stroke="#555555" stroke-width="8"/>
+<line x1="5750" y1="5440" x2="6050" y2="5440" stroke="#555555" stroke-width="8"/>
+<line x1="5750" y1="5500" x2="6050" y2="5500" stroke="#555555" stroke-width="8"/>
+<line x1="5750" y1="5560" x2="6050" y2="5560" stroke="#555555" stroke-width="8"/>
+<line x1="5750" y1="5620" x2="6050" y2="5620" stroke="#555555" stroke-width="8"/>
+<line x1="5750" y1="5680" x2="6050" y2="5680" stroke="#555555" stroke-width="8"/>
+<line x1="5750" y1="5740" x2="6050" y2="5740" stroke="#555555" stroke-width="8"/>
+<line x1="8500" y1="4900" x2="9000" y2="5400" stroke="#555555" stroke-width="8"/>
+<line x1="9000" y1="4900" x2="8500" y2="5400" stroke="#555555" stroke-width="8"/>
+<line x1="50" y1="8060" x2="750" y2="8060" stroke="#555555" stroke-width="8"/>
+<line x1="50" y1="8120" x2="750" y2="8120" stroke="#555555" stroke-width="8"/>
+<line x1="50" y1="8180" x2="750" y2="8180" stroke="#555555" stroke-width="8"/>
+<line x1="50" y1="8240" x2="750" y2="8240" stroke="#555555" stroke-width="8"/>
+<line x1="50" y1="8300" x2="750" y2="8300" stroke="#555555" stroke-width="8"/>
+<line x1="50" y1="8360" x2="750" y2="8360" stroke="#555555" stroke-width="8"/>
+<line x1="50" y1="8420" x2="750" y2="8420" stroke="#555555" stroke-width="8"/>
+<line x1="50" y1="8480" x2="750" y2="8480" stroke="#555555" stroke-width="8"/>
+<line x1="50" y1="8540" x2="750" y2="8540" stroke="#555555" stroke-width="8"/>
+<line x1="50" y1="8600" x2="750" y2="8600" stroke="#555555" stroke-width="8"/>
+<line x1="50" y1="8660" x2="750" y2="8660" stroke="#555555" stroke-width="8"/>
+<line x1="50" y1="8720" x2="750" y2="8720" stroke="#555555" stroke-width="8"/>
+<text x="5650" y="2750" font-size="90" text-anchor="middle">North corridor</text>
+<text x="2150" y="4350" font-size="90" text-anchor="middle" transform="rotate(-90 2150 4350)">West corridor</text>
+<text x="9150" y="4350" font-size="90" text-anchor="middle" transform="rotate(-90 9150 4350)">East corridor</text>
+<text x="5650" y="5950" font-size="90" text-anchor="middle">South corridor</text>
+<text x="3650" y="4350" font-size="90" text-anchor="middle">Service corridor west</text>
+<text x="6700" y="4650" font-size="90" text-anchor="middle">Service corridor east</text>
+<text x="2450" y="3100" font-size="51" text-anchor="middle">Riser west</text>
+<text x="2450" y="3190" font-size="60" text-anchor="middle" fill="#444444">L3</text>
+<text x="8850" y="3100" font-size="51" text-anchor="middle">Riser east</text>
+<text x="8850" y="3190" font-size="60" text-anchor="middle" fill="#444444">L3</text>
+<text x="1850" y="3150" font-size="45" text-anchor="middle">Passenger lift A1</text>
+<text x="1850" y="3450" font-size="45" text-anchor="middle">Passenger lift A2</text>
+<text x="1700" y="4000" font-size="90" text-anchor="middle">Stair A</text>
+<text x="5450" y="5500" font-size="69" text-anchor="middle">Goods lift B</text>
+<text x="5900" y="5500" font-size="45" text-anchor="middle">Service stair B</text>
+<text x="8750" y="5150" font-size="45" text-anchor="middle">Containment lift D</text>
+<text x="8750" y="5240" font-size="60" text-anchor="middle" fill="#444444">L4</text>
+<text x="3800" y="3550" font-size="90" text-anchor="middle">Power plant</text>
+<text x="3800" y="3640" font-size="60" text-anchor="middle" fill="#444444">L4</text>
+<text x="5600" y="3700" font-size="90" text-anchor="middle">Switchgear</text>
+<text x="5600" y="3790" font-size="60" text-anchor="middle" fill="#444444">L4</text>
+<text x="6900" y="3700" font-size="90" text-anchor="middle">Emergency generators</text>
+<text x="6900" y="3790" font-size="60" text-anchor="middle" fill="#444444">L4</text>
+<text x="8150" y="3700" font-size="90" text-anchor="middle">Battery room</text>
+<text x="8150" y="3790" font-size="60" text-anchor="middle" fill="#444444">L4</text>
+<text x="2850" y="5150" font-size="90" text-anchor="middle">Water treatment</text>
+<text x="2850" y="5240" font-size="60" text-anchor="middle" fill="#444444">L3</text>
+<text x="3900" y="5150" font-size="90" text-anchor="middle">Pump room</text>
+<text x="3900" y="5240" font-size="60" text-anchor="middle" fill="#444444">L3</text>
+<text x="6750" y="5300" font-size="90" text-anchor="middle">Suppression tanks</text>
+<text x="6750" y="5390" font-size="60" text-anchor="middle" fill="#444444">L4</text>
+<text x="7950" y="5300" font-size="90" text-anchor="middle">Workshop</text>
+<text x="7950" y="5390" font-size="60" text-anchor="middle" fill="#444444">L3</text>
+<text x="3900" y="1700" font-size="90" text-anchor="middle">Ventilation and HEPA plant</text>
+<text x="3900" y="1790" font-size="60" text-anchor="middle" fill="#444444">L3</text>
+<text x="10150" y="3750" font-size="90" text-anchor="middle">Effluent decontamination</text>
+<text x="10150" y="3840" font-size="60" text-anchor="middle" fill="#444444">L4</text>
+<text x="3150" y="6850" font-size="90" text-anchor="middle" transform="rotate(-90 3150 6850)">Escape tunnel 1</text>
+<text x="2300" y="7450" font-size="90" text-anchor="middle">Escape tunnel 2</text>
+<text x="2300" y="7540" font-size="60" text-anchor="middle" fill="#444444">L1</text>
+<text x="1750" y="8100" font-size="90" text-anchor="middle" transform="rotate(-90 1750 8100)">Escape tunnel 3</text>
+<text x="1200" y="8450" font-size="90" text-anchor="middle">Escape tunnel 4</text>
+<text x="1200" y="8540" font-size="60" text-anchor="middle" fill="#444444">L1</text>
+<text x="400" y="8400" font-size="79" text-anchor="middle">Escape shaft foot</text>
+<text x="7150" y="1800" font-size="90" text-anchor="middle" transform="rotate(-90 7150 1800)">Sealed gallery</text>
+<text x="8700" y="850" font-size="90" text-anchor="middle">Sealed gallery, east</text>
+<text x="8700" y="940" font-size="60" text-anchor="middle" fill="#444444">L5</text>
+<text x="10250" y="1800" font-size="90" text-anchor="middle" transform="rotate(-90 10250 1800)">Sealed gallery, descent</text>
+<text x="6400" y="1300" font-size="90" text-anchor="middle">Abandoned lab 1</text>
+<text x="6400" y="1390" font-size="60" text-anchor="middle" fill="#444444">L5</text>
+<text x="7950" y="1550" font-size="90" text-anchor="middle">Abandoned lab 2</text>
+<text x="7950" y="1640" font-size="60" text-anchor="middle" fill="#444444">L5</text>
+<text x="9000" y="1350" font-size="85" text-anchor="middle">Abandoned office</text>
+<text x="9000" y="1440" font-size="60" text-anchor="middle" fill="#444444">L5</text>
+<text x="9750" y="1500" font-size="78" text-anchor="middle">Collapsed store</text>
+<text x="9750" y="1590" font-size="60" text-anchor="middle" fill="#444444">L5</text>
+<text x="7850" y="400" font-size="52" text-anchor="middle">Abandoned cell 1</text>
+<text x="7850" y="490" font-size="60" text-anchor="middle" fill="#444444">L5</text>
+<text x="8350" y="400" font-size="52" text-anchor="middle">Abandoned cell 2</text>
+<text x="8350" y="490" font-size="60" text-anchor="middle" fill="#444444">L5</text>
+<text x="8850" y="400" font-size="52" text-anchor="middle">Abandoned cell 3</text>
+<text x="8850" y="490" font-size="60" text-anchor="middle" fill="#444444">L5</text>
+<text x="9350" y="400" font-size="52" text-anchor="middle">Abandoned cell 4</text>
+<text x="9350" y="490" font-size="60" text-anchor="middle" fill="#444444">L5</text>
+<text x="9850" y="400" font-size="52" text-anchor="middle">Abandoned cell 5</text>
+<text x="9850" y="490" font-size="60" text-anchor="middle" fill="#444444">L5</text>
+<text x="10750" y="1900" font-size="69" text-anchor="middle">Vault antechamber</text>
+<text x="10750" y="1990" font-size="60" text-anchor="middle" fill="#444444">L5</text>
+<text x="12050" y="1700" font-size="90" text-anchor="middle">Deep vault</text>
+<text x="12050" y="1790" font-size="60" text-anchor="middle" fill="#444444">L5</text>
+<circle cx="2300" cy="3700" r="70" fill="#d00000" stroke="#ffffff" stroke-width="20"/>
+<text x="2400" y="3730" font-size="80" fill="#d00000">MAP</text>
+<rect x="0" y="9500" width="100" height="100" fill="#d9d9d9"/>
+<text x="130" y="9580" font-size="80">circulation</text>
+<rect x="1400" y="9500" width="100" height="100" fill="#f4f1de"/>
+<text x="1530" y="9580" font-size="80">public</text>
+<rect x="2800" y="9500" width="100" height="100" fill="#b8c4e0"/>
+<text x="2930" y="9580" font-size="80">security</text>
+<rect x="4200" y="9500" width="100" height="100" fill="#cfe8c5"/>
+<text x="4330" y="9580" font-size="80">staff</text>
+<rect x="5600" y="9500" width="100" height="100" fill="#c5e4ee"/>
+<text x="5730" y="9580" font-size="80">research</text>
+<rect x="7000" y="9500" width="100" height="100" fill="#f3cfe0"/>
+<text x="7130" y="9580" font-size="80">medical</text>
+<rect x="0" y="9640" width="100" height="100" fill="#f6d6a8"/>
+<text x="130" y="9720" font-size="80">detention</text>
+<rect x="1400" y="9640" width="100" height="100" fill="#fff0a6"/>
+<text x="1530" y="9720" font-size="80">containment-low</text>
+<rect x="2800" y="9640" width="100" height="100" fill="#ffc56e"/>
+<text x="2930" y="9720" font-size="80">containment-medium</text>
+<rect x="4200" y="9640" width="100" height="100" fill="#f79a8c"/>
+<text x="4330" y="9720" font-size="80">containment-high</text>
+<rect x="5600" y="9640" width="100" height="100" fill="#d5c6e0"/>
+<text x="5730" y="9720" font-size="80">utility</text>
+<rect x="7000" y="9640" width="100" height="100" fill="#8d8d8d"/>
+<text x="7130" y="9720" font-size="80">sealed</text>
+</svg>

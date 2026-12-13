@@ -27,6 +27,8 @@ dated development results; documentation updates do not imply new test passes.
 
 | Feature | State |
 | --- | --- |
+| [Station NADIR](NADIR.md): underground lab planned as data, walkable section with own power, failing lights, card doors and breach alarm | Early; offscreen renders and tests, not played live |
+| [QLife](QLIFE.md): one life simulation for every map, with a headless Fast Run that checks behaviour | Simulation tests; not played live |
 | Island: terrain generated from a seed, sand-to-grass blending, photographic CC0 ground textures | Offline |
 | Island beach, wet sand and surf that shoals, breaks, foams and runs up the shore | Offline |
 | Underwater reef, kelp, fish, swimming and diving | Offline |
