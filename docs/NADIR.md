@@ -43,7 +43,7 @@ The station's people come from [QLife](QLIFE.md): scientists, Class D subjects, 
 
 ## Specimens
 
-With the optional [content pack](PACKS.md), SCP-096 and SCP-049 can be in the station. The behaviour is covered by simulation tests and has not been played.
+With the optional [content pack](PACK_SCP.md), SCP-096 and SCP-049 can be in the station. The behaviour is covered by simulation tests and has not been played.
 
 | SCP-096 in shadow | SCP-096 through a doorway |
 | --- | --- |
