@@ -1,14 +1,21 @@
 # QLife
 
-[Project overview](../README.md) · [Website page](https://arn-c0de.de/projects/qlink/qlife/) · [Station NADIR](NADIR.md), one of the maps
+[Project overview](../README.md) · [Website page](https://arn-c0de.de/projects/qlink/qlife/) · [Exclusion Zone](ZONE.md) · [Station NADIR](NADIR.md)
 
-QLife is QLink's life simulation: daily routines, knowledge of danger and survival, built for every map instead of a separate script per scene or level. The goal is for it to simulate the life of the whole open world in the background.
+QLife is QLink's modular life simulation: daily routines, knowledge of danger and survival. It is used in all worlds, the Exclusion Zone included, instead of a separate script per scene or level. The goal is for it to simulate the life of the whole open world in the background.
 
-**Status, 2026-12-13:** tested in simulation, not yet played live.
+**Status, 2026-12-20:** tested in simulation, not yet played live.
 
 ## The idea
 
 QLife does not belong to any particular level: a map only says what its rooms and ground are for, and who lives there. People have jobs that follow from what a room is for, so a new or moved room takes part by itself. They get hungry and tired and want company. They learn about danger from what they see and hear, tell others, and decide by role and nerve what to do.
+
+## In the Exclusion Zone
+
+The same system carries a whole landscape of 40 × 40 km. In the zone, people, animals and mutants travel, search buildings, trade, fight, get hurt, die or leave; factions hold ground and take it from each other, and civilians live in the ring outside the fences. Modules add what a world needs, such as factions, trade, fights, trains or anomalies. Today this runs as a rule simulation on the 2D map, without bodies.
+
+![QLife on the 2D map of the Exclusion Zone](../media/images/zone-life-all.jpg)
+<br><sub>About three simulated days, 2D map view of 2026-12-20 UTC. Not an engine render.</sub>
 
 ## The goal: the whole open world
 
@@ -29,7 +36,7 @@ This is the direction, not the current state: today the maps are separate and a 
 | Role | Ordinary day | When there is danger |
 | --- | --- | --- |
 | Scientist | Bench work, tests, observation, paperwork | Flees, raises the alarm, warns others |
-| Class D | Cleaning and tests under guard, locked up at night | Flees, hides, tries to escape |
+| Class D (NADIR only) | Cleaning and tests under guard, locked up at night | Flees, hides, tries to escape |
 | Soldier | Guard posts and patrol rounds in pairs | Armed: holds the danger in, raises the alarm, rescues |
 | Technician | Maintenance and cleaning | Flees, warns, raises the alarm |
 | Medic | Treating patients, paperwork | Rescues the fallen first |
@@ -43,6 +50,7 @@ News of a danger travels by sight, noise through the next door, word of mouth, r
 
 | Map | Who lives there |
 | --- | --- |
+| Exclusion Zone (2D map) | Factions, settlers, civilians, animals and mutants: several hundred alive at once |
 | Station NADIR (underground lab) | 43: 14 scientists, 12 Class D, 10 soldiers, 5 technicians, 2 medics |
 | Airfield | 6 workers, 4 soldiers |
 | Biomes | 4 workers, 2 civilians |
