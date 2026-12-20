@@ -2,11 +2,11 @@
 
 ## Summary
 
-Automatically generated map atlas for 13 registered engine worlds, with overview and detail images and original render times.
+Automatically generated map atlas for 14 registered engine worlds, with overview and detail images and original render times.
 
 These are schematic views of the actual editor map renderer, captured with hardware OpenGL/egui. Material/name categories and vegetation bounding footprints are approximate. Totals combine triangles and footprint markers, not unique object counts. Some procedural mesh detail depends on camera reach; authored aviation courses and trench routes extend that coverage. These images do not validate exhaustive semantic coverage, VR or laboratory gameplay.
 
-[Browse the automatically refreshed website gallery](https://arn-c0de.de/projects/qlink/#world-maps).
+[Browse the automatically refreshed website gallery](https://arn-c0de.de/qlink/#world-maps).
 
 ## Update
 
@@ -29,6 +29,7 @@ Maintainers regenerate this page from the engine checkout using `python3 tools/d
 | [MEDIEVAL MARKET](#market) | Sandbox | 2026-12-11T12:33:58Z |
 | [DOJO](#dojo) | Training | 2026-12-11T12:33:58Z |
 | [HOSPITAL](#hospital) | Training | 2026-12-11T12:34:02Z |
+| [EXCLUSION ZONE](#zone) | Nature & environment | 2026-12-20T16:59:44Z |
 
 ## void
 
@@ -313,5 +314,27 @@ Renderer: NVIDIA GeForce RTX 3080/PCIe/SSE2. Images show the built-in source atl
 ![HOSPITAL — Detailed view](../media/world-maps/hospital-detail.png)
 
 1080 × 1000 pixels. Height slice Y = -0.5…1.6 m; roof visibility follows the recorded filter.
+
+Use the editor's category controls and height slice to inspect buildings, vegetation, routes and objects independently. Roofed buildings may hide their interiors in an overview; the detailed view records its own framing and filters. Fine source-dependent detail and category gaps are documented in the engine's map implementation record.
+
+## zone
+
+**EXCLUSION ZONE** — Abandoned river lowland, 40 km square, with radar arrays, panel blocks, villages and underground. Pictures show the authored zone plan (whole region and core).
+
+World ID: `20` · Category: **Nature & environment** · Tags: procedural, nature, terrain, landmark, climbing.
+
+Renderer: NVIDIA GeForce RTX 3080/PCIe/SSE2. Images show the built-in source atlas, rather than a live play session.
+
+**Simple overview · rendered 2026-12-20T16:59:43Z**
+
+![EXCLUSION ZONE — Simple overview](../media/world-maps/zone.png)
+
+1920 × 1008 pixels. Closer content framing.
+
+**Detailed view · rendered 2026-12-20T16:59:44Z**
+
+![EXCLUSION ZONE — Detailed view](../media/world-maps/zone-detail.png)
+
+1920 × 1008 pixels. Closer content framing.
 
 Use the editor's category controls and height slice to inspect buildings, vegetation, routes and objects independently. Roofed buildings may hide their interiors in an overview; the detailed view records its own framing and filters. Fine source-dependent detail and category gaps are documented in the engine's map implementation record.

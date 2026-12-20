@@ -167,6 +167,20 @@
         "npc",
         "training"
       ]
+    },
+    {
+      "category": "Nature & environment",
+      "id": 20,
+      "name": "EXCLUSION ZONE",
+      "slug": "zone",
+      "summary": "Abandoned river lowland, 40 km square, with radar arrays, panel blocks, villages and underground. Pictures show the authored zone plan (whole region and core).",
+      "tags": [
+        "procedural",
+        "nature",
+        "terrain",
+        "landmark",
+        "climbing"
+      ]
     }
   ],
   "worlds": {
@@ -1273,6 +1287,91 @@
         },
         "webp_file": "hospital-detail.webp",
         "webp_sha256": "b33c54e0e3efeca5166dea551e4af9b218296e6540a49ee02c45885a9b4a1c0b"
+      }
+    },
+    "zone": {
+      "renderer": "NVIDIA GeForce RTX 3080/PCIe/SSE2",
+      "overview": {
+        "file": "zone.png",
+        "rendered_utc": "2026-12-20T16:59:43Z",
+        "sha256": "ad6ac020ef975a103e08edc0466b16c9f43236c9bd6532718f53f762f44e05a6",
+        "width": 1920,
+        "height": 1008,
+        "view": {
+          "center": [
+            0.0,
+            0.0
+          ],
+          "content_fit": true,
+          "filter": {
+            "max_y": 1.5,
+            "min_y": -50.0,
+            "query": "",
+            "slice": false,
+            "visible": {
+              "Buildings": true,
+              "Floors": true,
+              "Furniture": true,
+              "GroundCover": true,
+              "Items": true,
+              "People": true,
+              "Roofs": true,
+              "Routes": true,
+              "Shrubs": true,
+              "Technical": true,
+              "Terrain": true,
+              "Trees": true,
+              "Unclassified": true,
+              "Vehicles": true,
+              "Water": true
+            }
+          },
+          "fitted": true,
+          "pixels_per_m": 0.05232558026909828
+        },
+        "webp_file": "zone.webp",
+        "webp_sha256": "91ce8b186e62c33e5921b1a1de712a44e49f8527faf68c5aeceae7ba71130c74"
+      },
+      "detail": {
+        "file": "zone-detail.png",
+        "rendered_utc": "2026-12-20T16:59:44Z",
+        "sha256": "ae851bfce0bb5b99e2a71384ec20b041dc034c6402d74ba2447e4d6fde375590",
+        "width": 1920,
+        "height": 1008,
+        "view": {
+          "center": [
+            0.0,
+            0.0
+          ],
+          "content_fit": true,
+          "filter": {
+            "max_y": 1.5,
+            "min_y": -50.0,
+            "query": "",
+            "slice": false,
+            "visible": {
+              "Buildings": true,
+              "Floors": true,
+              "Furniture": true,
+              "GroundCover": true,
+              "Items": true,
+              "People": true,
+              "Roofs": true,
+              "Routes": true,
+              "Shrubs": true,
+              "Technical": true,
+              "Terrain": true,
+              "Trees": true,
+              "Unclassified": true,
+              "Vehicles": true,
+              "Water": true
+            }
+          },
+          "fitted": true,
+          "pixels_per_m": 0.2267441749572754
+        },
+        "webp_file": "zone-detail.webp",
+        "webp_sha256": "2bdefe0eefcb33d9cdfd86d6f65b2284fd7b03aaa2f484d7751f221ed70aa012"
       }
     }
   }

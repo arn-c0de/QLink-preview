@@ -9,7 +9,7 @@ This is a **public project preview** with documentation, images and videos.
 **No public builds or engine source code are available here.** QLink is in very
  early development and is not affiliated with or endorsed by Meta.
 
-[FAQ](docs/FAQ.md) · [Gallery](docs/GALLERY.md) · [Station NADIR](docs/NADIR.md) · [QLife](docs/QLIFE.md) · [Content packs](docs/PACKS.md) · [Progress](docs/PROGRESS.md) · [Roadmap](docs/ROADMAP.md) · [Contribute](CONTRIBUTING.md)
+[FAQ](docs/FAQ.md) · [Gallery](docs/GALLERY.md) · [Exclusion Zone](docs/ZONE.md) · [Station NADIR](docs/NADIR.md) · [QLife](docs/QLIFE.md) · [Content packs](docs/PACKS.md) · [Progress](docs/PROGRESS.md) · [Roadmap](docs/ROADMAP.md) · [Contribute](CONTRIBUTING.md)
 
 ## Current status
 
@@ -26,6 +26,29 @@ Quest Link receiver without Meta's PC software or a custom Quest app. The deskto
 uses the shared simulation by default; the native headset session still uses the
 older home path. Offline results do not establish current headset behavior.
 See the [feature inventory](docs/FEATURES.md) for precise validation limits.
+
+## New map: Exclusion Zone · 2026-12-20
+
+The Exclusion Zone is the next big map of QLink: an abandoned river lowland of 40 × 40 km, planned to reach full 1:1 scale with a story and many new lore places such as metro shafts. It is in development and not yet playable at full frame rate.
+
+- **Radar array** at full size, after the real Duga-1 receiving arrays (148 m tall), with climbable tower ladders.
+- **High-rise town** of nine-storey panel blocks, and the village of Vovchyn.
+- **Below ground:** a bunker, service tunnels, caves and a metro that was never finished (first stretches built).
+- **Station NADIR:** its entrance, a cable tunnel shaft near the power plant, lies in the zone (walking down into it is planned).
+- **A fully simulated life** inside and outside the zone with [QLife](docs/QLIFE.md): today on the 2D map without bodies.
+- **Multiplayer:** players and NPCs share one simulation (qlink-sim); tested successfully, everyone sees the same.
+
+[More about the zone](docs/ZONE.md) · [Website](https://arn-c0de.de/projects/qlink/zone/)
+
+| The radar array | The high-rise town |
+| --- | --- |
+| ![The radar array](media/images/zone-hero.jpg) | ![The high-rise town](media/images/zone-blocks-b.jpg) |
+| **An abandoned homestead** | **The unfinished metro** |
+| ![An abandoned homestead](media/images/zone-village-house.jpg) | ![The unfinished metro](media/images/zone-metro-station.jpg) |
+| **The zone on the 2D map** | **QLife after three simulated days** |
+| ![The zone on the 2D map](media/images/zone-map-region.jpg) | ![QLife after three simulated days](media/images/zone-life-all.jpg) |
+
+<sub>Engine renders and 2D map views of 2026-12-20 UTC.</sub>
 
 ## New map: Station NADIR · 2026-12-13
 
@@ -54,7 +77,7 @@ work. They do not establish new headset or online multiplayer support.
 <!-- qlink-world-maps:start -->
 ## 2D world maps
 
-[13 worlds with overview and detail images](docs/WORLD_MAPS.md) · Latest original render: **2026-12-11T12:34:02Z**. [Live website gallery](https://arn-c0de.de/projects/qlink/#world-maps). Category-filterable schematic editor maps; source coverage and limits are explained in the atlas.
+[14 worlds with overview and detail images](docs/WORLD_MAPS.md) · Latest original render: **2026-12-20T16:59:44Z**. [Live website gallery](https://arn-c0de.de/qlink/#world-maps). Category-filterable schematic editor maps; source coverage and limits are explained in the atlas.
 
 | HOSPITAL overview | Detailed view |
 | --- | --- |
