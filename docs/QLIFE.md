@@ -4,7 +4,7 @@
 
 QLife is QLink's modular life simulation: daily routines, knowledge of danger and survival. It is used in all worlds, the Exclusion Zone included, instead of a separate script per scene or level. The goal is for it to simulate the life of the whole open world in the background.
 
-**Status, 2026-12-20:** tested in simulation, not yet played live.
+**Status, 2026-12-24:** tested in simulation, not yet played live.
 
 ## The idea
 
@@ -12,7 +12,7 @@ QLife does not belong to any particular level: a map only says what its rooms an
 
 ## In the Exclusion Zone
 
-The same system carries a whole landscape of 40 × 40 km. In the zone, people, animals and mutants travel, search buildings, trade, fight, get hurt, die or leave; factions hold ground and take it from each other, and civilians live in the ring outside the fences. Modules add what a world needs, such as factions, trade, fights, trains or anomalies. Today this runs as a rule simulation on the 2D map, without bodies.
+The same system carries a whole landscape of 40 × 40 km. In the zone, people, animals and mutants travel, search buildings, trade, fight, get hurt, die or leave; factions hold ground and take it from each other, and civilians live in the ring outside the fences. Modules add what a world needs, such as factions, trade, fights, trains or anomalies. Today this runs as a rule simulation on the 2D map. A first, optional step gives people outdoors near the player a body that follows the simulated life; people indoors, animals and mutants have none yet.
 
 ![QLife on the 2D map of the Exclusion Zone](../media/images/zone-life-all.jpg)
 <br><sub>About three simulated days, 2D map view of 2026-12-20 UTC. Not an engine render.</sub>
@@ -98,7 +98,7 @@ The Fast Run steps a world with the same update as the game, on a virtual clock 
 ## Still open
 
 - Live play, a rendered review and QLife's total frame cost on busy maps.
-- No speech and no work motions yet: at a job a person stands.
+- No conversations and no cleaning motions yet. At a job a person stands or sits with busy hands; how it looks has not been reviewed.
 - Rooms inside buildings on measured maps, and places to take the injured there.
 - Moving village residents' everyday life into QLife.
 - The open world itself and the steps towards it listed above.

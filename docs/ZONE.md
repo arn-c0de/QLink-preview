@@ -1,12 +1,15 @@
 # Exclusion Zone
 
-The Exclusion Zone is the next big map of QLink: an abandoned river lowland of 40 × 40 km, planned to reach full 1:1 scale with a story and many new lore places such as metro shafts. It is in development and not yet playable at full frame rate.
+The Exclusion Zone is the next big map of QLink: an abandoned river lowland of 40 × 40 km, planned to reach full 1:1 scale with a story and many new lore places such as metro shafts. It is in development: it can be walked offline on the desktop, but not yet at full frame rate.
 
 - **Radar array** at full size, after the real Duga-1 receiving arrays (148 m tall), with climbable tower ladders.
 - **High-rise town** of nine-storey panel blocks, and the village of Vovchyn.
-- **Below ground:** a bunker, service tunnels, caves and a metro that was never finished (first stretches built).
+- **Below ground:** a bunker, service tunnels, caves and a metro that was never finished.
+- **Railway and metro:** 40 km of track with seven stations and a 4.8 km metro line. Crews drive to a timetable; players can board, walk about in the moving train and drive it.
+- **Ground that can be dug:** wherever it is earth, trenches and pits stay, and water flows into them.
+- **Supermarket** in the high-rise town, with shelves of goods to search. Food can be opened, eaten and drunk.
 - **Station NADIR:** its entrance, a cable tunnel shaft near the power plant, lies in the zone (walking down into it is planned).
-- **A fully simulated life** inside and outside the zone with [QLife](QLIFE.md): today on the 2D map without bodies.
+- **A fully simulated life** inside and outside the zone with [QLife](QLIFE.md): today on the 2D map; giving people near the player a body is a first, optional step.
 - **Multiplayer:** players and NPCs share one simulation (qlink-sim); tested successfully, everyone sees the same.
 
 [Website page with all pictures](https://arn-c0de.de/projects/qlink/zone/) · [2D world maps](WORLD_MAPS.md) · [Station NADIR](NADIR.md)
@@ -19,4 +22,4 @@ The Exclusion Zone is the next big map of QLink: an abandoned river lowland of 4
 | **The zone on the 2D map** | **QLife after three simulated days** |
 | ![The zone on the 2D map](../media/images/zone-map-region.jpg) | ![QLife after three simulated days](../media/images/zone-life-all.jpg) |
 
-<sub>Engine renders and 2D map views of 2026-12-20 UTC.</sub>
+<sub>Engine renders and 2D map views of 2026-12-20 UTC. Text updated 2026-12-24; the railway, digging and supermarket are newer than the pictures and tested offline only.</sub>

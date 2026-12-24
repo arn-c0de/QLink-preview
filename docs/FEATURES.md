@@ -27,8 +27,11 @@ dated development results; documentation updates do not imply new test passes.
 
 | Feature | State |
 | --- | --- |
-| [Station NADIR](NADIR.md): underground lab planned as data, walkable section with own power, failing lights, card doors and breach alarm | Early; offscreen renders and tests, not played live |
-| [QLife](QLIFE.md): one life simulation for every map, with a headless Fast Run that checks behaviour | Simulation tests; not played live |
+| [Station NADIR](NADIR.md): underground lab with 295 rooms on five levels, stairs, lifts, own power, failing lights, card doors, breach alarm and lockdown | Early; offscreen renders and tests, not played live |
+| [Exclusion Zone](ZONE.md): 40 × 40 km of streamed lowland with towns, villages, radar array and underground | Offline desktop; not yet at full frame rate |
+| Railway and metro in the zone: timetable crews, switchable points, trains players board, walk about in and drive | Offline tests |
+| Ground in the zone that can be dug wherever it is earth; water fills trenches and dams part it | Offline tests |
+| [QLife](QLIFE.md): one life simulation for every map, with a headless Fast Run that checks behaviour | Simulation tests; not played live. In the zone mostly on the 2D map; bodies near the player are optional |
 | Island: terrain generated from a seed, sand-to-grass blending, photographic CC0 ground textures | Offline |
 | Island beach, wet sand and surf that shoals, breaks, foams and runs up the shore | Offline |
 | Underwater reef, kelp, fish, swimming and diving | Offline |
@@ -57,14 +60,14 @@ dated development results; documentation updates do not imply new test passes.
 | Market valley: mountains, a river and a modular timber bridge; blended meadow terrain, hedgerows, hillside woodland, wheel-rutted roads and cobblestone square; queued stall service, orchard delivery, packing bench and residents shopping/sleeping | Offline PC; Vulkan renders |
 | Market buildings: joined timber frames, two-storey tavern, furnished walkable house interiors, hinged doors, parchment casements, shop shutters on stays and building damage | Offline PC; Vulkan renders |
 | Thatched roofs (water reed and long straw) with 3D instanced stems, rain soaking, arrow lodging and spreading roof fire | Offline PC; GPU renders |
-| Building daylight and fire light with moving door/window/shutter leaves, eye adaptation and per-pixel sunbeams | Offline PC; Vulkan, OpenGL and CPU paths |
-| Roof runoff, eave drip lines and mirrored storm puddles with rain rings; rain washes away arena blood | Offline PC; Vulkan and OpenGL renders |
+| Building daylight and fire light with moving door/window/shutter leaves, eye adaptation and per-pixel sunbeams | Offline PC; Vulkan and CPU paths |
+| Roof runoff, eave drip lines and mirrored storm puddles with rain rings; rain washes away arena blood | Offline PC; GPU renders |
 | Seasons and astronomical calendar sky (real sun, moon phases, sidereal stars, Milky Way and eclipses over Central Europe) | Offline PC; GPU renderers (CPU keeps earlier sky) |
 | Battle on the south road: arena fight panel in the market, up to 200 NPCs a side | Offline PC |
 | NPC formations: shield wall, testudo, spear wall, open order and wedge, holding blocks in contact, chosen by leaders or set per side | Offline PC; war bench and Vulkan renders |
 | Battle morale: flank/rear fear, commander presence and falls, contagion, lulls, group rout, rally, pursuit and yielding | Offline PC; war and duel benches, GPU render |
 | Hilt shove: push a close opponent back and off balance with the hilt (desktop R, shieldless NPC swordsmen) | Offline PC; not checked in the headset |
-| Biomes with ten named start points, wooded trails, meadow, heath, river and marsh lake | Offline PC and desktop OpenGL captures |
+| Biomes with ten named start points, wooded trails, meadow, heath, river and marsh lake | Offline PC captures |
 | No Man's Land with NPC trench squads, capture points, deformable ground and mortar impacts | Offline PC and Vulkan captures |
 
 ## Characters
@@ -121,6 +124,11 @@ dated development results; documentation updates do not imply new test passes.
 | Altitude hypoxia and g-force blackout with tunnel vision and grey-out | Offline |
 | Night-vision goggles with tube gain and battery | Offline desktop and GPU render path |
 | 6-DOF unguided rockets, mounted rotary guns and a ballistics simulator, each with a scenario bench | Offline |
+| Bullets, shot and fragments in real air: drag by speed, wind, air density and flight time | Offline bench; within 0.4 % of the reference to 500 m |
+| More firearms: belt-fed machine gun with barrel heat and barrel change, long-range rifle, break-action shotgun, revolver, underbarrel grenade launchers | Offline tests |
+| Eight-wheeled armoured carrier with crew, turret, ramp, troops and battle damage | Offline tests |
+| Helicopter engine, electrical and hydraulic supplies that can fail, and rotor dynamics | Offline tests |
+| Food and drink: 38 foods opened, eaten and drunk, showing what is left | Offline desktop; no effect on the body yet, no VR gesture |
 | Wood fires and indoor air: individual rigid-body burning/crumbling logs, buoyant building air grids, room smoke, O₂/CO breathing, NPC smoke obscuration, flue dampers, air stirring and outdoor plumes | Offline PC; Vulkan renders and live-play bench |
 | Voxel earth: 3D layered soil horizons, setts/gravel covers, dug-over beds, settling, thrown clods, drainage, traffic packing, tunnel floors and desktop digging tools (spade, shovel, pickaxe, hoe) | Offline desktop path; not yet inventory items, no VR digging |
 | Experimental Vulkan compute ground-fluid flow (opt-in, off by default) | Offline PC |
