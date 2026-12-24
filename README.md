@@ -29,13 +29,16 @@ See the [feature inventory](docs/FEATURES.md) for precise validation limits.
 
 ## New map: Exclusion Zone · 2026-12-20
 
-The Exclusion Zone is the next big map of QLink: an abandoned river lowland of 40 × 40 km, planned to reach full 1:1 scale with a story and many new lore places such as metro shafts. It is in development and not yet playable at full frame rate.
+The Exclusion Zone is the next big map of QLink: an abandoned river lowland of 40 × 40 km, planned to reach full 1:1 scale with a story and many new lore places such as metro shafts. It is in development: it can be walked offline on the desktop, but not yet at full frame rate.
 
 - **Radar array** at full size, after the real Duga-1 receiving arrays (148 m tall), with climbable tower ladders.
 - **High-rise town** of nine-storey panel blocks, and the village of Vovchyn.
-- **Below ground:** a bunker, service tunnels, caves and a metro that was never finished (first stretches built).
+- **Below ground:** a bunker, service tunnels, caves and a metro that was never finished.
+- **Railway and metro:** 40 km of track with seven stations and a 4.8 km metro line. Crews drive to a timetable; players can board, walk about in the moving train and drive it.
+- **Ground that can be dug:** wherever it is earth, trenches and pits stay, and water flows into them.
+- **Supermarket** in the high-rise town, with shelves of goods to search. Food can be opened, eaten and drunk.
 - **Station NADIR:** its entrance, a cable tunnel shaft near the power plant, lies in the zone (walking down into it is planned).
-- **A fully simulated life** inside and outside the zone with [QLife](docs/QLIFE.md): today on the 2D map without bodies.
+- **A fully simulated life** inside and outside the zone with [QLife](docs/QLIFE.md): today on the 2D map; giving people near the player a body is a first, optional step.
 - **Multiplayer:** players and NPCs share one simulation (qlink-sim); tested successfully, everyone sees the same.
 
 [More about the zone](docs/ZONE.md) · [Website](https://arn-c0de.de/projects/qlink/zone/)
@@ -50,10 +53,10 @@ The Exclusion Zone is the next big map of QLink: an abandoned river lowland of 4
 
 <sub>Engine renders and 2D map views of 2026-12-20 UTC.</sub>
 
-## New map: Station NADIR · 2026-12-13
+## New map: Station NADIR · updated 2026-12-24
 
-A windowless underground research facility: five levels and 295 rooms planned,
-a first section walkable, with its own power, failing lights and card doors.
+A windowless underground research facility: 295 rooms on five levels, all built
+and joined by stairs and lifts, with its own power, failing lights and card doors.
 [QLife](docs/QLIFE.md), a life simulation for every map, gives it scientists,
 test subjects and soldiers. Early work, seen only in offscreen renders and
 simulation tests so far.
@@ -61,6 +64,14 @@ simulation tests so far.
 | [Station NADIR](docs/NADIR.md) | [Station NADIR](docs/NADIR.md) |
 | --- | --- |
 | ![Underground laboratory](media/images/nadir-lab.jpg)<br><sub>Rendered: 2026-12-12 UTC</sub> | ![Corridor lit red by alarm strobes](media/images/nadir-alarm.jpg)<br><sub>Rendered: 2026-12-13 UTC</sub> |
+
+## Latest development · 2026-12-24
+
+The desktop now draws with the same Vulkan renderer as the headset path. Bullets
+fly through real air with wind and drag, an eight-wheeled armoured carrier and
+several new weapons are in, and the helicopter has a full engine, electrical and
+hydraulic model. All of it is tested offline only.
+[Read the dated progress log](docs/PROGRESS.md).
 
 ## Earlier development · 2026-12-10
 
@@ -86,7 +97,7 @@ work. They do not establish new headset or online multiplayer support.
 
 ## Gallery
 
-These are offline PC renders with current GPU shaders and installed textures. The river view uses desktop OpenGL; the other views below use Vulkan. More scenes, videos and capture context are in the [full gallery](docs/GALLERY.md). Each image gives its original render time in UTC.
+These are offline PC renders with the GPU shaders of their date and installed textures. The river view was taken with the earlier desktop OpenGL renderer, which has since been replaced; the other views use Vulkan. More scenes, videos and capture context are in the [full gallery](docs/GALLERY.md). Each image gives its original render time in UTC.
 
 | Biomes | Market Crossroads | Aircraft |
 | --- | --- | --- |
@@ -132,4 +143,4 @@ the [security policy](SECURITY.md). Preview media are subject to the [license](L
 
 ---
 
-*Overview updated 2026-12-13. Gallery captures refreshed 2026-12-10; see the progress log for dated results.*
+*Overview updated 2026-12-24. Gallery captures refreshed 2026-12-10; see the progress log for dated results.*

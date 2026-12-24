@@ -2,16 +2,16 @@
 
 [Project overview](../README.md) · [QLife](QLIFE.md) · [Website page](https://arn-c0de.de/projects/qlink/nadir/)
 
-A windowless underground research facility as a new QLink map: five levels and 295 rooms planned as data, down to 20 m, with a first walkable section.
+A windowless underground research facility as a new QLink map: 295 rooms on five levels, down to 20 m, all built from one plan.
 
-**Status, 2026-12-13:** early map. All pictures are offscreen renders from 2026-12-12 and 2026-12-13 (UTC). The map has not been played live or tried in a headset, and its frame rate has not been measured in play.
+**Status, 2026-12-24:** early map. All five levels are built, load level by level and are joined by stairs and lifts (since 2026-12-16). All pictures are offscreen renders from 2026-12-12 and 2026-12-13 (UTC). The map has not been played live or tried in a headset, and its frame rate has not been measured in play.
 
 ![Underground laboratory with benches, fume cabinets and cable trays](../media/images/nadir-lab.jpg)
 <br><sub>The B2 laboratory · rendered 2026-12-12 UTC</sub>
 
 ## What can be walked today
 
-A biology laboratory and two corridor pieces on B2, and a concrete stair up to a small section of B1. The rest of the site exists as a plan.
+All five levels, by concrete stairs and by lifts with cars, landing doors and calls. Card access and a lockdown during an alarm decide which doors open. The pictures below show the first section, on B2 and B1.
 
 Exposed concrete in the corridors, washable wall panels and an epoxy floor in the laboratory, visible pipes and cable trays, sliding doors with card readers. Walls carry dirt, water streaks, contact shading and soft lamp shadows, and the sealed floor mirrors each lamp.
 
@@ -86,6 +86,5 @@ Design drawings generated from one plan file, not engine renders. White gaps are
 ## Still open
 
 - Live play, headset test and a frame-rate measurement.
-- Drawing only the rooms that can be seen, so the full site stays fast without looking worse.
-- All of B2, then the other levels, lifts, card levels and lockdown.
-- Containment cells and wall maps in the world.
+- Full frame rate on every level without looking worse.
+- New pictures of the levels built since 2026-12-13.

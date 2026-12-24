@@ -2,6 +2,34 @@
 
 The project started on 2026-09-26. Newest entries are at the top. Offline, synthetic and headset results are distinguished below.
 
+## 2026-12-24 — Zone, vehicles, weapons and one renderer
+
+Work of 2026-12-14 to 2026-12-24. Offline tests, benches and PC renders; no
+headset run, and nothing here is a public build.
+
+- **[Exclusion Zone](ZONE.md).** The 40 × 40 km lowland can be walked offline on
+  the desktop. New since the first pictures: 40 km of railway, a 4.8 km metro
+  line with trains players can drive, ground that can be dug, and a supermarket.
+  Its world updates are still too slow for a full frame rate.
+- **[Station NADIR](NADIR.md).** All five levels are built, joined by stairs and
+  lifts, with card access and a lockdown.
+- **[QLife](QLIFE.md).** The zone's life now also covers police, gangs, families,
+  help for the wounded and life outside the fence. Bodies for people outdoors
+  near the player are a first, optional step.
+- **Vehicles.** An eight-wheeled armoured carrier with crew, turret, ramp and
+  battle damage. The helicopter has a two-shaft engine, electrical and hydraulic
+  supplies that can fail, and rotor dynamics.
+- **Weapons.** Bullets, shot and fragments fly in real air, within 0.4 % of the
+  reference in speed and fall to 500 m on the offline bench. New firearms include
+  a belt-fed machine gun, a long-range rifle, a break-action shotgun, a revolver
+  and underbarrel grenade launchers.
+- **Food and drink.** 38 foods can be opened, eaten and drunk and show what is
+  left. They have no effect on the body yet.
+- **Voices.** Orders are spoken in selectable synthetic voices. Conversations
+  are planned, not built.
+- **Rendering.** The desktop uses the same Vulkan renderer as the headset path;
+  the OpenGL renderer is gone.
+
 ## 2026-12-13 — Station NADIR and QLife
 
 Offline renders and headless simulation runs; no live play or headset validation.

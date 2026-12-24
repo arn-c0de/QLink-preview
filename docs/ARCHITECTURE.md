@@ -51,4 +51,4 @@ The desktop console enables this simulation path by default. The shooting range 
 
 - **Vulkan renderer (current default):** renders at the full 4128 × 2208 and encodes HEVC in-process with Vulkan Video, without an external encoder process. Offline output matches the CPU reference; the current default has not had a follow-up headset run.
 - **CPU renderer (selectable fallback):** multithreaded rasterizer with textured terrain, water, weather, skinned avatars and projected sun shadows. Its older offline sample at 2064 × 1104 measured about 8–10 ms median.
-- **Desktop views:** OpenGL in the editor, sharing a shader library with the headset renderer.
+- **Desktop views:** the same Vulkan renderer as the headset path, since 2026-12-23. The earlier OpenGL renderer has been removed.
