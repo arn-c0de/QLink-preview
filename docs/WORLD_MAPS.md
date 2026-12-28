@@ -4,7 +4,7 @@
 
 Automatically generated map atlas for 14 registered engine worlds, with overview and detail images and original render times.
 
-These are schematic views of the actual editor map renderer, captured with hardware OpenGL/egui. Material/name categories and vegetation bounding footprints are approximate. Totals combine triangles and footprint markers, not unique object counts. Some procedural mesh detail depends on camera reach; authored aviation courses and trench routes extend that coverage. These images do not validate exhaustive semantic coverage, VR or laboratory gameplay.
+These are schematic views of the actual editor map renderer, captured from its window (egui). Material/name categories and vegetation bounding footprints are approximate. Totals combine triangles and footprint markers, not unique object counts. Some procedural mesh detail depends on camera reach; authored aviation courses and trench routes extend that coverage. These images do not validate exhaustive semantic coverage, VR or laboratory gameplay.
 
 [Browse the automatically refreshed website gallery](https://arn-c0de.de/qlink/#world-maps).
 
@@ -29,7 +29,7 @@ Maintainers regenerate this page from the engine checkout using `python3 tools/d
 | [MEDIEVAL MARKET](#market) | Sandbox | 2026-12-11T12:33:58Z |
 | [DOJO](#dojo) | Training | 2026-12-11T12:33:58Z |
 | [HOSPITAL](#hospital) | Training | 2026-12-11T12:34:02Z |
-| [EXCLUSION ZONE](#zone) | Nature & environment | 2026-12-20T16:59:44Z |
+| [EXCLUSION ZONE](#zone) | Nature & environment | 2026-12-28T14:08:50Z |
 
 ## void
 
@@ -323,15 +323,15 @@ Use the editor's category controls and height slice to inspect buildings, vegeta
 
 World ID: `20` · Category: **Nature & environment** · Tags: procedural, nature, terrain, landmark, climbing.
 
-Renderer: NVIDIA GeForce RTX 3080/PCIe/SSE2. Images show the built-in source atlas, rather than a live play session.
+Renderer: NVIDIA GeForce RTX 3080 (Vulkan 580.196.07). Images show the built-in source atlas, rather than a live play session.
 
-**Simple overview · rendered 2026-12-20T16:59:43Z**
+**Simple overview · rendered 2026-12-28T14:08:50Z**
 
 ![EXCLUSION ZONE — Simple overview](../media/world-maps/zone.png)
 
 1920 × 1008 pixels. Closer content framing.
 
-**Detailed view · rendered 2026-12-20T16:59:44Z**
+**Detailed view · rendered 2026-12-28T14:08:50Z**
 
 ![EXCLUSION ZONE — Detailed view](../media/world-maps/zone-detail.png)
 

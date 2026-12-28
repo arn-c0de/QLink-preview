@@ -1290,11 +1290,11 @@
       }
     },
     "zone": {
-      "renderer": "NVIDIA GeForce RTX 3080/PCIe/SSE2",
+      "renderer": "NVIDIA GeForce RTX 3080 (Vulkan 580.196.07)",
       "overview": {
         "file": "zone.png",
-        "rendered_utc": "2026-12-20T16:59:43Z",
-        "sha256": "ad6ac020ef975a103e08edc0466b16c9f43236c9bd6532718f53f762f44e05a6",
+        "rendered_utc": "2026-12-28T14:08:50Z",
+        "sha256": "ffacc5909558a82f2b3092051fda5acdc4f98a5c87dc466e58e31d0f53fffa22",
         "width": 1920,
         "height": 1008,
         "view": {
@@ -1327,15 +1327,15 @@
             }
           },
           "fitted": true,
-          "pixels_per_m": 0.05232558026909828
+          "pixels_per_m": 0.07737984508275986
         },
         "webp_file": "zone.webp",
-        "webp_sha256": "91ce8b186e62c33e5921b1a1de712a44e49f8527faf68c5aeceae7ba71130c74"
+        "webp_sha256": "f28ed9935154105914cdd64be85e3fa79ec744aa8a7ea16fc5c13a186fd0974b"
       },
       "detail": {
         "file": "zone-detail.png",
-        "rendered_utc": "2026-12-20T16:59:44Z",
-        "sha256": "ae851bfce0bb5b99e2a71384ec20b041dc034c6402d74ba2447e4d6fde375590",
+        "rendered_utc": "2026-12-28T14:08:50Z",
+        "sha256": "9366286e551d4bc6c3c3ef35e1c1ab4ed08dbb56067d7f5153caca8b7d0ac5db",
         "width": 1920,
         "height": 1008,
         "view": {
@@ -1368,10 +1368,10 @@
             }
           },
           "fitted": true,
-          "pixels_per_m": 0.2267441749572754
+          "pixels_per_m": 0.16224806010723114
         },
         "webp_file": "zone-detail.webp",
-        "webp_sha256": "2bdefe0eefcb33d9cdfd86d6f65b2284fd7b03aaa2f484d7751f221ed70aa012"
+        "webp_sha256": "124892dbfc5eb4410aef8e7da168c40248d43bbd135614e702de1186f95956ad"
       }
     }
   }

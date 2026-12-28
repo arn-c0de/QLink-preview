@@ -32,8 +32,8 @@ See the [feature inventory](docs/FEATURES.md) for precise validation limits.
 The Exclusion Zone is the next big map of QLink: an abandoned river lowland of 40 × 40 km, planned to reach full 1:1 scale with a story and many new lore places such as metro shafts. It is in development: it can be walked offline on the desktop, but not yet at full frame rate.
 
 - **Radar array** at full size, after the real Duga-1 receiving arrays (148 m tall), with climbable tower ladders.
-- **High-rise town** of nine-storey panel blocks, and the village of Vovchyn.
-- **Below ground:** a bunker, service tunnels, caves and a metro that was never finished.
+- **High-rise town** of nine-storey panel blocks, and the village of Starosillia.
+- **Below ground:** a bunker, service tunnels, caves, and a second metro line that was never finished.
 - **Railway and metro:** 60 km of track and a 4.8 km metro line. Crews drive to a timetable; players can board, walk about in the moving train and drive it.
 - **Ground that can be dug:** wherever it is earth, trenches and pits stay, and water flows into them.
 - **Supermarket** in the high-rise town, with shelves of goods to search. Food can be opened, eaten and drunk.
@@ -49,9 +49,9 @@ The Exclusion Zone is the next big map of QLink: an abandoned river lowland of 4
 | **An abandoned homestead** | **The unfinished metro** |
 | ![An abandoned homestead](media/images/zone-village-house.jpg) | ![The unfinished metro](media/images/zone-metro-station.jpg) |
 | **The zone on the 2D map** | **QLife after three simulated days** |
-| ![The zone on the 2D map](media/images/zone-map-region.jpg) | ![QLife after three simulated days](media/images/zone-life-all.jpg) |
+| [![The zone on the 2D map](media/images/zone-2d-region.jpg)](media/images/zone-2d-region-full.jpg) | ![QLife after three simulated days](media/images/zone-life-all.jpg) |
 
-<sub>Engine renders and 2D map views of 2026-12-20 UTC.</sub>
+<sub>Engine renders and QLife map view of 2026-12-20 UTC; 2D map of the zone of 2026-12-28 UTC, click it for the large version.</sub>
 
 ## New map: Station NADIR · updated 2026-12-24
 
@@ -93,7 +93,7 @@ work. They do not establish new headset or online multiplayer support.
 <!-- qlink-world-maps:start -->
 ## 2D world maps
 
-[14 worlds with overview and detail images](docs/WORLD_MAPS.md) · Latest original render: **2026-12-20T16:59:44Z**. [Live website gallery](https://arn-c0de.de/qlink/#world-maps). Category-filterable schematic editor maps; source coverage and limits are explained in the atlas.
+[14 worlds with overview and detail images](docs/WORLD_MAPS.md) · Latest original render: **2026-12-28T14:08:50Z**. [Live website gallery](https://arn-c0de.de/qlink/#world-maps). Category-filterable schematic editor maps; source coverage and limits are explained in the atlas.
 
 | HOSPITAL overview | Detailed view |
 | --- | --- |

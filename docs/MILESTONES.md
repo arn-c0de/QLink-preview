@@ -14,6 +14,20 @@ The planning scope is that of 2026-12-07. QLink targets one persistent, living, 
 
 Each gate needs dated evidence for its stated scope: deterministic tests/replay, save/load and replication where relevant, actual-engine render review, and measured workloads. Offline, desktop, live headset and public-online acceptance are separate. See [current features](FEATURES.md), [simulation foundations](SIMULATION.md) and [progress](PROGRESS.md).
 
+## The map: Exclusion Zone
+
+The [Exclusion Zone](ZONE.md) is the main map, where the systems below come together for the first time: 40 × 40 km of abandoned river lowland with a power plant, a high-rise town, villages, a radar array 148 m tall, 60 km of railway, a metro and tunnels. It can be walked on the desktop, but does not run at full frame rate yet.
+
+| The radar array | The high-rise town | An abandoned homestead |
+| --- | --- | --- |
+| ![The radar array](https://raw.githubusercontent.com/arn-c0de/QLink-preview/main/media/images/zone-hero.jpg) | ![The high-rise town](https://raw.githubusercontent.com/arn-c0de/QLink-preview/main/media/images/zone-blocks-b.jpg) | ![An abandoned homestead](https://raw.githubusercontent.com/arn-c0de/QLink-preview/main/media/images/zone-village-house.jpg) |
+
+| The whole zone, 40 × 40 km | The core, 9 × 9 km |
+| --- | --- |
+| [![2D map of the whole Exclusion Zone](https://raw.githubusercontent.com/arn-c0de/QLink-preview/main/media/images/zone-2d-region.jpg)](https://raw.githubusercontent.com/arn-c0de/QLink-preview/main/media/images/zone-2d-region-full.jpg) | [![2D map of the zone's core](https://raw.githubusercontent.com/arn-c0de/QLink-preview/main/media/images/zone-2d-core.jpg)](https://raw.githubusercontent.com/arn-c0de/QLink-preview/main/media/images/zone-2d-core-full.jpg) |
+
+<sub>2D maps drawn by the engine, 2026-12-28 UTC. Click a map for the 4000 px version with place names.</sub>
+
 ## Progress by gate
 
 As of 2026-12-28. "Partly built" means working parts exist on the desktop, shown by offline tests and PC renders. It does not mean the gate is accepted: headset, public online play and the full exit criteria below remain open.
