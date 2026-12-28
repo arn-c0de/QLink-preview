@@ -34,7 +34,7 @@ The Exclusion Zone is the next big map of QLink: an abandoned river lowland of 4
 - **Radar array** at full size, after the real Duga-1 receiving arrays (148 m tall), with climbable tower ladders.
 - **High-rise town** of nine-storey panel blocks, and the village of Vovchyn.
 - **Below ground:** a bunker, service tunnels, caves and a metro that was never finished.
-- **Railway and metro:** 40 km of track with seven stations and a 4.8 km metro line. Crews drive to a timetable; players can board, walk about in the moving train and drive it.
+- **Railway and metro:** 60 km of track and a 4.8 km metro line. Crews drive to a timetable; players can board, walk about in the moving train and drive it.
 - **Ground that can be dug:** wherever it is earth, trenches and pits stay, and water flows into them.
 - **Supermarket** in the high-rise town, with shelves of goods to search. Food can be opened, eaten and drunk.
 - **Station NADIR:** its entrance, a cable tunnel shaft near the power plant, lies in the zone (walking down into it is planned).
@@ -65,9 +65,14 @@ simulation tests so far.
 | --- | --- |
 | ![Underground laboratory](media/images/nadir-lab.jpg)<br><sub>Rendered: 2026-12-12 UTC</sub> | ![Corridor lit red by alarm strobes](media/images/nadir-alarm.jpg)<br><sub>Rendered: 2026-12-13 UTC</sub> |
 
-## Latest development · 2026-12-24
+## Latest development · 2026-12-28
 
-The desktop now draws with the same Vulkan renderer as the headset path. Bullets
+A character editor for the player's own body, two boats, a vehicle workshop,
+buses and traders in the Exclusion Zone, animals in herds and packs, and phones
+with chats. What is built and what is missing is listed
+[milestone by milestone](docs/MILESTONES.md).
+
+Earlier, up to 2026-12-24: the desktop now draws with the same Vulkan renderer as the headset path. Bullets
 fly through real air with wind and drag, an eight-wheeled armoured carrier and
 several new weapons are in, and the helicopter has a full engine, electrical and
 hydraulic model. All of it is tested offline only.
@@ -143,4 +148,4 @@ the [security policy](SECURITY.md). Preview media are subject to the [license](L
 
 ---
 
-*Overview updated 2026-12-24. Gallery captures refreshed 2026-12-10; see the progress log for dated results.*
+*Overview updated 2026-12-28. Gallery captures refreshed 2026-12-10; see the progress log for dated results.*

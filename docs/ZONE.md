@@ -5,7 +5,9 @@ The Exclusion Zone is the next big map of QLink: an abandoned river lowland of 4
 - **Radar array** at full size, after the real Duga-1 receiving arrays (148 m tall), with climbable tower ladders.
 - **High-rise town** of nine-storey panel blocks, and the village of Vovchyn.
 - **Below ground:** a bunker, service tunnels, caves and a metro that was never finished.
-- **Railway and metro:** 40 km of track with seven stations and a 4.8 km metro line. Crews drive to a timetable; players can board, walk about in the moving train and drive it.
+- **Railway and metro:** 60 km of track and a 4.8 km metro line. Crews drive to a timetable; players can board, walk about in the moving train and drive it.
+- **Buses:** eleven lines inside the zone and on the ring road around it.
+- **Traders and stories:** fifteen traders with places of their own, eighteen places of discovery and four first stories.
 - **Ground that can be dug:** wherever it is earth, trenches and pits stay, and water flows into them.
 - **Supermarket** in the high-rise town, with shelves of goods to search. Food can be opened, eaten and drunk.
 - **Station NADIR:** its entrance, a cable tunnel shaft near the power plant, lies in the zone (walking down into it is planned).
@@ -22,4 +24,4 @@ The Exclusion Zone is the next big map of QLink: an abandoned river lowland of 4
 | **The zone on the 2D map** | **QLife after three simulated days** |
 | ![The zone on the 2D map](../media/images/zone-map-region.jpg) | ![QLife after three simulated days](../media/images/zone-life-all.jpg) |
 
-<sub>Engine renders and 2D map views of 2026-12-20 UTC. Text updated 2026-12-24; the railway, digging and supermarket are newer than the pictures and tested offline only.</sub>
+<sub>Engine renders and 2D map views of 2026-12-20 UTC. Text updated 2026-12-28; the railway, buses, traders, digging and supermarket are newer than the pictures and tested offline only.</sub>

@@ -2,6 +2,26 @@
 
 The project started on 2026-09-26. Newest entries are at the top. Offline, synthetic and headset results are distinguished below.
 
+## 2026-12-28 — Character editor, boats, workshop and milestones
+
+Work of 2026-12-24 to 2026-12-28. Offline tests and PC renders; no headset run,
+and nothing here is a public build.
+
+- **Character editor.** It changes the player's own body: build, face, hair,
+  beard, skin, make-up, camouflage, tattoos, voice and clothes. The build changes
+  strength, sprint and endurance.
+- **Boats.** A rowing boat and a workboat float by the water they displace, carry
+  freight, leak and can sink.
+- **Workshop.** Vehicles go on a lift, where parts come off and go on others.
+- **[Exclusion Zone](ZONE.md).** 60 km of railway, eleven bus lines, fifteen
+  traders, places of discovery and four first stories. A character keeps
+  belongings, money and story progress there between sessions.
+- **Animals.** Herds and packs eat, drink, rest, smell, track and hunt.
+- **Phones and money.** Phones with apps, chats and video calls (calls not played
+  live); cash, bank accounts and cash machines.
+- **[Milestones](MILESTONES.md).** A table now shows for each gate what is built
+  and what is missing.
+
 ## 2026-12-24 — Zone, vehicles, weapons and one renderer
 
 Work of 2026-12-14 to 2026-12-24. Offline tests, benches and PC renders; no

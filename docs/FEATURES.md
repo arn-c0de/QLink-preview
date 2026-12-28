@@ -29,7 +29,8 @@ dated development results; documentation updates do not imply new test passes.
 | --- | --- |
 | [Station NADIR](NADIR.md): underground lab with 295 rooms on five levels, stairs, lifts, own power, failing lights, card doors, breach alarm and lockdown | Early; offscreen renders and tests, not played live |
 | [Exclusion Zone](ZONE.md): 40 × 40 km of streamed lowland with towns, villages, radar array and underground | Offline desktop; not yet at full frame rate |
-| Railway and metro in the zone: timetable crews, switchable points, trains players board, walk about in and drive | Offline tests |
+| Railway (60 km), metro (4.8 km) and eleven bus lines in the zone: timetable crews, switchable points, trains and buses players board and drive | Offline tests |
+| Fifteen zone traders with places of their own, eighteen places of discovery and four first stories | Offline desktop |
 | Ground in the zone that can be dug wherever it is earth; water fills trenches and dams part it | Offline tests |
 | [QLife](QLIFE.md): one life simulation for every map, with a headless Fast Run that checks behaviour | Simulation tests; not played live. In the zone mostly on the 2D map; bodies near the player are optional |
 | Island: terrain generated from a seed, sand-to-grass blending, photographic CC0 ground textures | Offline |
@@ -85,6 +86,7 @@ dated development results; documentation updates do not imply new test passes.
 | Garment protection that reduces projectile energy and weakens after hits | Offline |
 | Wound reactions, reachable wound pressure and guarding of unreachable wounds | Offline |
 | First aid with carried bandages for a reachable bleeding body region | Offline desktop path; no VR bandage action or mesh |
+| Character editor on the player's own body: build, 60 face shapes, 32 hairstyles, 12 beards, make-up, camouflage, tattoos, voice and clothes; the build changes strength, sprint and endurance | Offline tests and PC renders; headset not checked |
 | Character studio: any mesh or object can become a character | Offline |
 | Animation clips, Animation Lab editor, VR motion recording | Offline (VR recording path tested synthetically) |
 | Full-detail GPU-skinned crowds and injured bodies | Offline render and performance reviews |
@@ -128,6 +130,12 @@ dated development results; documentation updates do not imply new test passes.
 | More firearms: belt-fed machine gun with barrel heat and barrel change, long-range rifle, break-action shotgun, revolver, underbarrel grenade launchers | Offline tests |
 | Eight-wheeled armoured carrier with crew, turret, ramp, troops and battle damage | Offline tests |
 | Helicopter engine, electrical and hydraulic supplies that can fail, and rotor dynamics | Offline tests |
+| Rowing boat and workboat: float by displaced water, trim, heel, leak and swamp; oars, or diesel, screw and rudder | Offline tests; NPCs do not use them yet |
+| Vehicle workshop: lifts, exchangeable parts and tuning that changes how a vehicle drives | Offline desktop |
+| Animals that eat, drink, rest, smell, track and hunt in herds and packs | Offline tests |
+| Phones with apps, messages, group chats, pictures and video calls | Offline; video calls not played live |
+| Cash in three currencies, bank accounts and cash machines | Offline desktop |
+| Characters keep story progress, clothes, weapons, belongings and money between sessions | Zone only; health and position are not kept |
 | Food and drink: 38 foods opened, eaten and drunk, showing what is left | Offline desktop; no effect on the body yet, no VR gesture |
 | Wood fires and indoor air: individual rigid-body burning/crumbling logs, buoyant building air grids, room smoke, O₂/CO breathing, NPC smoke obscuration, flue dampers, air stirring and outdoor plumes | Offline PC; Vulkan renders and live-play bench |
 | Voxel earth: 3D layered soil horizons, setts/gravel covers, dug-over beds, settling, thrown clods, drainage, traffic packing, tunnel floors and desktop digging tools (spade, shovel, pickaxe, hoe) | Offline desktop path; not yet inventory items, no VR digging |
