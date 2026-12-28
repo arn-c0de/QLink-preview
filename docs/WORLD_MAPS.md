@@ -29,7 +29,7 @@ Maintainers regenerate this page from the engine checkout using `python3 tools/d
 | [MEDIEVAL MARKET](#market) | Sandbox | 2026-12-11T12:33:58Z |
 | [DOJO](#dojo) | Training | 2026-12-11T12:33:58Z |
 | [HOSPITAL](#hospital) | Training | 2026-12-11T12:34:02Z |
-| [EXCLUSION ZONE](#zone) | Nature & environment | 2026-12-28T14:08:50Z |
+| [EXCLUSION ZONE](#zone) | Nature & environment | 2026-12-28T14:43:05Z |
 
 ## void
 
@@ -325,13 +325,13 @@ World ID: `20` · Category: **Nature & environment** · Tags: procedural, nature
 
 Renderer: NVIDIA GeForce RTX 3080 (Vulkan 580.196.07). Images show the built-in source atlas, rather than a live play session.
 
-**Simple overview · rendered 2026-12-28T14:08:50Z**
+**Simple overview · rendered 2026-12-28T14:43:05Z**
 
 ![EXCLUSION ZONE — Simple overview](../media/world-maps/zone.png)
 
 1920 × 1008 pixels. Closer content framing.
 
-**Detailed view · rendered 2026-12-28T14:08:50Z**
+**Detailed view · rendered 2026-12-28T14:43:05Z**
 
 ![EXCLUSION ZONE — Detailed view](../media/world-maps/zone-detail.png)
 

@@ -15,7 +15,7 @@ QLife does not belong to any particular level: a map only says what its rooms an
 The same system carries a whole landscape of 40 × 40 km. In the zone, people, animals and mutants travel, search buildings, trade, fight, get hurt, die or leave; factions hold ground and take it from each other, and civilians live in the ring outside the fences. Modules add what a world needs, such as factions, trade, fights, trains or anomalies. Today this runs as a rule simulation on the 2D map. A first, optional step gives people outdoors near the player a body that follows the simulated life; people indoors, animals and mutants have none yet.
 
 ![QLife on the 2D map of the Exclusion Zone](../media/images/zone-life-all.jpg)
-<br><sub>About three simulated days, 2D map view of 2026-12-20 UTC. Not an engine render.</sub>
+<br><sub>People and animals on their way after almost five simulated days, coloured by faction. 2D map view of 2026-12-28 UTC without camps, faction ground and events, not an engine render.</sub>
 
 ## The goal: the whole open world
 

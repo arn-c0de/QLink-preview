@@ -1293,8 +1293,8 @@
       "renderer": "NVIDIA GeForce RTX 3080 (Vulkan 580.196.07)",
       "overview": {
         "file": "zone.png",
-        "rendered_utc": "2026-12-28T14:08:50Z",
-        "sha256": "ffacc5909558a82f2b3092051fda5acdc4f98a5c87dc466e58e31d0f53fffa22",
+        "rendered_utc": "2026-12-28T14:43:05Z",
+        "sha256": "77132c0f20e606ddd0373fd18f3a85308d76d30f6b1229e672249624aa894db5",
         "width": 1920,
         "height": 1008,
         "view": {
@@ -1330,12 +1330,12 @@
           "pixels_per_m": 0.07737984508275986
         },
         "webp_file": "zone.webp",
-        "webp_sha256": "f28ed9935154105914cdd64be85e3fa79ec744aa8a7ea16fc5c13a186fd0974b"
+        "webp_sha256": "2f1f6834aa329be6f24da55795c1278badcfe9a31358513fc0eff7455491309c"
       },
       "detail": {
         "file": "zone-detail.png",
-        "rendered_utc": "2026-12-28T14:08:50Z",
-        "sha256": "9366286e551d4bc6c3c3ef35e1c1ab4ed08dbb56067d7f5153caca8b7d0ac5db",
+        "rendered_utc": "2026-12-28T14:43:05Z",
+        "sha256": "cbb71129d7597ca94caf88b4f4f379de07053ad3fe2de4ac39940b8801ac5d5b",
         "width": 1920,
         "height": 1008,
         "view": {
@@ -1371,7 +1371,7 @@
           "pixels_per_m": 0.16224806010723114
         },
         "webp_file": "zone-detail.webp",
-        "webp_sha256": "124892dbfc5eb4410aef8e7da168c40248d43bbd135614e702de1186f95956ad"
+        "webp_sha256": "f5c41ff94cf0ffdd8e1d8ebbf3ab8279ce1e7e21a1c0bc0c0b3fec3f7f05018b"
       }
     }
   }

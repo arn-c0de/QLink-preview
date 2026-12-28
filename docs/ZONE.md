@@ -10,7 +10,7 @@ The Exclusion Zone is the next big map of QLink: an abandoned river lowland of 4
 - **Traders and stories:** fifteen traders with places of their own, eighteen places of discovery and four first stories.
 - **Ground that can be dug:** wherever it is earth, trenches and pits stay, and water flows into them.
 - **Supermarket** in the high-rise town, with shelves of goods to search. Food can be opened, eaten and drunk.
-- **Station NADIR:** its entrance, a cable tunnel shaft near the power plant, lies in the zone (walking down into it is planned).
+- **Station NADIR:** its entrance lies hidden in the zone (walking down into it is planned).
 - **A fully simulated life** inside and outside the zone with [QLife](QLIFE.md): today on the 2D map; giving people near the player a body is a first, optional step.
 - **Multiplayer:** players and NPCs share one simulation (qlink-sim); tested successfully, everyone sees the same.
 
@@ -31,7 +31,7 @@ The Exclusion Zone is the next big map of QLink: an abandoned river lowland of 4
 | ![The radar array](../media/images/zone-hero.jpg) | ![The high-rise town](../media/images/zone-blocks-b.jpg) |
 | **An abandoned homestead** | **The unfinished metro** |
 | ![An abandoned homestead](../media/images/zone-village-house.jpg) | ![The unfinished metro](../media/images/zone-metro-station.jpg) |
-| **QLife after three simulated days** | |
-| ![QLife after three simulated days](../media/images/zone-life-all.jpg) | |
+| **QLife after almost five simulated days** | |
+| ![QLife after almost five simulated days](../media/images/zone-life-all.jpg) | |
 
-<sub>Engine renders and QLife map view of 2026-12-20 UTC. Text updated 2026-12-28; the railway, buses, traders, digging and supermarket are newer than the pictures and tested offline only.</sub>
+<sub>Engine renders of 2026-12-20 UTC, QLife map view of 2026-12-28 UTC without camps and events. Text updated 2026-12-28; the railway, buses, traders, digging and supermarket are newer than the pictures and tested offline only.</sub>
