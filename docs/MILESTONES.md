@@ -1,8 +1,16 @@
 # Engine milestones and acceptance
 
+> **Last updated:** 2026-12-28
+>
+> **Working on now:** the Exclusion Zone, its assets and the base systems ([order of work](ROADMAP.md))
+>
+> **Furthest along:** character customization, destructible buildings, water, boats, NPC life and economy
+>
+> **Passed in full:** none yet; see [progress by gate](#progress-by-gate)
+
 ## Summary
 
-Progress updated 2026-12-28, planning scope of 2026-12-07. QLink targets one persistent, living, online-playable world for desktop and wired PCVR. These milestones cover both complete domain systems and the connections that make their consequences last. Parts of several gates are built, and [progress by gate](#progress-by-gate) says which; no gate has passed its full exit criterion yet. They are targets, not release promises or claims that all listed features exist. No delivery dates are assigned to these engine tracks; the runtime dates in the [roadmap](ROADMAP.md) remain the historical planning baseline.
+The planning scope is that of 2026-12-07. QLink targets one persistent, living, online-playable world for desktop and wired PCVR. These milestones cover both complete domain systems and the connections that make their consequences last. Parts of several gates are built, and [progress by gate](#progress-by-gate) says which; no gate has passed its full exit criterion yet. They are targets, not release promises or claims that all listed features exist. No delivery dates are assigned; the [roadmap](ROADMAP.md) gives the order of work: zone and base systems first, the VR link last.
 
 Each gate needs dated evidence for its stated scope: deterministic tests/replay, save/load and replication where relevant, actual-engine render review, and measured workloads. Offline, desktop, live headset and public-online acceptance are separate. See [current features](FEATURES.md), [simulation foundations](SIMULATION.md) and [progress](PROGRESS.md).
 

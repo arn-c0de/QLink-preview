@@ -1,43 +1,49 @@
 # Roadmap
 
-The runtime dates below are the original planning estimates, not current delivery commitments. They assume one developer working part time. The expanded engine and living-world milestones have no assigned dates; see [detailed scope and acceptance](MILESTONES.md).
+> **Last updated:** 2026-12-28
 
-| Milestone | Goal | Target (likely) | State |
-| --- | --- | --- | --- |
-| M0 | Native feasibility: handshake, tracking, video in headset | 2026-09-26 | Done on one Quest 3 |
-| M1 | Stable session, reconnect and sleep recovery | 2026-10 | In progress |
-| M2 | Complete controller and hand input | 2026-10 | Partial |
-| M3 | Full-resolution GPU rendering and encoding in the headset | 2026-11 | Partial (offline) |
-| M4 | Long-running host service | 2026-12 | Groundwork |
-| M5 | OpenXR runtime alpha (standard VR apps) | 2027-02 | Planned |
-| M6 | Headset audio and haptics | 2027-03 | Planned |
-| M7 | Launching games, returning to home | 2027-04 | Planned |
-| M8 | Performance benchmark on documented hardware | 2027-05 | Planned |
-| M9 | Packaging and public beta | ~2027-06 | Planned |
+This is the order of work. The Exclusion Zone comes first and the VR link comes last. No step has a delivery date; what is built and what is missing is listed under [milestones](MILESTONES.md#progress-by-gate).
+
+| Step | Work | State |
+| --- | --- | --- |
+| 1 | **Zone and assets.** Build the [Exclusion Zone](ZONE.md), create its assets and make them work: doors open, vehicles drive, devices and tools can be used | In progress |
+| 2 | **Base systems in worlds of their own.** Medical care, combat, vehicles, water, destruction, animals, trade and NPC life are each built and tested in a separate world | In progress |
+| 3 | **First merge in the zone.** Bring these systems together on the zone map for the first time, in one simulation | Next; some systems already run there |
+| 4 | **Optimise, improve, fix.** Performance and frame rate, better graphics, and repairs to the systems once they run side by side | Planned as a phase of its own; single improvements happen all the time |
+| 5 | **VR link.** Optimise headset rendering, then finish the runtime milestones below | After step 4 |
+
+```mermaid
+flowchart LR
+    A[1 Zone and assets] --> C[3 First merge in the zone]
+    B[2 Base systems in own worlds] --> C
+    C --> D[4 Optimise, improve, fix]
+    D --> E[5 VR link]
+```
+
+## VR link milestones
+
+The VR link already works on the project's Quest 3. Its graphics are not optimised yet, so large maps lag in the headset. That is why it follows after the zone and the optimisation phase. The earlier target dates are withdrawn.
+
+| Milestone | Goal | State |
+| --- | --- | --- |
+| M0 | Native feasibility: handshake, tracking, video in headset | Done on one Quest 3 |
+| M1 | Stable session, reconnect and sleep recovery | Partial |
+| M2 | Complete controller and hand input | Partial |
+| M3 | Full-resolution GPU rendering and encoding in the headset, fluid on large maps | Partial (offline) |
+| M4 | Long-running host service | Groundwork |
+| M5 | OpenXR runtime alpha (standard VR apps) | Planned |
+| M6 | Headset audio and haptics | Planned |
+| M7 | Launching games, returning to home | Planned |
+| M8 | Performance benchmark on documented hardware | Planned |
+| M9 | Packaging and public beta | Planned |
 
 Help is welcome for sound design (ambience, weather, water, footsteps, interface) and for 3D models and textures; see the [contribution notes](../CONTRIBUTING.md).
 
 In parallel, the world track is moving gameplay from the older home code into one shared simulation. The desktop console enables the new path by default; the native headset path still uses the older one. The multiplayer codec and server pass synthetic and loopback checks, while live crossplay remains open.
 
-```mermaid
-gantt
-    title qlink roadmap (likely case)
-    dateFormat YYYY-MM-DD
-    axisFormat %Y-%m
-    section Runtime
-    M1 Stable session        :m1, 2026-09-28, 3w
-    M3 GPU render + encode   :m3, after m1, 5w
-    M4 Host service          :m4, 2026-11-09, 4w
-    M5 OpenXR alpha          :m5, after m4, 10w
-    M6 Audio and haptics     :m6, 2027-02-15, 6w
-    M7 Game compatibility    :m7, after m5, 6w
-    M8 Benchmark             :m8, after m7, 4w
-    M9 Public beta           :m9, after m8, 6w
-```
-
 ## Vision: a sandbox engine and online open world
 
-The runtime milestones above make the headset path reliable. The overarching goal is broader: **qlink** is being built as a **sandbox engine** whose currently developed modules will all come together into **one unified construct** — a single simulation for everything together, set in an **online-playable open world** that people can enter from VR or from a normal PC desktop, alone or together.
+The steps above are the way there. The overarching goal: **qlink** is being built as a **sandbox engine** whose currently developed modules will all come together into **one unified construct** — a single simulation for everything together, set in an **online-playable open world** that people can enter from VR or from a normal PC desktop, alone or together.
 
 - **Modular build-up into one whole.** Today's separate scenes and domain modules (health and medicine, melee and firearms, NPC everyday life and battle tactics, vehicles, aircraft, voxel earth, fire and indoor air, weather, water, architecture and material damage) are building blocks of one engine, designed to operate side by side in the same simulation rather than stay isolated demos.
 - **One simulation for everything together.** Bodies with organs and injuries, medical care, materials that break, vehicles that deform, digging and soil, fires and airflow, water, weather, foliage and NPCs are being connected through one authoritative simulation. The target is for interactions to change shared simulated state with declared models and limits; the complete integration remains open.
@@ -70,7 +76,7 @@ The long-term direction is a Ready Player One-like shared world: persistent iden
 | OP1 — Scale and operation | Measured capacity, long-running servers, diagnostics, recovery, backups and updates | Declared world/population budgets without state loss or visible quality reductions |
 | VR1 — Embodied interaction | Hands, full-body movement, contact, clothing, speech, spatial audio and supported haptics | Shared carry/build/rescue tasks with tracking recovery and measured headset comfort/latency/cadence |
 
-Start OW1 inventory/coordinate work and LW1/OP1 contracts independently of the unfinished PCVR runtime. Connect a bounded NPC–production–transport–trade loop, then grow ecological, social, creator and story integration. Naval combined arms needs S7, building-collapse acceptance needs D1, and headset/public-online claims need their respective evidence. The old runtime dates do not schedule this programme.
+The zone is the place where these tracks first meet. OW1 inventory/coordinate work and LW1/OP1 contracts do not depend on the unfinished PCVR runtime. Connect a bounded NPC–production–transport–trade loop, then grow ecological, social, creator and story integration. Naval combined arms needs S7, building-collapse acceptance needs D1, and headset/public-online claims need their respective evidence.
 
 The integrated proof is a storm damaging a bridge, deliveries stopping, stocks/prices and NPC plans changing, players arranging alternate transport and repairs, and the recovered state surviving server restart and reconnect. [Complete acceptance scenario](MILESTONES.md#integrated-proof-of-the-vision)
 
