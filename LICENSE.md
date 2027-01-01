@@ -1,6 +1,6 @@
 # License
 
-Copyright (c) 2026 arn-c0de. All rights reserved.
+Copyright (c) 2027 arn-c0de. All rights reserved.
 
 The images, videos and text in this preview repository are shared for viewing only. No license is granted to copy, modify or redistribute them without permission.
 
